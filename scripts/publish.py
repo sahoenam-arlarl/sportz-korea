@@ -25,12 +25,12 @@ def slot(folder):
         return None
 
 
-def waiting(now):
+def waiting(now, source="caption.txt", record="posted.json"):
     """지금 발행하거나 곧 발행할 폴더를 시각 순서로 돌려준다."""
     found = []
-    for caption in Path("posts").glob("*/caption.txt"):
-        folder, at = caption.parent, slot(caption.parent)
-        if at and not (folder / "posted.json").exists() and now - LATE <= at <= now + EARLY:
+    for path in Path("posts").glob(f"*/{source}"):
+        folder, at = path.parent, slot(path.parent)
+        if at and not (folder / record).exists() and now - LATE <= at <= now + EARLY:
             found.append((at, folder))
     return sorted(found)
 
@@ -65,10 +65,10 @@ def register(base, uid, image):
     raise last
 
 
-def already_posted(folder, base, uid, caption):
+def already_posted(folder, base, uid, caption, record="posted.json"):
     for m in call(base, f"{uid}/media?fields=id,caption,permalink&limit=20").get("data", []):
         if m.get("caption", "").strip() == caption:
-            (folder / "posted.json").write_text(json.dumps({"id": m["id"], "permalink": m.get("permalink", "")}))
+            (folder / record).write_text(json.dumps({"id": m["id"], "permalink": m.get("permalink", "")}))
             print("이미 올라가 있어 기록만 남깁니다:", folder)
             return True
     return False
@@ -84,11 +84,16 @@ def publish(folder, at, base, uid):
     children = [register(base, uid, p) for p in images]
     parent = call(base, f"{uid}/media", media_type="CAROUSEL", children=",".join(children), caption=caption)["id"]
     ready(base, parent)
+    release(folder, at, base, uid, parent)
+
+
+def release(folder, at, base, uid, parent, record="posted.json"):
+    """시각까지 기다렸다가 게시하고 기록한다."""
     wait = (at - datetime.now(KST)).total_seconds()
     if wait > 0:
         print(f"{folder}: 준비를 마쳤습니다. {int(wait // 60)}분 뒤 발행합니다.", flush=True)
         time.sleep(wait)
-    done = folder / "posted.json"
+    done = folder / record
     posted = {"id": call(base, f"{uid}/media_publish", creation_id=parent)["id"]}  # 중복을 막기 위해 이 요청은 다시 보내지 않는다
     done.write_text(json.dumps(posted))
     try:
@@ -101,15 +106,23 @@ def publish(folder, at, base, uid):
 
 def write_history():
     rows = []
-    for done in sorted(Path("posts").glob("*/posted.json")):
+    for done in sorted(Path("posts").glob("*/posted*.json")):
+        kind, source = ("릴스", "reel.json") if done.name == "posted-reel.json" else ("카드", "cards.json")
         posted = json.loads(done.read_text())
-        spec = json.loads((done.parent / "cards.json").read_text(encoding="utf-8"))
-        rows.append([done.parent.name, spec["category"], spec["topic"], posted["id"], posted.get("permalink", "")])
+        spec = json.loads((done.parent / source).read_text(encoding="utf-8"))
+        rows.append([done.parent.name, spec["category"], spec["topic"], posted["id"], posted.get("permalink", ""), kind])
     Path("data").mkdir(exist_ok=True)
     with open("data/history.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
-        w.writerow(["slot", "category", "topic", "media_id", "permalink"])
+        w.writerow(["slot", "category", "topic", "media_id", "permalink", "kind"])
         w.writerows(rows)
+
+
+def report(finished):
+    write_history()
+    if os.environ.get("GITHUB_OUTPUT"):  # 텔레그램 알림이 읽는다
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"posted={' '.join(finished)}\n")
 
 
 def main():
@@ -127,10 +140,7 @@ def main():
         sys.exit(str(e))
     finally:
         if finished:
-            write_history()
-            if os.environ.get("GITHUB_OUTPUT"):  # 텔레그램 알림이 읽는다
-                with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-                    f.write(f"posted={' '.join(finished)}\n")
+            report(finished)
 
 
 if __name__ == "__main__":

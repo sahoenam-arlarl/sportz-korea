@@ -51,12 +51,13 @@ def diagnose():
 
 def result_text():
     lines = []
+    kind, source, record = ("릴스", "reel.json", "posted-reel.json") if os.environ.get("KIND") == "reel" else ("카드", "cards.json", "posted.json")
     for folder in os.environ.get("POSTED_FOLDER", "").split():
-        topic = json.loads((Path(folder) / "cards.json").read_text(encoding="utf-8"))["topic"]
-        link = json.loads((Path(folder) / "posted.json").read_text()).get("permalink", "https://www.instagram.com/sportz.korea/")
-        lines.append(f"✅ [스포츠] 인스타그램 발행 완료\n{topic}\n{link}")
+        topic = json.loads((Path(folder) / source).read_text(encoding="utf-8"))["topic"]
+        link = json.loads((Path(folder) / record).read_text()).get("permalink", "https://www.instagram.com/sportz.korea/")
+        lines.append(f"✅ [스포츠] 인스타그램 {kind} 발행 완료\n{topic}\n{link}")
     if os.environ.get("PUBLISH_OUTCOME") == "failure":
-        lines.append(f"⚠️ [스포츠] 인스타그램 발행 실패\n원인 확인: {os.environ.get('RUN_URL', '')}")
+        lines.append(f"⚠️ [스포츠] 인스타그램 {kind} 발행 실패\n원인 확인: {os.environ.get('RUN_URL', '')}")
     return "\n\n".join(lines) or None  # 새로 발행한 것이 없으면 알리지 않는다
 
 

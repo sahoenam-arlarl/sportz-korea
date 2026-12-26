@@ -1,0 +1,19 @@
+name: reel-test
+# 샘플 릴스를 만들어 인스타그램에 등록만 해 본다. 게시하지 않는다
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q pillow numpy
+          command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: python3 scripts/publish_reel.py test drafts/sample-reel
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}

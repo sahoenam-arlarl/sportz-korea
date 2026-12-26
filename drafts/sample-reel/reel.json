@@ -1,0 +1,78 @@
+{
+ "category": "해외 농구",
+ "topic": "NBA 성탄절: 르브론 부자 첫 맞대결, 웸반야마 41점",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "아버지와 아들이\n적으로 만났다",
+   "line": "NBA 성탄절 경기",
+   "clip": "assets/clips/basketball-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12787247/"
+  },
+  {
+   "seconds": 3,
+   "title": "아버지 르브론",
+   "line": "필라델피아의 126:104 승리",
+   "stat": {
+    "value": "24점",
+    "label": "12리바운드 6어시스트"
+   },
+   "source": "뉴스핌, NBA.com",
+   "image": "assets/players/lebron-james.jpg",
+   "credit": "Clément Bardot 2024, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:LeBron_James,_Olympic_Games_2024.jpg",
+   "focus": "50% 0%"
+  },
+  {
+   "seconds": 3,
+   "title": "아들 브로니",
+   "line": "미국 4대 프로스포츠 첫 부자 맞대결",
+   "stat": {
+    "value": "7점",
+    "label": "LA 레이커스"
+   },
+   "source": "뉴스핌, NBA.com",
+   "image": "assets/players/bronny-james.jpg",
+   "credit": "Erik Drost, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Bronny_James_Jr._(55095819166).jpg",
+   "focus": "60% 20%"
+  },
+  {
+   "seconds": 2,
+   "title": "같은 날,\n41점이 터졌다",
+   "clip": "assets/clips/basketball-dunk.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5275089/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "웸반야마",
+   "line": "마지막 63초에 8점, 93:91 승리",
+   "stat": {
+    "value": "41점",
+    "label": "샌안토니오 대 뉴욕"
+   },
+   "source": "CBS스포츠, NBA.com",
+   "image": "assets/players/wembanyama.jpg",
+   "credit": "Daiei Onoguchi, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg",
+   "focus": "45% 0%"
+  },
+  {
+   "seconds": 3,
+   "title": "다음 부자 대결,\n누가 이길까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/basketball-gym.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6254854/"
+  }
+ ],
+ "caption": "🏀 르브론 부자가 코트에서 적으로 만났습니다\n\n르브론 24점, 브로니 7점. 필라델피아가 LA 레이커스를 126-104로 이겼습니다.\n같은 날 웸반야마는 41점을 넣어 샌안토니오의 93-91 승리를 이끌었습니다.\n\n경기 날짜는 현지시간 12월 25일입니다.\n다음 부자 대결은 누가 이길까요?\n\n출처: 뉴스핌, 뉴스1, NBA.com, CBS스포츠\n사진: Clément Bardot(CC BY-SA 4.0, 2024년), Erik Drost(CC BY 4.0), Daiei Onoguchi(CC BY 4.0)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #NBA #르브론 #브로니제임스 #웸반야마",
+ "sources": [
+  "https://newspim.com/news/view/20261226000038",
+  "https://www.news1.kr/sports/basketball/6399002",
+  "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights",
+  "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+ ]
+}
