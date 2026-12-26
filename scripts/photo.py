@@ -60,7 +60,7 @@ def commons(name):
     author = text(author[1])[:60] if author else "Wikimedia Commons"
     date = re.search(r'id="fileinfotpl_date".*?</td>\s*<td[^>]*>(.*?)</td>', page, re.S)
     print("촬영일:", text(date[1])[:60] if date else "모름")
-    url = f"{COMMONS}Special:FilePath/{quoted.split(':', 1)[1] if ':' in quoted else quoted}"
+    url = f"{COMMONS}Special:FilePath/{quoted.split(':', 1)[1] if ':' in quoted else quoted}?width=1280"
     return url, f"{author}, {good[0]}", COMMONS + quoted
 
 
