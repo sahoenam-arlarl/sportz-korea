@@ -16,25 +16,25 @@ SEAM = '<circle cx="860" cy="1010" r="430"/><path d="M600 667q190 340 20 700M113
 HOOP = '<circle cx="860" cy="1010" r="430"/><path d="M430 1010h860M860 580v860M556 706q190 304 0 608M1164 706q-190 304 0 608"/>'
 PITCH = '<path d="M40 1010h1100"/><circle cx="700" cy="1010" r="230"/><circle cx="700" cy="1010" r="9"/><path d="M40 560h1000v900M330 560v170h740"/>'
 TRACK = '<path d="M1140 560H620a420 420 0 0 0 0 840M1140 650H620a330 330 0 0 0 0 750M1140 740H620a240 240 0 0 0 0 660M1140 830H620a150 150 0 0 0 0 570"/>'
-# 배경, 강조색, 배경 무늬
+# 배경, 강조색, 글자색, 배경 무늬. 종목 색 조합은 계정 주인이 정했다(2026-12-26). 국내는 해외와 배경, 강조색을 맞바꾼다
 THEMES = {
-    "해외 야구": ("#0f2a4a", "#ff6b4a", SEAM), "국내 야구": ("#7a1f2b", "#ffd166", SEAM),
-    "해외 농구": ("#2b1a4d", "#ff9f1c", HOOP), "국내 농구": ("#8a3d0c", "#ffe08a", HOOP),
-    "해외 축구": ("#0c3b2e", "#b8f34a", PITCH), "국내 축구": ("#123a8c", "#ffd23f", PITCH),
-    "스포츠 이슈": ("#1b1b1f", "#45e0c8", TRACK),
+    "해외 야구": ("#0b1f45", "#ff4b55", "#ffffff", SEAM), "국내 야구": ("#e23648", "#0a1a3d", "#ffffff", SEAM),
+    "해외 축구": ("#0b5a33", "#ffd92e", "#ffffff", PITCH), "국내 축구": ("#ffd92e", "#0b6b3a", "#10291b", PITCH),
+    "해외 농구": ("#1440a8", "#ffd21f", "#ffffff", HOOP), "국내 농구": ("#ffc919", "#1440a8", "#101d42", HOOP),
+    "스포츠 이슈": ("#1b1b1f", "#45e0c8", "#ffffff", TRACK),
 }
 CSS = """@font-face{font-family:P;src:url(%s);font-weight:45 920}*{box-sizing:border-box;margin:0;padding:0}
 body{width:1080px;font-family:P;word-break:keep-all;letter-spacing:-.025em}
-.c{width:1080px;height:1350px;position:relative;overflow:hidden;padding:84px;background:var(--bg);color:#fff;display:flex;flex-direction:column}
-.c>*{position:relative}.c>svg{position:absolute;left:0;top:0;fill:none;stroke:#fff;stroke-width:5;opacity:.1}
+.c{width:1080px;height:1350px;position:relative;overflow:hidden;padding:84px;background:var(--bg);color:var(--fg);display:flex;flex-direction:column}
+.c>*{position:relative}.c>svg{position:absolute;left:0;top:0;fill:none;stroke:var(--fg);stroke-width:5;opacity:.1}
 .top{display:flex;justify-content:space-between;font-size:32px;font-weight:700}.top b{color:var(--ac)}
 .main{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0}
 h1{font-size:124px;line-height:1.1;font-weight:850;letter-spacing:-.045em}h2{font-size:78px;line-height:1.2;font-weight:830;letter-spacing:-.04em}
 .date{font-size:40px;font-weight:700;color:var(--ac);margin-bottom:26px}
-.list{margin-top:60px}.list div{border-top:2px solid #ffffff55;padding:21px 0;font-size:42px;font-weight:650;line-height:1.35;display:flex;gap:28px}.list span{color:var(--ac);font-weight:850;width:34px;flex:none}
+.list{margin-top:60px}.list div{border-top:2px solid color-mix(in srgb,var(--fg) 33%%,transparent);padding:21px 0;font-size:42px;font-weight:650;line-height:1.35;display:flex;gap:28px}.list span{color:var(--ac);font-weight:850;width:34px;flex:none}
 .stat{margin-top:44px;display:flex;align-items:baseline;gap:26px;flex-wrap:wrap}.stat b{font-size:142px;line-height:1.05;font-weight:880;color:var(--ac);letter-spacing:-.05em}.stat i{font-style:normal;font-size:38px;font-weight:600}
 ul{list-style:none;margin-top:44px}li{font-size:43px;line-height:1.45;font-weight:550;padding-left:38px;position:relative;margin-bottom:20px}li:before{content:"";position:absolute;left:0;top:23px;width:15px;height:15px;background:var(--ac)}
-table{margin-top:48px;width:100%%;border-collapse:collapse;font-size:39px;font-weight:600}td,th{padding:20px 8px;border-top:2px solid #ffffff44;text-align:left;font-variant-numeric:tabular-nums}th{color:var(--ac);font-size:32px;border:0}
+table{margin-top:48px;width:100%%;border-collapse:collapse;font-size:39px;font-weight:600}td,th{padding:20px 8px;border-top:2px solid color-mix(in srgb,var(--fg) 27%%,transparent);text-align:left;font-variant-numeric:tabular-nums}th{color:var(--ac);font-size:32px;border:0}
 .foot{display:flex;justify-content:space-between;font-size:27px;font-weight:500;gap:30px}.foot span:last-child{text-align:right;opacity:.8}""" % FONT
 
 
@@ -57,7 +57,7 @@ def card(spec, c, n, total):
         if c.get("points"):
             main += "<ul>" + "".join(f"<li>{esc(p)}</li>" for p in c["points"]) + "</ul>"
     source = f"자료: {esc(c['source'])}" if c.get("source") else ""
-    art = THEMES[spec["category"]][2]
+    art = THEMES[spec["category"]][3]
     return (f'<section class="c"><svg width="1080" height="1350">{art}</svg>'
             f'<div class="top"><b>{esc(spec["category"])}</b><span>{n} / {total}</span></div><div class="main">{main}</div>'
             f'<div class="foot"><span>@sportz.korea</span><span>{source}</span></div></section>')
@@ -85,7 +85,7 @@ def main():
     folder = Path(sys.argv[1]).resolve()
     spec = json.loads((folder / "cards.json").read_text(encoding="utf-8"))
     check(spec)
-    bg, ac, _ = THEMES[spec["category"]]
+    bg, ac, fg, _ = THEMES[spec["category"]]
     n = len(spec["cards"])
     body = "".join(card(spec, c, i, n) for i, c in enumerate(spec["cards"], 1))
     # 넘친 카드는 제목 속성에 적어 두고 아래에서 읽는다
@@ -96,7 +96,7 @@ def main():
         sys.exit("Chrome을 찾지 못했습니다.")
     with tempfile.TemporaryDirectory() as tmp:
         page, shot = Path(tmp) / "cards.html", Path(tmp) / "all.png"
-        page.write_text(f'<!doctype html><meta charset="utf-8"><style>:root{{--bg:{bg};--ac:{ac}}}{CSS}</style><body>{body}{probe}', encoding="utf-8")
+        page.write_text(f'<!doctype html><meta charset="utf-8"><style>:root{{--bg:{bg};--ac:{ac};--fg:{fg}}}{CSS}</style><body>{body}{probe}', encoding="utf-8")
         run = [chrome, "--headless=new", "--no-sandbox", "--hide-scrollbars", "--allow-file-access-from-files",
                "--virtual-time-budget=4000", f"--window-size={W},{H * n}"]
         dom = subprocess.run([*run, "--dump-dom", page.as_uri()], check=True, capture_output=True, text=True, timeout=120).stdout
