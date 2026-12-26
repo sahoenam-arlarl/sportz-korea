@@ -10,5 +10,23 @@
   "credit": "Explicit, CC BY-SA 4.0",
   "photo_page": "https://commons.wikimedia.org/wiki/File:260418_FC_서울_vs_대전_(Masatoshi_Ishida).jpg",
   "taken": "2026-04-18"
+ },
+ "lebron-james.jpg": {
+  "name": "르브론 제임스 (2024 파리올림픽 미국 대표)",
+  "credit": "Clément Bardot 2024, CC BY-SA 4.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:LeBron_James,_Olympic_Games_2024.jpg",
+  "taken": "2024-08-03"
+ },
+ "bronny-james.jpg": {
+  "name": "브로니 제임스 (LA 레이커스)",
+  "credit": "Erik Drost, CC BY 4.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Bronny_James_Jr._(55095819166).jpg",
+  "taken": "2026-01-28"
+ },
+ "wembanyama.jpg": {
+  "name": "빅토르 웸반야마 (샌안토니오)",
+  "credit": "Daiei Onoguchi, CC BY 4.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg",
+  "taken": "2025-12-14"
  }
 }

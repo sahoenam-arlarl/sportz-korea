@@ -1,0 +1,93 @@
+{
+ "category": "스포츠 이슈",
+ "date": "12월 26일 토요일",
+ "topic": "NBA 성탄절: 르브론-브로니 첫 부자 맞대결, 웸반야마 41점",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "아버지와 아들이\n적으로 만난 날",
+   "items": [
+    "르브론과 브로니, 사상 첫 부자 맞대결",
+    "웸반야마 41점, 뉴욕에 2점 차 승리",
+    "보스턴 11연승 등 다른 경기 결과"
+   ],
+   "image": "photos/lebron-james.jpg",
+   "focus": "50% 12%",
+   "credit": "Clément Bardot 2024, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:LeBron_James,_Olympic_Games_2024.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "르브론 대 브로니,\nNBA 첫 부자 맞대결",
+   "stat": {
+    "value": "126:104",
+    "label": "필라델피아 : LA 레이커스"
+   },
+   "points": [
+    "미국 4대 프로스포츠를 통틀어 처음",
+    "아버지 24점 12리바운드 6어시스트, 아들 7점",
+    "르브론 “아들이 무척 자랑스럽다”"
+   ],
+   "source": "뉴스핌, 뉴스1, NBA.com",
+   "image": "photos/bronny-james.jpg",
+   "focus": "50% 45%",
+   "credit": "Erik Drost, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Bronny_James_Jr._(55095819166).jpg"
+  },
+  {
+   "type": "issue",
+   "title": "웸반야마 41점,\n마지막 63초에 8점",
+   "stat": {
+    "value": "93:91",
+    "label": "샌안토니오 : 뉴욕"
+   },
+   "points": [
+    "41점 13리바운드로 승리를 이끎",
+    "샌안토니오는 16점 차 리드를 날렸다가 다시 승리",
+    "뉴욕 브런슨은 32점"
+   ],
+   "source": "CBS스포츠, NBA.com",
+   "image": "photos/wembanyama.jpg",
+   "focus": "50% 18%",
+   "credit": "Daiei Onoguchi, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "성탄절 다른 경기",
+   "table": [
+    [
+     "경기",
+     "점수",
+     "최다 득점"
+    ],
+    [
+     "보스턴 : 마이애미",
+     "131:85",
+     "테이텀 30점"
+    ],
+    [
+     "오클라호마시티 : 미네소타",
+     "114:107",
+     "길저스알렉산더 38점"
+    ]
+   ],
+   "points": [
+    "보스턴은 11연승",
+    "르브론은 성탄절 통산 최다 어시스트 1위에 올라"
+   ],
+   "source": "NBA.com",
+   "image": "photos/net.jpg",
+   "focus": "50% 50%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/2169302/"
+  }
+ ],
+ "caption": "🏀 아버지와 아들이 적으로 만난 날\n\n1️⃣ 르브론 제임스(필라델피아)와 아들 브로니(LA 레이커스)가 성탄절 경기에서 맞붙었습니다. 미국 4대 프로스포츠 사상 첫 부자 맞대결입니다.\n2️⃣ 웸반야마는 41점을 넣어 샌안토니오의 93-91 승리를 이끌었습니다.\n3️⃣ 보스턴은 마이애미를, 오클라호마시티는 미네소타를 꺾었습니다.\n\n경기 날짜는 현지시간 12월 25일입니다.\n이 부자의 다음 맞대결은 누가 이길까요?\n\n출처: 뉴스핌, 뉴스1, NBA.com, CBS스포츠\n사진: Clément Bardot(CC BY-SA 4.0, 2024년), Erik Drost(CC BY 4.0), Daiei Onoguchi(CC BY 4.0), Pexels(참고 이미지)\n12월 26일 오후 2시 30분 기준\n\n#스포츠뉴스 #NBA #르브론 #브로니제임스 #웸반야마",
+ "sources": [
+  "https://newspim.com/news/view/20261226000038",
+  "https://www.news1.kr/sports/basketball/6399002",
+  "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights",
+  "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+ ]
+}
