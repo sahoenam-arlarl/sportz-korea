@@ -35,14 +35,21 @@ h1{font-size:124px;line-height:1.1;font-weight:850;letter-spacing:-.045em}h2{fon
 .stat{margin-top:44px;display:flex;align-items:baseline;gap:26px;flex-wrap:wrap}.stat b{font-size:142px;line-height:1.05;font-weight:880;color:var(--ac);letter-spacing:-.05em}.stat i{font-style:normal;font-size:38px;font-weight:600}
 ul{list-style:none;margin-top:44px}li{font-size:43px;line-height:1.45;font-weight:550;padding-left:38px;position:relative;margin-bottom:20px}li:before{content:"";position:absolute;left:0;top:23px;width:15px;height:15px;background:var(--ac)}
 table{margin-top:48px;width:100%%;border-collapse:collapse;font-size:39px;font-weight:600}td,th{padding:20px 8px;border-top:2px solid color-mix(in srgb,var(--fg) 27%%,transparent);text-align:left;font-variant-numeric:tabular-nums}th{color:var(--ac);font-size:32px;border:0}
-.foot{display:flex;justify-content:space-between;font-size:27px;font-weight:500;gap:30px}.foot span:last-child{text-align:right;opacity:.8}""" % FONT
+.shot{position:absolute!important;left:0;top:0;width:1080px;overflow:hidden}.shot img{width:100%%;height:100%%;object-fit:cover;display:block}
+.full .shot{height:900px}.full .shot:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 38%%,color-mix(in srgb,var(--bg) 70%%,transparent) 66%%,var(--bg) 96%%)}
+.full .top>*,.full .date{background:var(--bg);padding:10px 20px;align-self:flex-start}
+.full .main{justify-content:flex-end;padding-bottom:44px}.full .list{margin-top:36px}.full .list div{padding:15px 0;font-size:39px}.full h1{font-size:116px}
+.half .shot{height:640px;border-bottom:14px solid var(--ac)}.half .main{margin-top:548px;justify-content:center}.half .top{position:absolute;left:0;right:0;top:0;padding:40px 48px}
+.half .top>*{background:var(--bg);padding:10px 20px}.half h2{font-size:66px}.half .stat{margin-top:18px}.half .stat b{font-size:100px}.half .stat i{font-size:34px}.half ul{margin-top:22px}.half li{font-size:38px;margin-bottom:10px;line-height:1.38}.half li:before{top:19px}
+.half table{margin-top:20px;font-size:35px}.half td,.half th{padding:12px 8px}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;font-size:23px;font-weight:500;gap:30px}.foot span:last-child{text-align:right;opacity:.8}""" % FONT
 
 
 def esc(s):
     return html.escape(str(s)).replace("\n", "<br>")
 
 
-def card(spec, c, n, total):
+def card(spec, c, n, total, folder):
     if c["type"] == "cover":
         items = "".join(f"<div><span>{i}</span>{esc(t)}</div>" for i, t in enumerate(c["items"], 1))
         main = f'<div class="date">{esc(spec["date"])}</div><h1>{esc(c["title"])}</h1><div class="list">{items}</div>'
@@ -56,14 +63,19 @@ def card(spec, c, n, total):
             main += "".join("<tr>" + "".join(f"<td>{esc(x)}</td>" for x in r) + "</tr>" for r in rows[1:]) + "</table>"
         if c.get("points"):
             main += "<ul>" + "".join(f"<li>{esc(p)}</li>" for p in c["points"]) + "</ul>"
-    source = f"자료: {esc(c['source'])}" if c.get("source") else ""
-    art = THEMES[spec["category"]][3]
-    return (f'<section class="c"><svg width="1080" height="1350">{art}</svg>'
+    art = f'<svg width="1080" height="1350">{THEMES[spec["category"]][3]}</svg>'
+    kind = ""
+    if c.get("image"):  # 표지는 화면 전체, 나머지는 위쪽 절반이 사진
+        kind = " full" if c["type"] == "cover" else " half"
+        art += (f'<div class="shot"><img src="{(folder / c["image"]).as_uri()}" '
+                f'style="object-position:{esc(c.get("focus", "50% 50%"))}"></div>')
+    note = " · ".join(x for x in (c.get("source") and f"자료 {c['source']}", c.get("credit") and f"사진 {c['credit']}") if x)
+    return (f'<section class="c{kind}">{art}'
             f'<div class="top"><b>{esc(spec["category"])}</b><span>{n} / {total}</span></div><div class="main">{main}</div>'
-            f'<div class="foot"><span>@sportz.korea</span><span>{source}</span></div></section>')
+            f'<div class="foot"><span>@sportz.korea</span><span>{esc(note)}</span></div></section>')
 
 
-def check(spec):
+def check(spec, folder):
     """발행 전에 걸러야 할 형식 오류를 모두 모은다."""
     bad = []
     if spec["category"] not in THEMES:
@@ -73,6 +85,13 @@ def check(spec):
     if spec["cards"][0]["type"] != "cover":
         bad.append("첫 장은 cover여야 합니다")
     bad += [f"{i}장에 source가 없습니다" for i, c in enumerate(spec["cards"], 1) if c["type"] != "cover" and not c.get("source")]
+    for i, c in enumerate(spec["cards"], 1):
+        if c.get("image") and not (folder / c["image"]).exists():
+            bad.append(f"{i}장 사진 파일이 없습니다: {c['image']}")
+        if c.get("image") and not (c.get("credit") and c.get("photo_page")):
+            bad.append(f"{i}장 사진에 credit과 photo_page가 필요합니다")
+    if not spec["cards"][0].get("image"):
+        bad.append("표지에는 사진이 있어야 합니다")
     if not spec.get("sources"):
         bad.append("sources에 열어 본 주소가 없습니다")
     if len(re.findall(r"#\S+", spec["caption"])) > 5 or len(spec["caption"]) > 2200:
@@ -84,10 +103,10 @@ def check(spec):
 def main():
     folder = Path(sys.argv[1]).resolve()
     spec = json.loads((folder / "cards.json").read_text(encoding="utf-8"))
-    check(spec)
+    check(spec, folder)
     bg, ac, fg, _ = THEMES[spec["category"]]
     n = len(spec["cards"])
-    body = "".join(card(spec, c, i, n) for i, c in enumerate(spec["cards"], 1))
+    body = "".join(card(spec, c, i, n, folder) for i, c in enumerate(spec["cards"], 1))
     # 넘친 카드는 제목 속성에 적어 두고 아래에서 읽는다
     probe = ("<script>document.fonts.ready.then(()=>{document.body.dataset.over=[...document.querySelectorAll('.main')]"
              ".map((m,i)=>m.scrollHeight>m.clientHeight+2||m.scrollWidth>m.clientWidth+2?i+1:0).filter(Boolean).join(',')||'none'})</script>")
