@@ -1,0 +1,64 @@
+{
+ "category": "해외 농구",
+ "topic": "요키치, 2년 연속 성탄절 트리플더블",
+ "youtube_title": "요키치 2년 연속 성탄절 트리플더블, NBA 역대 두 번째",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "성탄절마다\n나오는 기록",
+   "line": "올해도 이 선수였다",
+   "clip": "assets/clips/basketball-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12787247/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "요키치",
+   "line": "14리바운드 14어시스트, 트리플더블",
+   "stat": {
+    "value": "22점",
+    "label": "덴버 116:108 골든스테이트"
+   },
+   "source": "CBS스포츠",
+   "image": "assets/players/jokic.jpg",
+   "focus": "50% 0%",
+   "credit": "Erik Drost 2022, CC BY 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_(51915710680).jpg"
+  },
+  {
+   "seconds": 2.5,
+   "title": "2년 연속은\n역대 두 번째",
+   "line": "첫 번째는 오스카 로버트슨",
+   "source": "CBS스포츠",
+   "clip": "assets/clips/basketball-dunk.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5275089/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "더 하면 통산 1위",
+   "line": "웨스트브룩의 209번을 넘어선다",
+   "stat": {
+    "value": "5번",
+    "label": "통산 트리플더블"
+   },
+   "source": "CBS스포츠",
+   "image": "assets/players/jokic-back.jpg",
+   "focus": "47% 0%",
+   "credit": "Erik Drost 2022, CC BY 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_(51913870437).jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "요키치, 역대\n최고 센터일까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/basketball-gym.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6254854/"
+  }
+ ],
+ "caption": "🏀 성탄절마다 나오는 기록, 올해도 요키치\n\n니콜라 요키치가 22점 14리바운드 14어시스트로 덴버의 116-108 승리를 이끌었습니다.\n2년 연속 성탄절 트리플더블은 오스카 로버트슨에 이어 역대 두 번째입니다.\n5번만 더 하면 웨스트브룩을 넘어 통산 트리플더블 단독 1위에 오릅니다.\n\n경기 날짜는 현지시간 12월 25일입니다.\n요키치는 역대 최고 센터일까요?\n\n출처: CBS스포츠\n사진: Erik Drost(CC BY 2.0, 2022년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #NBA #요키치 #덴버너기츠 #트리플더블",
+ "sources": [
+  "https://cbssports.com/nba/news/nba-christmas-2026-winners-losers"
+ ]
+}
