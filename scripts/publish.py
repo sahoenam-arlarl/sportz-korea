@@ -107,7 +107,8 @@ def release(folder, at, base, uid, parent, record="posted.json"):
 def write_history():
     rows = []
     for done in sorted(Path("posts").glob("*/posted*.json")):
-        kind, source = ("릴스", "reel.json") if done.name == "posted-reel.json" else ("카드", "cards.json")
+        kind = {"posted-reel.json": "릴스", "posted-youtube.json": "쇼츠"}.get(done.name, "카드")
+        source = "cards.json" if kind == "카드" else "reel.json"
         posted = json.loads(done.read_text())
         spec = json.loads((done.parent / source).read_text(encoding="utf-8"))
         rows.append([done.parent.name, spec["category"], spec["topic"], posted["id"], posted.get("permalink", ""), kind])

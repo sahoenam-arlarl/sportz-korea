@@ -9,7 +9,6 @@ import json
 import os
 import subprocess
 import sys
-import tempfile
 import time
 from datetime import datetime
 from pathlib import Path
@@ -52,10 +51,10 @@ def register(base, uid, urls, caption):
 
 
 def prepare(folder, base, uid):
-    with tempfile.TemporaryDirectory() as tmp:
-        video = Path(tmp) / "reel.mp4"
-        subprocess.run([sys.executable, "scripts/reel.py", str(folder), str(video)], check=True)
-        urls = upload(video)
+    video = Path("out") / f"{folder.name}.mp4"  # 유튜브 쇼츠 단계가 이 파일을 그대로 쓴다
+    video.parent.mkdir(exist_ok=True)
+    subprocess.run([sys.executable, "scripts/reel.py", str(folder), str(video)], check=True)
+    urls = upload(video)
     caption = json.loads((folder / "reel.json").read_text(encoding="utf-8"))["caption"].strip()
     return register(base, uid, urls, caption)
 

@@ -52,6 +52,12 @@
 7. 릴스를 만들 시간이 모자라면 카드를 먼저 푸시하고, `reel.json`을 나중에 따로 푸시합니다. `caption`은 카드와 다르게 씁니다.
 연결만 확인하려면 Actions > reel-test를 실행합니다. 게시하지 않습니다.
 
+## 유튜브 쇼츠
+계정 주인이 릴스를 유튜브 https://www.youtube.com/@sportz_korea 에 쇼츠로도 올려 달라고 했습니다. (2026-12-26) 릴스가 올라간 뒤 같은 영상을 자동으로 공개 업로드합니다. 따로 할 일은 없습니다.
+- 제목은 `reel.json`의 `youtube_title`(없으면 `topic`), 설명은 `caption`입니다. 제목은 검색될 이름을 앞에 두고 40자 안팎으로 씁니다.
+- 시크릿: `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_REFRESH_TOKEN`(범위 youtube.upload, youtube.readonly). 없으면 쇼츠만 건너뜁니다. 연결 확인은 Actions > check-youtube.
+- 다른 채널의 토큰이면 올리지 않습니다. Google Cloud 앱이 '테스트' 상태면 토큰이 7일 뒤 끊기므로 '프로덕션'이어야 합니다.
+
 ## 카드 색
 종목별 색은 계정 주인이 정했습니다. (2026-12-26) 야구 빨강+네이비, 축구 초록+노랑, 농구 노랑+파랑.
 

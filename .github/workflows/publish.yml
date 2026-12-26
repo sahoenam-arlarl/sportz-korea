@@ -60,6 +60,13 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ vars.IG_USER_ID }}
+      - id: youtube
+        if: ${{ !cancelled() }}
+        run: python3 scripts/youtube.py
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
       - name: 발행 기록 저장
         if: always()
         run: |
@@ -75,6 +82,7 @@ jobs:
         run: python3 scripts/notify.py
         env:
           KIND: reel
+          YOUTUBE_OUTCOME: ${{ steps.youtube.outcome }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           POSTED_FOLDER: ${{ steps.publish.outputs.posted }}
