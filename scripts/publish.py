@@ -1,6 +1,6 @@
 """posts/<YYYY-MM-DD-HHMM>/ 카드를 폴더 이름의 시각(한국시간)에 발행한다.
 
-시각 전에 올라온 폴더는 기다렸다가 발행하고, 3시간 넘게 지난 폴더는 발행하지 않는다.
+시각 전에 올라온 폴더는 이미지를 미리 등록해 두고 기다렸다가 발행한다. 3시간 넘게 지난 폴더는 발행하지 않는다.
 posted.json이 있거나 같은 문구가 이미 계정에 올라가 있으면 다시 발행하지 않는다.
 """
 import csv
@@ -41,29 +41,56 @@ def ready(base, container):
         if status == "FINISHED":
             return
         if status in ("ERROR", "EXPIRED"):
-            sys.exit(f"이미지 처리 실패: {container} {status}")
+            raise ApiError(f"이미지 처리 실패: {container} {status}")
         time.sleep(10)
-    sys.exit(f"이미지 처리 시간 초과: {container}")
+    raise ApiError(f"이미지 처리 시간 초과: {container}")
 
 
-def publish(folder, base, uid, raw):
-    caption = (folder / "caption.txt").read_text(encoding="utf-8").strip()
-    done = folder / "posted.json"
+def register(base, uid, image):
+    """이미지 하나를 인스타그램에 등록한다. 아직 게시되지 않으므로 실패하면 다시 해도 중복되지 않는다.
+
+    인스타그램이 이미지 주소를 가끔 읽지 못해서 두 주소를 번갈아 쓴다.
+    """
+    repo, sha = os.environ["GITHUB_REPOSITORY"], subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+    hosts = (f"https://raw.githubusercontent.com/{repo}/{sha}", f"https://cdn.jsdelivr.net/gh/{repo}@{sha}")
+    for n, pause in enumerate((10, 20, 40, 60, 90, 0)):
+        try:
+            item = call(base, f"{uid}/media", image_url=f"{hosts[n % 2]}/{image.as_posix()}", is_carousel_item="true")["id"]
+            ready(base, item)
+            return item
+        except ApiError as e:
+            print(f"{image}: {n + 1}번째 등록 실패: {e}", flush=True)
+            last = e
+            time.sleep(pause)
+    raise last
+
+
+def already_posted(folder, base, uid, caption):
     for m in call(base, f"{uid}/media?fields=id,caption,permalink&limit=20").get("data", []):
         if m.get("caption", "").strip() == caption:
-            done.write_text(json.dumps({"id": m["id"], "permalink": m.get("permalink", "")}))
+            (folder / "posted.json").write_text(json.dumps({"id": m["id"], "permalink": m.get("permalink", "")}))
             print("이미 올라가 있어 기록만 남깁니다:", folder)
-            return
+            return True
+    return False
+
+
+def publish(folder, at, base, uid):
+    caption = (folder / "caption.txt").read_text(encoding="utf-8").strip()
+    if already_posted(folder, base, uid, caption):
+        return
     images = sorted(folder.glob("[0-9][0-9].jpg"))
     if not 2 <= len(images) <= 10:
         sys.exit(f"{folder}: 이미지는 2~10장이어야 합니다 (현재 {len(images)}장)")
-    children = [call(base, f"{uid}/media", image_url=f"{raw}/{p.as_posix()}", is_carousel_item="true")["id"] for p in images]
-    for c in children:
-        ready(base, c)
+    children = [register(base, uid, p) for p in images]
     parent = call(base, f"{uid}/media", media_type="CAROUSEL", children=",".join(children), caption=caption)["id"]
     ready(base, parent)
-    posted = {"id": call(base, f"{uid}/media_publish", creation_id=parent)["id"]}
-    done.write_text(json.dumps(posted))  # 중복 발행을 막기 위해 가장 먼저 기록한다
+    wait = (at - datetime.now(KST)).total_seconds()
+    if wait > 0:
+        print(f"{folder}: 준비를 마쳤습니다. {int(wait // 60)}분 뒤 발행합니다.", flush=True)
+        time.sleep(wait)
+    done = folder / "posted.json"
+    posted = {"id": call(base, f"{uid}/media_publish", creation_id=parent)["id"]}  # 중복을 막기 위해 이 요청은 다시 보내지 않는다
+    done.write_text(json.dumps(posted))
     try:
         posted["permalink"] = call(base, f"{posted['id']}?fields=permalink")["permalink"]
         done.write_text(json.dumps(posted))
@@ -91,16 +118,10 @@ def main():
         print("발행할 것이 없습니다.")
         return
     base, uid = find_account()
-    sha = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
-    raw = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{sha}"
     finished = []
     try:
         for at, folder in todo:
-            wait = (at - datetime.now(KST)).total_seconds()
-            if wait > 0:
-                print(f"{folder}: {int(wait // 60)}분 뒤 발행합니다.", flush=True)
-                time.sleep(wait)
-            publish(folder, base, uid, raw)
+            publish(folder, at, base, uid)
             finished.append(folder.as_posix())
     except ApiError as e:
         sys.exit(str(e))
