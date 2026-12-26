@@ -1,0 +1,75 @@
+{
+ "category": "해외 야구",
+ "topic": "오타니의 답은 투타겸업 계속, 2027년에도 던지고 친다",
+ "youtube_title": "오타니, 2027년에도 투타겸업 계속한다",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "오타니,\n이제 투수 그만?",
+   "line": "부상에 멈춘 2026년",
+   "clip": "assets/clips/baseball-pitch.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182923/",
+   "start": 0.5
+  },
+  {
+   "seconds": 3,
+   "title": "마운드에서",
+   "line": "14경기에 선발 등판",
+   "stat": {
+    "value": "1.79",
+    "label": "2026 평균자책점"
+   },
+   "source": "MLB트레이드루머스",
+   "image": "assets/players/ohtani.jpg",
+   "focus": "50% 0%",
+   "credit": "All-Pro Reels 2024, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Dodgers_at_Nationals_(53677192000)_(cropped).jpg"
+  },
+  {
+   "seconds": 2.5,
+   "title": "그런데 7월,\n등판이 멈췄다",
+   "line": "무릎 부상에 이두근 염증까지",
+   "clip": "assets/clips/baseball-field.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182776/"
+  },
+  {
+   "seconds": 3,
+   "title": "타석에서",
+   "line": "내셔널리그 MVP 투표 2위",
+   "stat": {
+    "value": "30홈런",
+    "label": "2026시즌"
+   },
+   "source": "MLB트레이드루머스",
+   "image": "assets/players/ohtani.jpg",
+   "focus": "85% 0%",
+   "credit": "All-Pro Reels 2024, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Dodgers_at_Nationals_(53677192000)_(cropped).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "그의 답은\n투타겸업 계속",
+   "line": "“가장 큰 목표는 포스트시즌”",
+   "source": "MLB트레이드루머스",
+   "image": "assets/players/ohtani-angels.jpg",
+   "focus": "50% 0%",
+   "credit": "Mogami Kariya 2022, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Shohei_Ohtani_(52252188505).jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "내년 오타니,\n몇 승 할까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/baseball-bat.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182772/"
+  }
+ ],
+ "caption": "⚾ 오타니, 이제 투수는 그만둘까요?\n\n오타니 쇼헤이의 답은 “투타겸업 계속”이었습니다.\n올해 14경기 평균자책점 1.79, 30홈런을 기록했지만 7월 3일 이후 부상으로 마운드에 서지 못했습니다.\nNHK 인터뷰에서 가장 큰 목표는 포스트시즌이라고 말했습니다.\n\n내년 오타니는 몇 승을 할까요?\n\n출처: MLB트레이드루머스, NBC스포츠\n사진: All-Pro Reels(CC BY-SA 2.0, 2024년), Mogami Kariya(CC BY-SA 2.0, 2022년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #오타니 #MLB #다저스 #메이저리그",
+ "sources": [
+  "https://www.mlbtraderumors.com/2026/12/shohei-ohtani-discusses-2026-season-plans-to-remain-as-two-way-player.html",
+  "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-26/shohei-ohtani-plans-to-remain-a-two-way-player"
+ ]
+}
