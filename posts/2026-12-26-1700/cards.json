@@ -1,0 +1,80 @@
+{
+ "category": "스포츠 이슈",
+ "date": "12월 26일 토요일",
+ "topic": "2026 한국 스포츠 결산: 손흥민 59호 골, 안세영 73승 2패, 최가온·김길리 올림픽 금메달",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "기록으로 남은\n2026년",
+   "items": [
+    "손흥민, 한국 A매치 최다 골 새 주인",
+    "안세영, 75경기에서 단 2패",
+    "최가온과 김길리, 넘어져도 금메달"
+   ],
+   "image": "photos/son-cover.jpg",
+   "focus": "50% 15%",
+   "credit": "Bryan Berlin, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Son_Heung-min_NYCFC_v_LAFC_17_October_2026-139.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "손흥민 새 역사,\n대표팀은 5할 아래로",
+   "stat": {
+    "value": "59골",
+    "label": "한국 A매치 통산 최다"
+   },
+   "points": [
+    "10월 6일 우즈베키스탄전 프리킥 골",
+    "차범근의 58골을 넘어 단독 1위",
+    "대표팀은 6승 1무 6패, 8년 만에 승률 5할 미만"
+   ],
+   "source": "파이낸셜뉴스, 뉴스1",
+   "image": "photos/son-run.jpg",
+   "focus": "50% 15%",
+   "credit": "Bryan Berlin, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Son_Heung-min_NYCFC_v_LAFC_17_October_2026-174.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "안세영, 75번 싸워\n73번 이겼다",
+   "stat": {
+    "value": "97.33%",
+    "label": "2026시즌 승률"
+   },
+   "points": [
+    "한 시즌 50경기 이상 기준 역대 최고 승률",
+    "10월 통산 47회째 우승, 여자 단식 최다 기록 경신",
+    "아시안게임 여자 단식 첫 2연패"
+   ],
+   "source": "스포츠한국, 주간한국",
+   "image": "photos/an-seyoung.jpg",
+   "focus": "50% 25%",
+   "credit": "KOCIS 2023, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Hangzhou_AsianGames_Team_Korea_05_(An_Se-young).jpg"
+  },
+  {
+   "type": "issue",
+   "title": "넘어지고 일어선\n최가온과 김길리",
+   "stat": {
+    "value": "90.25점",
+    "label": "최가온 결승 3차 시기"
+   },
+   "points": [
+    "최가온, 한국 올림픽 설상 종목 첫 금메달",
+    "김길리, 세 번 넘어지고도 쇼트트랙 2관왕"
+   ],
+   "source": "스포츠한국, 주간한국",
+   "image": "photos/snowboard.jpg",
+   "focus": "50% 50%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/29232722/"
+  }
+ ],
+ "caption": "🇰🇷 기록으로 남은 2026년\n\n1️⃣ 손흥민이 10월 우즈베키스탄전에서 A매치 59호 골을 넣어 차범근(58골)을 넘었습니다. 대표팀은 6승 1무 6패로 2018년 이후 처음 승률 5할을 밑돌았습니다.\n2️⃣ 안세영은 75경기 73승 2패, 승률 97.33%로 시즌을 마쳤습니다. 한 시즌 50경기 이상 기준 역대 최고입니다.\n3️⃣ 2월 동계올림픽에서 최가온은 한국 설상 종목 첫 금메달을, 김길리는 쇼트트랙 2관왕을 차지했습니다.\n\n여러분이 꼽는 올해 최고의 장면은 무엇인가요?\n\n출처: 파이낸셜뉴스, 뉴스1, 스포츠한국, 주간한국\n사진: Bryan Berlin(CC BY-SA 4.0), KOCIS(CC BY-SA 2.0, 2023년), Pexels(참고 이미지)\n12월 26일 오후 4시 30분 기준\n\n#스포츠뉴스 #손흥민 #안세영 #최가온 #김길리",
+ "sources": [
+  "https://fnnews.com/news/202612261217371536",
+  "https://news1.kr/sports/soccer/6399013",
+  "https://www.hankooki.com/news/articleView.html?idxno=351582",
+  "https://weekly.hankooki.com/news/articleView.html?idxno=7200376"
+ ]
+}
