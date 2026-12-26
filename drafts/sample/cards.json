@@ -1,0 +1,14 @@
+{
+ "category": "해외 야구",
+ "date": "12월 26일 토요일",
+ "topic": "MLB 직장폐쇄, 스가노 일본 복귀, 로젠버그 에인절스 계약, 도밍게스 트레이드설",
+ "cards": [
+  {"type": "cover", "title": "멈춘 MLB,\n그래도 움직인다", "items": ["직장폐쇄, 협상은 해를 넘긴다", "스가노, 요미우리로 복귀", "전 키움 로젠버그, 에인절스행", "양키스 도밍게스 트레이드설"]},
+  {"type": "issue", "title": "직장폐쇄 협상,\n1월에나 다시", "stat": {"value": "3월 24일", "label": "예정된 2027 개막일"}, "points": ["12월 2일(현지시간) 직장폐쇄 시작", "17일 올해 마지막 협상에서 핵심 쟁점인 샐러리캡은 다루지 않음", "2월 9일 스프링캠프 일정도 불투명"], "source": "AP"},
+  {"type": "issue", "title": "스가노, 2년 만에\n요미우리로 복귀", "stat": {"value": "22승", "label": "MLB 두 시즌 통산"}, "points": ["직장폐쇄로 이적이 막히자 일본행 선택", "올해 콜로라도에서 팀 최다인 12승, 154⅓이닝", "등번호 18번, 목표는 일본시리즈 우승"], "source": "뉴스1, MLB트레이드루머스"},
+  {"type": "issue", "title": "전 키움 로젠버그,\n에인절스와 계약", "stat": {"value": "3.23", "label": "2025년 키움 평균자책점"}, "points": ["친정팀 에인절스와 마이너리그 계약", "2022년 에인절스에서 빅리그 데뷔", "올해 키움에서는 7경기 2패, 평균자책점 4.80"], "source": "뉴스핌"},
+  {"type": "issue", "title": "양키스 도밍게스,\n트레이드 문의 있었다", "stat": {"value": ".225", "label": "2026시즌 타율 (222타석)"}, "points": ["직장폐쇄 전 트레이드 문의를 받았다는 뉴욕포스트 보도", "양키스가 응할 만한 제안은 없었던 것으로 전해짐", "아직 보도 단계이며 확정된 이적은 아님"], "source": "뉴욕포스트 보도 인용, 야후스포츠"}
+ ],
+ "caption": "⚾ 멈춘 MLB, 그래도 움직인다\n\n1️⃣ MLB 직장폐쇄 협상은 1월에나 다시 열릴 전망입니다. 예정된 개막일은 3월 24일입니다.\n2️⃣ 스가노 도모유키가 2년 만에 요미우리로 돌아갑니다.\n3️⃣ 전 키움 투수 로젠버그가 에인절스와 마이너리그 계약을 맺었습니다.\n4️⃣ 양키스 도밍게스는 직장폐쇄 전 트레이드 문의가 있었다는 보도가 나왔습니다.\n\n개막이 제때 열릴까요? 댓글로 남겨 주세요.\n\n출처: AP, 뉴스1, 뉴스핌, MLB트레이드루머스, 야후스포츠\n12월 26일 오전 기준\n\n#스포츠뉴스 #해외야구 #MLB #메이저리그 #스가노",
+ "sources": ["https://www.thebanner.com/sports/orioles-mlb/mlb-lockout-bargaining-session-2026-22R3GZPOOZD7JICCUWKC6ACOZE/", "https://www.news1.kr/sports/overseas-baseball/6397938", "https://www.mlbtraderumors.com/2026/12/tomoyuki-sugano-signs-with-npbs-yomiuri-giants.html", "https://newspim.com/news/view/20261225000026", "https://sports.yahoo.com/mlb/articles/yankees-jasson-dominguez-trade-rumors-204111662.html"]
+}

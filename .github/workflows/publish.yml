@@ -1,0 +1,43 @@
+name: publish
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["posts/**/caption.txt"]
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      # 재실행해도 최신 posted.json을 보도록 항상 main을 받는다 (중복 발행 방지)
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: publish
+        run: python3 scripts/publish.py
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+      - name: 발행 기록 저장
+        if: always()
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add posts
+          if [ -d data ]; then git add data; fi
+          git diff --cached --quiet || (git commit -m "Record published post" && git pull --rebase && git push)
+      # 알림은 마지막에. 실패해도 발행 결과에 영향이 없다
+      - name: 텔레그램 알림
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 2
+        run: python3 scripts/notify.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          POSTED_FOLDER: ${{ steps.publish.outputs.posted }}
+          PUBLISH_OUTCOME: ${{ steps.publish.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
