@@ -1,0 +1,102 @@
+{
+ "category": "국내 농구",
+ "date": "12월 26일 토요일",
+ "topic": "성탄절 프로농구: 삼성 95-94 SK, 워니 최다 트리플더블, 이주영 29점, 소노 역전승",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "한 점 차로 갈린\n성탄절 농구",
+   "items": [
+    "삼성, SK 꺾고 공동 1위",
+    "워니, 최다 트리플더블 신기록",
+    "신인 이주영 29점, 역전승 주역",
+    "소노, 매진 홈경기서 역전승"
+   ],
+   "image": "photos/arena.jpg",
+   "focus": "50% 60%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/4500123/"
+  },
+  {
+   "type": "issue",
+   "title": "삼성, 한 점 차로\nSK 울렸다",
+   "stat": {
+    "value": "95:94",
+    "label": "12월 25일 잠실학생체육관"
+   },
+   "points": [
+    "종료 직전 SK 안영준의 동점 자유투가 빗나감",
+    "칸터 20점 15리바운드, 이관희 19점",
+    "16승 8패로 정관장과 공동 1위, 3연승"
+   ],
+   "source": "뉴스핌, 글로벌이코노믹",
+   "image": "photos/hoop.jpg",
+   "focus": "50% 45%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/37356516/"
+  },
+  {
+   "type": "issue",
+   "title": "졌지만 새 역사,\nSK 워니",
+   "stat": {
+    "value": "11번째",
+    "label": "KBL 개인 통산 최다 트리플더블"
+   },
+   "points": [
+    "삼성전 24점 15리바운드 12어시스트",
+    "종전 최다는 앨버트 화이트의 10회",
+    "SK는 한 점 차 패배로 2연승 마감"
+   ],
+   "source": "뉴스핌, 글로벌이코노믹",
+   "image": "photos/net.jpg",
+   "focus": "50% 32%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/16302772/"
+  },
+  {
+   "type": "issue",
+   "title": "신인 이주영 29점,\n가스공사 역전승",
+   "stat": {
+    "value": "77:72",
+    "label": "한국가스공사 : 창원 LG"
+   },
+   "points": [
+    "2쿼터 17점 차 열세를 뒤집음",
+    "이주영, 3점슛 7개로 데뷔 후 최다 득점",
+    "LG는 5연승에서 멈춤"
+   ],
+   "source": "제민일보, 매일신문",
+   "image": "photos/rim.jpg",
+   "focus": "60% 45%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/4925564/"
+  },
+  {
+   "type": "issue",
+   "title": "소노, 매진 홈에서\n역전승",
+   "stat": {
+    "value": "80:73",
+    "label": "고양 소노 : 울산 현대모비스"
+   },
+   "points": [
+    "전반 7점 차 열세를 3쿼터에 뒤집음",
+    "켐바오 21점으로 팀 최다 득점",
+    "시즌 11승 12패, 5할 승률까지 1승"
+   ],
+   "source": "스타뉴스, 스포츠Q",
+   "image": "photos/ball.jpg",
+   "focus": "50% 50%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/2529342/"
+  }
+ ],
+ "caption": "🏀 한 점 차로 갈린 성탄절 농구\n\n1️⃣ 삼성이 SK를 95-94로 꺾고 정관장과 공동 1위에 올랐습니다.\n2️⃣ SK 워니는 개인 통산 11번째 트리플더블로 KBL 최다 기록을 새로 썼습니다.\n3️⃣ 신인 이주영이 29점을 넣은 한국가스공사가 LG에 77-72로 역전승했습니다.\n4️⃣ 소노는 매진된 홈에서 현대모비스를 80-73으로 이겼습니다.\n\n성탄절 최고의 선수는 누구였나요? 댓글로 남겨 주세요.\n\n출처: 뉴스핌, 글로벌이코노믹, 제민일보, 매일신문, 스타뉴스, 스포츠Q\n사진: Pexels(참고 이미지)\n12월 25일 경기 종료 기준\n\n#스포츠뉴스 #프로농구 #KBL #서울삼성 #이주영",
+ "sources": [
+  "https://www.newspim.com/news/view/20261225000139",
+  "https://www.g-enews.com/article/Sports/2026/12/202612251956469900e30fcb1ba8_1",
+  "https://www.jemin.com/news/articleView.html?idxno=855171",
+  "https://www.imaeil.com/page/view/2026122516083373826",
+  "https://www.starnewskorea.com/sports/2026/12/26/2026122511130611397",
+  "https://www.newsq.co.kr/news/articleView.html?idxno=501514"
+ ]
+}
