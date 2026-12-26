@@ -47,7 +47,9 @@ def connect():
     """접근 토큰과 채널의 업로드 목록 ID를 돌려준다."""
     form = urllib.parse.urlencode({"client_id": SECRETS[NAMES[0]], "client_secret": SECRETS[NAMES[1]],
                                    "refresh_token": SECRETS[NAMES[2]], "grant_type": "refresh_token"}).encode()
-    token = send("https://oauth2.googleapis.com/token", form)[0]["access_token"]
+    answer = send("https://oauth2.googleapis.com/token", form)[0]
+    token, left = answer["access_token"], answer.get("refresh_token_expires_in")
+    print(f"갱신 토큰 만료: {f'{left / 86400:.1f}일 뒤' if left else '정해진 만료 없음'}")
     found = send(f"{API}/channels?part=snippet,contentDetails&mine=true", token=token)[0].get("items", [])
     seen = [c["snippet"].get("customUrl", c["snippet"]["title"]) for c in found]
     for c, name in zip(found, seen):
