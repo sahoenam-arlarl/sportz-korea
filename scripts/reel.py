@@ -11,7 +11,7 @@ import tempfile
 import wave
 import zlib
 from functools import lru_cache
-from multiprocessing import Pool
+from multiprocessing import get_context
 from pathlib import Path
 
 import numpy as np
@@ -313,7 +313,7 @@ def main():
                "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-g", "60",
                "-vf", "scale=out_color_matrix=bt709:out_range=tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                "-af", "loudnorm=I=-15:TP=-1.5", "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2", "-movflags", "+faststart", str(out)]
-        with Pool() as pool, subprocess.Popen(cmd, stdin=subprocess.PIPE) as ff:  # Pool을 먼저 만들어야 입력이 제대로 닫힌다
+        with get_context("fork").Pool() as pool, subprocess.Popen(cmd, stdin=subprocess.PIPE) as ff:  # Pool을 먼저 만들어야 입력이 제대로 닫힌다
             for data in pool.imap(encode, range(total), chunksize=4):
                 ff.stdin.write(data)
             ff.stdin.close()
