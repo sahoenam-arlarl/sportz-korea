@@ -1,0 +1,68 @@
+{
+ "category": "해외 야구",
+ "topic": "스쿠벌 투수 역대 최고액 계약",
+ "youtube_title": "투수 한 명에 4억 5000만 달러! 스쿠벌 메츠행",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "역대 가장\n비싼 투수",
+   "line": "메이저리그에서 나온 기록",
+   "clip": "assets/clips/baseball-pitch.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182923/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "타릭 스쿠벌, 메츠로",
+   "line": "9년 4억 5000만 달러",
+   "stat": {
+    "value": "4.5억 달러",
+    "label": "투수 역대 최고액"
+   },
+   "source": "AP",
+   "image": "assets/players/skubal.jpg",
+   "focus": "50% 40%",
+   "credit": "Sewageboy 2025, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:DET_at_LAA_2025_-_Skubal_(11)_(cropped).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "올해 12승 7패",
+   "line": "사이영상만 두 번 받았다",
+   "stat": {
+    "value": "2.72",
+    "label": "평균자책점"
+   },
+   "source": "AP",
+   "image": "assets/players/skubal-pitch.jpg",
+   "focus": "40% 50%",
+   "credit": "Jeffrey Hyde 2024, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Tarik_Skubal_(53947874625).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "종전 1위는 야마모토",
+   "line": "12년 계약, 다저스",
+   "stat": {
+    "value": "3.25억 달러",
+    "label": "이전 투수 최고액"
+   },
+   "source": "AP",
+   "clip": "assets/clips/baseball-field.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182776/"
+  },
+  {
+   "seconds": 3,
+   "title": "이 돈값을\n할 수 있을까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/baseball-bat.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182772/"
+  }
+ ],
+ "caption": "⚾ 역대 가장 비싼 투수, 타릭 스쿠벌\n\n메츠와 9년 4억 5000만 달러에 계약해 야마모토의 3억 2500만 달러를 넘어섰습니다. 올해 성적은 12승 7패, 평균자책점 2.72입니다.\n\n이 돈값을 할 수 있을까요?\n\n출처: AP\n사진: Sewageboy(CC BY-SA 4.0), Jeffrey Hyde(CC BY-SA 2.0), 디트로이트 시절\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #메이저리그 #MLB #스쿠벌 #메츠",
+ "sources": [
+  "https://abcnews.com/Sports/wireStory/tarik-skubal-new-york-mets-finalize-450-million-138456021"
+ ]
+}

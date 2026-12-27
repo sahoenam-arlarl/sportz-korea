@@ -1,0 +1,114 @@
+{
+ "category": "해외 야구",
+ "date": "12월 28일 월요일",
+ "topic": "MLB 겨울 결산: 스쿠벌 4억 5000만 달러, 구단별 지출, 아로사레나 미계약, 이정후와 베이더",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "멈춰 선 메이저리그\n그 전에 30억 달러",
+   "items": [
+    "스쿠벌, 투수 역대 최고액 계약",
+    "메츠가 쓴 돈 7억 4100만 달러",
+    "아로사레나는 아직 새 팀이 없다",
+    "이정후는 내년에도 우익수"
+   ],
+   "image": "photos/skubal.jpg",
+   "focus": "50% 5%",
+   "credit": "Sewageboy 2025, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:DET_at_LAA_2025_-_Skubal_(11)_(cropped).jpg"
+  },
+  {
+   "type": "issue",
+   "title": "스쿠벌, 9년 계약으로\n메츠에 갔다",
+   "stat": {
+    "value": "4억 5000만 달러",
+    "label": "투수 역대 최고액"
+   },
+   "points": [
+    "종전 최고는 야마모토의 3억 2500만 달러",
+    "올해 12승 7패, 평균자책점 2.72",
+    "사이영상 2회, 전 구단 트레이드 거부권"
+   ],
+   "source": "AP",
+   "image": "photos/skubal-pitch.jpg",
+   "focus": "42% 50%",
+   "credit": "Jeffrey Hyde 2024, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Tarik_Skubal_(53947874625).jpg"
+  },
+  {
+   "type": "issue",
+   "title": "직장폐쇄 전\n가장 많이 쓴 팀",
+   "table": [
+    [
+     "구단",
+     "지출"
+    ],
+    [
+     "메츠",
+     "7억 4100만 달러"
+    ],
+    [
+     "샌디에이고",
+     "약 4억 2600만 달러"
+    ],
+    [
+     "컵스",
+     "2억 5300만 달러"
+    ],
+    [
+     "토론토",
+     "2억 2950만 달러"
+    ]
+   ],
+   "source": "CBS스포츠",
+   "image": "photos/crowd.jpg",
+   "focus": "50% 40%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/32369040/"
+  },
+  {
+   "type": "issue",
+   "title": "남은 FA 1순위\n아로사레나",
+   "stat": {
+    "value": "26-26",
+    "label": "올해 홈런과 도루"
+   },
+   "points": [
+    "타율 0.281, 154경기 출전",
+    "필라델피아와 토론토가 어울리는 팀으로 꼽힌다",
+    "직장폐쇄가 끝나야 계약할 수 있다"
+   ],
+   "source": "더스코어, 팬사이디드",
+   "image": "photos/swing.jpg",
+   "focus": "50% 55%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/9845426/"
+  },
+  {
+   "type": "issue",
+   "title": "이정후 자리 옮기게 한\n베이더, 최악의 영입 혹평",
+   "stat": {
+    "value": "타율 0.170",
+    "label": "베이더의 올해 30경기"
+   },
+   "points": [
+    "샌프란시스코와 2년 2050만 달러 계약",
+    "스쿠터 사고로 발을 다쳐 시즌 마감",
+    "이정후는 2027년에도 우익수로 뛸 예정"
+   ],
+   "source": "마이데일리",
+   "image": "photos/bader.jpg",
+   "focus": "50% 8%",
+   "credit": "D. Benjamin Miller 2024, CC0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Harrison_Bader,_March_15,_2024_(1)_(cropped).jpg"
+  }
+ ],
+ "caption": "⚾ 직장폐쇄로 멈춘 메이저리그, 그 전에 쓴 돈은 약 30억 달러\n\n1️⃣ 스쿠벌이 메츠와 9년 4억 5000만 달러에 계약했습니다. 투수 역대 최고액입니다.\n2️⃣ 메츠가 7억 4100만 달러로 가장 많이 썼습니다.\n3️⃣ 26홈런 26도루를 올린 아로사레나는 아직 새 팀을 찾지 못했습니다.\n4️⃣ 샌프란시스코의 베이더 영입은 올해 최악의 결정 중 하나로 꼽혔습니다. 이정후는 내년에도 우익수로 뛸 예정입니다.\n\n가장 기대되는 계약은 무엇인가요?\n\n출처: AP, CBS스포츠, 더스코어, 팬사이디드, 마이데일리\n사진: Sewageboy(CC BY-SA 4.0), Jeffrey Hyde(CC BY-SA 2.0), D. Benjamin Miller(CC0), Pexels(참고 이미지). 선수 사진은 이전 소속팀 시절입니다.\n지출 규모는 12월 2일 보도 기준\n\n#스포츠뉴스 #메이저리그 #MLB #스쿠벌 #이정후",
+ "sources": [
+  "https://www.cbssports.com/mlb/news/mlb-offseason-lockout-free-agency-spending-mets-angels-astros/",
+  "https://abcnews.com/Sports/wireStory/tarik-skubal-new-york-mets-finalize-450-million-138456021",
+  "https://fansided.com/mlb/randy-arozarena-s-market-explained-why-former-all-star-doesn-t-have-a-new-home",
+  "https://www.thescore.com/mlb/news/3631152/re-ranking-top-15-remaining-mlb-free-agents",
+  "https://mydaily.co.kr/page/view/2026122623554690996"
+ ]
+}
