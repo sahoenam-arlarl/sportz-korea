@@ -1,0 +1,71 @@
+{
+ "category": "국내 축구",
+ "topic": "벤투의 전북, 2027 K리그 외국인 감독",
+ "youtube_title": "벤투가 K리그로! 2027 감독 전쟁",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "벤투가\nK리그로 온다",
+   "line": "2022 월드컵 16강을 이끈 감독",
+   "clip": "assets/clips/football-crowd.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31343045/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "벤투의 전북 현대",
+   "line": "26일 미드필더 서재민 영입",
+   "stat": {
+    "value": "5위",
+    "label": "전북의 올해 순위"
+   },
+   "source": "일간스포츠, 서울신문",
+   "image": "assets/places/jeonju.jpg",
+   "focus": "30% 50%",
+   "credit": "Paladisious 2016, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Jeonju_World_Cup_Stadium_2016.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "포항은 멜빈 불",
+   "line": "네덜란드 출신, 1987년생",
+   "stat": {
+    "value": "17년 만",
+    "label": "포항의 외국인 감독"
+   },
+   "source": "매일신문",
+   "image": "assets/places/pohang.jpg",
+   "focus": "50% 50%",
+   "credit": "WAKA77 2008, 퍼블릭 도메인",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Pohang080413_4.JPG"
+  },
+  {
+   "seconds": 3.5,
+   "title": "제주는 코스타",
+   "line": "벤투 대표팀의 수석코치였다",
+   "stat": {
+    "value": "2년 차",
+    "label": "내년 K리그"
+   },
+   "source": "서울신문",
+   "image": "assets/places/jeju.jpg",
+   "focus": "70% 50%",
+   "credit": "dokaspar, CC BY-SA 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Jeju_World_Cup_Stadium,_Jeju_Island.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "내년 우승 감독은\n누구일까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/football-kick.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/9431553/"
+  }
+ ],
+ "caption": "⚽ 벤투가 K리그로 옵니다\n\n2022 카타르 월드컵 16강을 이끈 벤투 감독이 전북을 맡습니다. 26일에는 인천 미드필더 서재민도 영입했습니다.\n포항은 17년 만의 외국인 감독 멜빈 불을, 제주는 벤투의 옛 수석코치 코스타를 앞세웁니다.\n\n내년 우승 감독은 누구일까요?\n\n출처: 일간스포츠, 서울신문, 매일신문\n사진: Paladisious(CC BY-SA 4.0), dokaspar(CC BY-SA 3.0), WAKA77(퍼블릭 도메인)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #K리그 #벤투 #전북현대 #포항스틸러스",
+ "sources": [
+  "https://isplus.com/article/view/isp202612260036",
+  "https://www.seoul.co.kr/news/sport/soccer/2026/12/24/20261224034002",
+  "https://www.imaeil.com/page/view/2026122222400719428"
+ ]
+}

@@ -28,5 +28,20 @@
   "name": "고시엔 구장(한신 홈)",
   "credit": "Yasu, CC BY-SA 3.0",
   "photo_page": "https://commons.wikimedia.org/wiki/File:Hanshin_Koshien_Stadium_on_the_ground_level.jpg"
+ },
+ "jeonju.jpg": {
+  "name": "전주월드컵경기장(전북 홈)",
+  "credit": "Paladisious 2016, CC BY-SA 4.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Jeonju_World_Cup_Stadium_2016.jpg"
+ },
+ "jeju.jpg": {
+  "name": "제주월드컵경기장(제주 홈)",
+  "credit": "dokaspar, CC BY-SA 3.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Jeju_World_Cup_Stadium,_Jeju_Island.jpg"
+ },
+ "pohang.jpg": {
+  "name": "포항 경기장, 2008년",
+  "credit": "WAKA77 2008, 퍼블릭 도메인",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Pohang080413_4.JPG"
  }
 }
