@@ -8,5 +8,25 @@
   "name": "세인트 제임스 파크 (뉴캐슬 홈)",
   "credit": "Arne Müseler, CC BY-SA 3.0 DE",
   "photo_page": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg"
+ },
+ "daegu-lions-park.jpg": {
+  "name": "대구 삼성라이온즈파크",
+  "credit": "Choi2451, CC BY-SA 4.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Daegu_Samsung_Lions_Park_on_June_10th,_2018.jpg"
+ },
+ "jamsil.jpg": {
+  "name": "잠실야구장",
+  "credit": "Christophe95, CC BY-SA 4.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Doosan_Bears_vs_LG_Twins_(3).jpg"
+ },
+ "munhak.jpg": {
+  "name": "문학야구장(SSG 홈)",
+  "credit": "redjef25, CC BY 2.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Munhak_Baseball_Stadium_20150711_SK_vs_Kia.jpg"
+ },
+ "koshien.jpg": {
+  "name": "고시엔 구장(한신 홈)",
+  "credit": "Yasu, CC BY-SA 3.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Hanshin_Koshien_Stadium_on_the_ground_level.jpg"
  }
 }

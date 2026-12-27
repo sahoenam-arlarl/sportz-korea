@@ -1,0 +1,69 @@
+{
+ "category": "국내 야구",
+ "topic": "프로야구 FA 총액 998억",
+ "youtube_title": "프로야구 FA 1000억까지 딱 2억! 구자욱 308억",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "프로야구 FA\n1000억까지 2억",
+   "line": "사상 첫 기록이 눈앞",
+   "clip": "assets/clips/baseball-bat.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182772/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "15명 계약 합계",
+   "line": "2022년 989억을 넘어 역대 최고",
+   "stat": {
+    "value": "998억",
+    "label": "올겨울 FA 총액"
+   },
+   "source": "스타뉴스, 제민일보",
+   "image": "assets/places/jamsil.jpg",
+   "focus": "45% 50%",
+   "credit": "Christophe95, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Doosan_Bears_vs_LG_Twins_(3).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "구자욱, SSG로",
+   "line": "8년 계약, KBO 역대 최대",
+   "stat": {
+    "value": "308억",
+    "label": "1위"
+   },
+   "source": "스타뉴스",
+   "clip": "assets/clips/baseball-field.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182776/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "원태인, 삼성 잔류",
+   "line": "4년 계약, 투수 FA 최대",
+   "stat": {
+    "value": "195억",
+    "label": "2위"
+   },
+   "source": "스타뉴스",
+   "image": "assets/places/daegu-lions-park.jpg",
+   "focus": "30% 50%",
+   "credit": "Choi2451, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Daegu_Samsung_Lions_Park_on_June_10th,_2018.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "남은 선수는 7명\n누가 채울까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/baseball-pitch.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182923/"
+  }
+ ],
+ "caption": "⚾ 프로야구 FA 1000억까지 2억 원 남았습니다\n\n올겨울 15명이 998억 원에 계약해 2022년의 989억 원을 넘었습니다.\n구자욱은 SSG와 8년 308억, 원태인은 삼성과 4년 195억입니다.\n아직 계약하지 않은 선수는 7명입니다.\n\n1000억을 채울 선수는 누구일까요?\n\n출처: 스타뉴스, 제민일보 (12월 23일 보도 기준)\n사진: Christophe95, Choi2451(CC BY-SA 4.0)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #프로야구 #KBO #FA #구자욱",
+ "sources": [
+  "https://www.starnewskorea.com/sports/2026/12/23/2026122308581582101",
+  "https://www.jemin.com/news/articleView.html?idxno=854159"
+ ]
+}
