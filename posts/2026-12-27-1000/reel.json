@@ -1,0 +1,66 @@
+{
+ "category": "해외 축구",
+ "topic": "김민수 3경기 연속골, 엄지성 3경기 연속 공격포인트",
+ "youtube_title": "김민수 3경기 연속골! 엄지성도 터진 박싱데이",
+ "scenes": [
+  {
+   "seconds": 3,
+   "title": "박싱데이에\n둘이 터졌다",
+   "line": "유럽의 한국 선수들",
+   "clip": "assets/clips/football-crowd.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31343045/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "레인저스 김민수",
+   "line": "스무 살, 킬마녹전 4:1 승리",
+   "stat": {
+    "value": "3경기",
+    "label": "연속골"
+   },
+   "source": "뉴스핌, 한스경제",
+   "image": "assets/places/ibrox.jpg",
+   "focus": "50% 50%",
+   "credit": "Lesterhobbes764, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Ibrox_Stadium,_Rangers_FC_(cropped).jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "팀은 공식전\n10연승 질주",
+   "line": "승점 48, 리그 선두",
+   "source": "뉴스핌",
+   "clip": "assets/clips/football-kick.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/9431553/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "스완지 엄지성",
+   "line": "코너킥으로 동점골을 도왔다",
+   "stat": {
+    "value": "6골 5도움",
+    "label": "올 시즌 리그"
+   },
+   "source": "한스경제",
+   "start": 1.5,
+   "clip": "assets/clips/football-crowd.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31343045/"
+  },
+  {
+   "seconds": 2.5,
+   "title": "대표팀에서도\n볼 수 있을까요?",
+   "line": "댓글로 남겨 주세요",
+   "start": 0,
+   "clip": "assets/clips/football-penalty.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12689679/"
+  }
+ ],
+ "caption": "⚽ 박싱데이에 한국 선수 둘이 터졌습니다\n\n스무 살 김민수(레인저스)는 킬마녹전에서 3경기 연속골을 넣었습니다. 팀은 공식전 10연승입니다.\n엄지성(스완지)은 울버햄프턴 원정에서 코너킥으로 동점골을 도와 3경기 연속 공격포인트를 올렸습니다.\n\n대표팀에서도 두 선수를 함께 볼 수 있을까요?\n\n출처: 뉴스핌, 한스경제\n사진: Lesterhobbes764(CC BY-SA 4.0)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #김민수 #엄지성 #레인저스 #해외축구",
+ "sources": [
+  "https://newspim.com/news/view/20261227000018",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=898527"
+ ]
+}

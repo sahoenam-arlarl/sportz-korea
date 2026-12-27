@@ -1,0 +1,136 @@
+{
+ "category": "해외 축구",
+ "date": "12월 27일 일요일",
+ "topic": "박싱데이: 김민수 3경기 연속골, 엄지성 5호 도움, 맨시티 승리, 리버풀 무승부",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "홀란도 김민수도\n박싱데이에 터졌다",
+   "items": [
+    "김민수, 3경기 연속골",
+    "엄지성, 3경기 연속 공격포인트",
+    "맨시티 승리, 선두와 3점 차",
+    "리버풀, 헐시티와 무승부"
+   ],
+   "image": "photos/haaland.jpg",
+   "focus": "50% 5%",
+   "credit": "pantkiewicz 2023, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Erling-Haaland-2023.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "스무 살 김민수,\n3경기 연속골",
+   "stat": {
+    "value": "4골 2도움",
+    "label": "레인저스에서 올 시즌"
+   },
+   "points": [
+    "킬마녹 원정 4:1 승리, 후반 25분 득점",
+    "팀은 리그 8연승, 승점 48로 선두",
+    "2위 셀틱과 승점 4점 차"
+   ],
+   "source": "뉴스핌, 미디어펜",
+   "image": "photos/ibrox.jpg",
+   "focus": "50% 45%",
+   "credit": "Lesterhobbes764, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Ibrox_Stadium,_Rangers_FC_(cropped).jpg"
+  },
+  {
+   "type": "issue",
+   "title": "엄지성 코너킥이\n스완지를 구했다",
+   "stat": {
+    "value": "6골 5도움",
+    "label": "올 시즌 리그 19경기"
+   },
+   "points": [
+    "울버햄프턴 원정 2:2 무승부",
+    "0:1로 뒤지던 후반 27분 동점골 도움",
+    "3경기 연속 공격포인트, 팀은 6위"
+   ],
+   "source": "한스경제",
+   "image": "photos/goal.jpg",
+   "focus": "40% 40%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/32101473/"
+  },
+  {
+   "type": "issue",
+   "title": "동점 내주고 1분도 안 돼\n도쿠가 결승골",
+   "stat": {
+    "value": "2:1",
+    "label": "맨시티 : 뉴캐슬"
+   },
+   "points": [
+    "홀란 1골 1도움으로 경기 최우수 선수",
+    "한 경기 덜 치른 선두 아스널과 승점 3점 차"
+   ],
+   "source": "야후스포츠",
+   "image": "photos/st-james-park.jpg",
+   "focus": "50% 45%",
+   "credit": "Arne Müseler, CC BY-SA 3.0 DE",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "박싱데이\n프리미어리그 결과",
+   "table": [
+    [
+     "경기",
+     "점수"
+    ],
+    [
+     "풀럼 : 브라이턴",
+     "0:4"
+    ],
+    [
+     "에버턴 : 선덜랜드",
+     "0:2"
+    ],
+    [
+     "애스턴 빌라 : 리즈",
+     "2:0"
+    ],
+    [
+     "토트넘 : 본머스",
+     "1:0"
+    ],
+    [
+     "입스위치 : 브렌트퍼드",
+     "0:0"
+    ]
+   ],
+   "source": "피시4뉴스",
+   "image": "photos/celebrate.jpg",
+   "focus": "50% 15%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/30666150/"
+  },
+  {
+   "type": "issue",
+   "title": "리버풀, 한 명 빠진\n47초 만에 실점",
+   "stat": {
+    "value": "1:1",
+    "label": "헐시티 : 리버풀"
+   },
+   "points": [
+    "다친 고메스가 규정상 1분간 나가 있던 사이 동점골",
+    "슈팅 21개로 1골, 리그 4위",
+    "31일 5위 애스턴 빌라와 맞대결"
+   ],
+   "source": "스포츠경향",
+   "image": "photos/run.jpg",
+   "focus": "42% 40%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/41439136/"
+  }
+ ],
+ "caption": "⚽ 홀란도 김민수도 박싱데이에 터졌다\n\n1️⃣ 레인저스 김민수가 킬마녹전에서 3경기 연속골을 넣었습니다. 팀은 4-1로 이겨 선두를 지켰습니다.\n2️⃣ 스완지 엄지성은 코너킥으로 시즌 5호 도움을 올렸습니다.\n3️⃣ 맨시티는 홀란의 1골 1도움으로 뉴캐슬을 2-1로 이겼습니다.\n4️⃣ 리버풀은 헐시티와 1-1로 비겼습니다.\n\n한국시간 26일 밤과 27일 새벽에 열린 경기입니다.\n오늘 최고의 활약은 누구였나요?\n\n출처: 뉴스핌, 미디어펜, 한스경제, 야후스포츠, 피시4뉴스, 스포츠경향\n사진: pantkiewicz(CC BY-SA 2.0, 2023년), Lesterhobbes764(CC BY-SA 4.0), Arne Müseler(CC BY-SA 3.0 DE), Pexels(참고 이미지)\n12월 27일 오전 9시 20분 기준\n\n#스포츠뉴스 #해외축구 #김민수 #엄지성 #프리미어리그",
+ "sources": [
+  "https://newspim.com/news/view/20261227000018",
+  "https://www.mediapen.com/news/view/1147277",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=898527",
+  "https://sports.yahoo.com/soccer/articles/match-report-player-ratings-newcastle-220800834.html",
+  "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/",
+  "https://sports.khan.co.kr/article/202612270854003/"
+ ]
+}
