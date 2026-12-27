@@ -1,0 +1,69 @@
+{
+ "category": "해외 농구",
+ "topic": "쿠퍼 플래그 최연소 40점 15도움",
+ "youtube_title": "스무 살에 41점 15도움! 쿠퍼 플래그 NBA 최연소 기록",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "NBA 역대\n최연소 기록",
+   "line": "스무 살 선수가 해냈다",
+   "clip": "assets/clips/basketball-dunk.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5275089/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "쿠퍼 플래그",
+   "line": "댈러스 매버릭스, 피닉스전",
+   "stat": {
+    "value": "41점 15도움",
+    "label": "역대 최연소 40점 15도움"
+   },
+   "source": "CBS 텍사스",
+   "image": "assets/players/flagg.jpg",
+   "focus": "50% 10%",
+   "credit": "Hameltion 2025, CC0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Duke_at_UNC,_Mar_2025,_Flagg.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "14점 차를 뒤집었다",
+   "line": "댈러스 117-109 피닉스",
+   "stat": {
+    "value": "15-2",
+    "label": "경기 막판 댈러스의 득점 흐름"
+   },
+   "source": "CBS 텍사스",
+   "image": "assets/players/flagg-dunk.jpg",
+   "focus": "50% 30%",
+   "credit": "Joe Loong 2025, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Duke_and_Wake_Forest_basketball_game,_2025-03-03_Wake_Forest_Cooper_Flagg_dunking_C_(cropped).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "자유투도 거의 완벽",
+   "line": "16개 던져 15개 성공",
+   "stat": {
+    "value": "4연승",
+    "label": "댈러스 시즌 19승 11패"
+   },
+   "source": "CBS 텍사스",
+   "clip": "assets/clips/basketball-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12787247/"
+  },
+  {
+   "seconds": 3,
+   "title": "플래그는 어디까지\n성장할까요?",
+   "line": "댓글로 남겨 주세요",
+   "image": "assets/players/flagg-dunk-wide.jpg",
+   "focus": "32% 50%",
+   "credit": "Joe Loong 2025, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Duke_and_Wake_Forest_basketball_game,_2025-03-03_Wake_Forest_Cooper_Flagg_dunking_B.jpg"
+  }
+ ],
+ "caption": "🏀 스무 살 쿠퍼 플래그, 41점 15도움\n\nNBA에서 40점 15도움을 올린 역대 최연소 선수가 됐습니다. 댈러스는 14점 차를 뒤집고 피닉스를 117-109로 꺾었습니다.\n\n플래그는 어디까지 성장할까요?\n\n출처: CBS 텍사스\n사진: Hameltion(CC0), Joe Loong(CC BY-SA 2.0), 듀크대 시절\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #NBA #농구 #쿠퍼플래그 #댈러스매버릭스",
+ "sources": [
+  "https://www.cbsnews.com/texas/news/cooper-flagg-dallas-mavericks-phoenix-suns-comeback-win-december-2026/"
+ ]
+}

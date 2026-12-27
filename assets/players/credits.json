@@ -112,5 +112,35 @@
   "name": "해리슨 베이더 (메츠 시절)",
   "credit": "D. Benjamin Miller 2024, CC0",
   "photo_page": "https://commons.wikimedia.org/wiki/File:Harrison_Bader,_March_15,_2024_(1)_(cropped).jpg"
+ },
+ "flagg.jpg": {
+  "name": "쿠퍼 플래그 (듀크대 시절)",
+  "credit": "Hameltion 2025, CC0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Duke_at_UNC,_Mar_2025,_Flagg.jpg"
+ },
+ "flagg-dunk.jpg": {
+  "name": "쿠퍼 플래그 덩크 (듀크대 시절)",
+  "credit": "Joe Loong 2025, CC BY-SA 2.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Duke_and_Wake_Forest_basketball_game,_2025-03-03_Wake_Forest_Cooper_Flagg_dunking_C_(cropped).jpg"
+ },
+ "flagg-dunk-wide.jpg": {
+  "name": "쿠퍼 플래그 덩크 전경 (듀크대 시절)",
+  "credit": "Joe Loong 2025, CC BY-SA 2.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Duke_and_Wake_Forest_basketball_game,_2025-03-03_Wake_Forest_Cooper_Flagg_dunking_B.jpg"
+ },
+ "booker.jpg": {
+  "name": "데빈 부커 (2022 올스타)",
+  "credit": "Erik Drost 2022, CC BY 2.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Devin_Booker_(2022_All-Star_Weekend).jpg"
+ },
+ "cunningham.jpg": {
+  "name": "케이드 커닝햄 (디트로이트)",
+  "credit": "Chensiyuan 2024, CC BY-SA 4.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:1_cade_cunningham_2024.jpg"
+ },
+ "sga.jpg": {
+  "name": "샤이 길저스알렉산더 (오클라호마시티)",
+  "credit": "All-Pro Reels 2022, CC BY-SA 2.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Shai_Gilgeous-Alexander_(51815871018)_(cropped).jpg"
  }
 }

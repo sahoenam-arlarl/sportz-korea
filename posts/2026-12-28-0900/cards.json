@@ -1,0 +1,132 @@
+{
+ "category": "해외 농구",
+ "date": "12월 28일 월요일",
+ "topic": "NBA: 플래그 41점 15도움 최연소 기록, 주전 빠진 오클라호마시티의 휴스턴 격파, 커닝햄 부상, 27일 결과",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "20살 플래그\n41점 15도움",
+   "items": [
+    "NBA 최연소 40점 15도움",
+    "8명 빠진 오클라호마시티의 이변",
+    "커닝햄, 최소 2주 더 결장",
+    "한눈에 보는 27일 경기 결과"
+   ],
+   "image": "photos/flagg.jpg",
+   "focus": "50% 5%",
+   "credit": "Hameltion 2025, CC0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Duke_at_UNC,_Mar_2025,_Flagg.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "14점 차를 뒤집은\n쿠퍼 플래그",
+   "stat": {
+    "value": "41점 15도움",
+    "label": "NBA 역대 최연소 기록"
+   },
+   "points": [
+    "댈러스가 피닉스에 117-109 역전승",
+    "자유투 16개 중 15개를 넣었다",
+    "댈러스는 4연승, 시즌 19승 11패"
+   ],
+   "source": "CBS 텍사스",
+   "image": "photos/flagg-dunk.jpg",
+   "focus": "50% 15%",
+   "credit": "Joe Loong 2025, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Duke_and_Wake_Forest_basketball_game,_2025-03-03_Wake_Forest_Cooper_Flagg_dunking_C_(cropped).jpg"
+  },
+  {
+   "type": "issue",
+   "title": "부커는 31점\n마지막 자유투가 아쉬웠다",
+   "stat": {
+    "value": "34.1점",
+    "label": "최근 7경기 평균 득점"
+   },
+   "points": [
+    "1분 14초 전, 2점 뒤진 상황",
+    "자유투 2개를 모두 놓쳤다",
+    "피닉스는 2연패, 시즌 15승 16패"
+   ],
+   "source": "CBS 텍사스",
+   "image": "photos/booker.jpg",
+   "focus": "50% 10%",
+   "credit": "Erik Drost 2022, CC BY 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Devin_Booker_(2022_All-Star_Weekend).jpg"
+  },
+  {
+   "type": "issue",
+   "title": "길저스알렉산더 없이도\n휴스턴을 잡았다",
+   "stat": {
+    "value": "119-102",
+    "label": "오클라호마시티 원정 승리"
+   },
+   "points": [
+    "발목을 삔 에이스 등 8명이 부상과 질병으로 결장",
+    "매케인 29점, 벤치 득점 48-15",
+    "휴스턴 센군은 36점 18리바운드"
+   ],
+   "source": "AP",
+   "image": "photos/sga.jpg",
+   "focus": "50% 8%",
+   "credit": "All-Pro Reels 2022, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Shai_Gilgeous-Alexander_(51815871018)_(cropped).jpg"
+  },
+  {
+   "type": "issue",
+   "title": "커닝햄 최소 2주 더 결장\n그래도 이긴 디트로이트",
+   "stat": {
+    "value": "3점슛 7개",
+    "label": "28점을 넣은 아이제아 조"
+   },
+   "points": [
+    "커닝햄은 오른쪽 무릎 문제로 14경기째 결장",
+    "시카고에 115-106 승리",
+    "젠킨스가 13도움으로 빈자리를 메웠다"
+   ],
+   "source": "AP",
+   "image": "photos/cunningham.jpg",
+   "focus": "50% 10%",
+   "credit": "Chensiyuan 2024, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:1_cade_cunningham_2024.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "27일 경기 결과\n최다 득점 선수",
+   "table": [
+    [
+     "경기",
+     "승리 팀 최다 득점"
+    ],
+    [
+     "댈러스 117-109 피닉스",
+     "플래그 41점"
+    ],
+    [
+     "디트로이트 115-106 시카고",
+     "조 28점"
+    ],
+    [
+     "올랜도 94-84 토론토",
+     "베인 29점"
+    ],
+    [
+     "멤피스 122-100 클리퍼스",
+     "헨드릭스 23점"
+    ]
+   ],
+   "source": "CBS, AP, 클릭올랜도",
+   "image": "photos/flagg-dunk-wide.jpg",
+   "focus": "50% 30%",
+   "credit": "Joe Loong 2025, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Duke_and_Wake_Forest_basketball_game,_2025-03-03_Wake_Forest_Cooper_Flagg_dunking_B.jpg"
+  }
+ ],
+ "caption": "🏀 스무 살 플래그가 NBA 기록을 새로 썼습니다\n\n1️⃣ 댈러스의 쿠퍼 플래그가 41점 15도움을 올렸습니다. 40점 15도움을 기록한 역대 최연소 선수입니다.\n2️⃣ 피닉스의 부커는 31점을 넣었지만 막판 자유투 2개를 놓쳤습니다.\n3️⃣ 오클라호마시티는 길저스알렉산더 등 8명 없이 휴스턴을 119-102로 꺾었습니다.\n4️⃣ 디트로이트의 커닝햄은 최소 2주 더 쉽니다.\n5️⃣ 27일 주요 경기 결과도 정리했습니다.\n\n가장 놀라운 소식은 무엇인가요?\n\n출처: CBS, AP, 클릭올랜도\n사진: Hameltion(CC0), Joe Loong(CC BY-SA 2.0), Erik Drost(CC BY 2.0), All-Pro Reels(CC BY-SA 2.0), Chensiyuan(CC BY-SA 4.0). 플래그 사진은 듀크대 시절이며, 모두 자료 사진입니다.\n경기 날짜는 한국시간 기준\n\n#스포츠뉴스 #NBA #농구 #쿠퍼플래그 #댈러스",
+ "sources": [
+  "https://www.cbsnews.com/texas/news/cooper-flagg-dallas-mavericks-phoenix-suns-comeback-win-december-2026/",
+  "https://krmg.com/2026/12/27/jared-mccain-scores-29-as-the-injury-depleted-thunder-beat-the-rockets-119-102/",
+  "https://www.cbsnews.com/chicago/news/pistons-top-bulls-115-106/",
+  "https://www.cbsnews.com/losangeles/news/grizzlies-remain-comfortable-on-road-cruise-past-clippers-122-100/",
+  "https://www.clickorlando.com/sports/2026/12/27/magic-defense-stifles-raptors-in-94-84-win/"
+ ]
+}
