@@ -1,0 +1,139 @@
+{
+ "category": "국내 농구",
+ "date": "12월 27일 일요일",
+ "topic": "정관장 단독 선두, 이정현 767경기 연속 출전 마감, KT 3연패 탈출, 하나은행 KB 제압, 여자농구 공동 1위 3팀",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "프로농구 1위\n하루 만에 바뀌었다",
+   "items": [
+    "정관장, 15점 차 뒤집고 단독 선두",
+    "이정현, 767경기 연속 출전 마감",
+    "KT, 배스 29점으로 3연패 탈출",
+    "여자농구는 공동 1위만 세 팀"
+   ],
+   "image": "photos/dribble.jpg",
+   "focus": "50% 22%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/38165150/"
+  },
+  {
+   "type": "issue",
+   "title": "5명 빠진 정관장,\n15점 차 뒤집었다",
+   "stat": {
+    "value": "76:71",
+    "label": "정관장 : DB"
+   },
+   "points": [
+    "변준형 20점, 종료 3분 21초 전 역전 레이업",
+    "토마스 18점 14리바운드",
+    "17승 8패로 삼성에 0.5경기 앞선 1위"
+   ],
+   "source": "일간스포츠, 미디어파인",
+   "image": "photos/jump.jpg",
+   "focus": "50% 20%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/31788945/"
+  },
+  {
+   "type": "issue",
+   "title": "DB 이정현의\n연속 출전이 멈췄다",
+   "stat": {
+    "value": "767경기",
+    "label": "KBL 역대 최다 연속 출전"
+   },
+   "points": [
+    "2010년 10월 데뷔전부터 이어 온 기록",
+    "26일 정관장전에 결장하며 마감",
+    "DB는 3연패, 11승 13패로 7위"
+   ],
+   "source": "미디어파인",
+   "image": "photos/walk.jpg",
+   "focus": "50% 22%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/30622912/"
+  },
+  {
+   "type": "issue",
+   "title": "배스 29점,\nKT 3연패 끝냈다",
+   "stat": {
+    "value": "87:78",
+    "label": "KT : KCC"
+   },
+   "points": [
+    "배스 29점 10리바운드 7어시스트",
+    "김선형, 4쿼터 17점 차로 벌리는 3점슛",
+    "KCC는 허훈이 햄스트링 부상으로 결장"
+   ],
+   "source": "스포츠경향",
+   "image": "photos/gym.jpg",
+   "focus": "30% 50%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/10888084/"
+  },
+  {
+   "type": "issue",
+   "title": "최하위 하나은행,\n선두 KB 또 잡았다",
+   "stat": {
+    "value": "61:54",
+    "label": "하나은행 : KB"
+   },
+   "points": [
+    "진안 18점 10리바운드",
+    "13일에 이어 KB전 2연승",
+    "KB 박지수는 16점 14리바운드"
+   ],
+   "source": "스타뉴스, 스포츠경향",
+   "image": "photos/women.jpg",
+   "focus": "50% 32%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/14060658/"
+  },
+  {
+   "type": "issue",
+   "title": "여자농구,\n1위만 세 팀",
+   "table": [
+    [
+     "순위",
+     "팀",
+     "승패"
+    ],
+    [
+     "공동 1",
+     "KB · 삼성생명 · 신한은행",
+     "9승 7패"
+    ],
+    [
+     "4",
+     "우리은행",
+     "8승 8패"
+    ],
+    [
+     "5",
+     "BNK",
+     "7승 9패"
+    ],
+    [
+     "6",
+     "하나은행",
+     "6승 10패"
+    ]
+   ],
+   "source": "스타뉴스",
+   "image": "photos/tipoff.jpg",
+   "focus": "50% 20%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/2116469/"
+  }
+ ],
+ "caption": "🏀 프로농구 1위가 하루 만에 바뀌었습니다\n\n1️⃣ 정관장이 15점 차를 뒤집고 DB를 76-71로 꺾어 단독 선두에 올랐습니다.\n2️⃣ DB 이정현의 767경기 연속 출전 기록이 멈췄습니다.\n3️⃣ KT는 배스의 29점으로 KCC를 87-78로 이겨 3연패를 끊었습니다.\n4️⃣ 여자농구 최하위 하나은행이 KB를 또 꺾어 공동 1위가 세 팀이 됐습니다.\n\n📅 오늘(27일) 경기\n14:00 SK-현대모비스, 한국가스공사-삼성\n16:00 KB-신한은행(여자)\n16:30 LG-소노\n\n오늘 삼성이 다시 선두를 따라잡을까요?\n\n출처: 일간스포츠, 미디어파인, 스포츠경향, 스타뉴스, 전국매일신문\n사진: Pexels(참고 이미지)\n12월 26일 경기 종료 기준\n\n#스포츠뉴스 #프로농구 #KBL #정관장 #여자농구",
+ "sources": [
+  "https://isplus.com/article/view/isp202612260033",
+  "https://supple.kr/news/cmy505qo30el9z2y93y3gg57n",
+  "https://www.mediafine.co.kr/news/articleView.html?idxno=97470",
+  "https://sports.khan.co.kr/article/202612261825003/",
+  "https://www.starnewskorea.com/sports/2026/12/26/2026122617240051085",
+  "https://sports.khan.co.kr/article/202612261641003/",
+  "https://jeonmae.co.kr/news/articleView.html?idxno=1326180"
+ ]
+}

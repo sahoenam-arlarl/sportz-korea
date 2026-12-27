@@ -1,0 +1,68 @@
+{
+ "category": "국내 농구",
+ "topic": "정관장 역전승 단독 선두, 이정현 767경기 기록 마감",
+ "youtube_title": "프로농구 1위, 하루 만에 바뀌었다! 정관장 역전승",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "프로농구 1위\n하루 만에 바뀌었다",
+   "line": "26일 원주에서 생긴 일",
+   "clip": "assets/clips/basketball-dunk.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5275089/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "정관장, DB에 역전승",
+   "line": "부상으로 5명이 빠진 채 뒤집었다",
+   "stat": {
+    "value": "15점 차",
+    "label": "한때 뒤졌던 점수"
+   },
+   "source": "일간스포츠",
+   "clip": "assets/clips/basketball-dribble.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6070829/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "역전 레이업 변준형",
+   "line": "정관장 17승 8패, 단독 선두",
+   "stat": {
+    "value": "20점",
+    "label": "팀 최다 득점"
+   },
+   "source": "일간스포츠",
+   "clip": "assets/clips/basketball-gym.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6254854/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "DB 이정현, 기록 마감",
+   "line": "2010년 데뷔전부터 이어 온 기록",
+   "stat": {
+    "value": "767경기",
+    "label": "연속 출전 역대 1위"
+   },
+   "source": "미디어파인",
+   "clip": "assets/clips/basketball-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12787247/"
+  },
+  {
+   "seconds": 3,
+   "title": "오늘 삼성이\n따라잡을까요?",
+   "line": "0.5경기 차, 댓글로 남겨 주세요",
+   "start": 1,
+   "clip": "assets/clips/basketball-dunk.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5275089/"
+  }
+ ],
+ "caption": "🏀 프로농구 1위가 하루 만에 바뀌었습니다\n\n정관장이 부상으로 5명이 빠진 채 DB에 76-71로 역전승했습니다. 한때 15점까지 뒤졌던 경기입니다.\nDB 이정현은 결장하면서 767경기 연속 출전 기록을 마감했습니다.\n\n2위 삼성과는 0.5경기 차입니다. 오늘 삼성이 따라잡을까요?\n\n출처: 일간스포츠, 미디어파인\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #프로농구 #KBL #정관장 #변준형",
+ "sources": [
+  "https://isplus.com/article/view/isp202612260033",
+  "https://www.mediafine.co.kr/news/articleView.html?idxno=97470"
+ ]
+}
