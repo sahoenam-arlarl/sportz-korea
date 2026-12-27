@@ -1,0 +1,94 @@
+{
+ "category": "스포츠 이슈",
+ "date": "12월 27일 일요일",
+ "topic": "V리그 선두 경쟁: 한국전력 선두 탈환, 도로공사 4연승과 시즌 최다 관중",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "자고 나면 바뀌는\n프로배구 1위",
+   "items": [
+    "한국전력, 하루 만에 선두 탈환",
+    "도로공사, 4연승으로 선두 질주",
+    "김천에 시즌 최다 4423명"
+   ],
+   "image": "photos/spike.jpg",
+   "focus": "50% 18%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/38479451/"
+  },
+  {
+   "type": "issue",
+   "title": "한국전력,\n하루 만에 1위 되찾았다",
+   "stat": {
+    "value": "3:1",
+    "label": "한국전력 : 현대캐피탈"
+   },
+   "points": [
+    "첫 세트를 내준 뒤 세 세트를 내리 땄다",
+    "우스만 27점, 쇼 19점",
+    "블로킹 14:9 우세, 3연승"
+   ],
+   "source": "뉴스1, 스페셜타임스",
+   "image": "photos/net.jpg",
+   "focus": "70% 60%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/6203511/"
+  },
+  {
+   "type": "issue",
+   "title": "도로공사, 4연승으로\n2위와 4점 차",
+   "stat": {
+    "value": "4423명",
+    "label": "남녀부 통틀어 시즌 최다 관중"
+   },
+   "points": [
+    "IBK기업은행에 3:0 완승",
+    "김세빈과 강소휘가 15점씩",
+    "모마 13점, 마미 11점"
+   ],
+   "source": "제민일보",
+   "image": "photos/set.jpg",
+   "focus": "50% 30%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/35252091/"
+  },
+  {
+   "type": "issue",
+   "title": "프로배구\n상위 3팀 승점",
+   "table": [
+    [
+     "순위",
+     "남자부",
+     "여자부"
+    ],
+    [
+     "1",
+     "한국전력 29",
+     "도로공사 33"
+    ],
+    [
+     "2",
+     "대한항공 27",
+     "GS칼텍스 29"
+    ],
+    [
+     "3",
+     "현대캐피탈 26",
+     "IBK기업은행 25"
+    ]
+   ],
+   "source": "스페셜타임스",
+   "image": "photos/jump.jpg",
+   "focus": "50% 25%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/35252090/"
+  }
+ ],
+ "caption": "🏐 자고 나면 바뀌는 프로배구 1위\n\n1️⃣ 한국전력이 현대캐피탈에 3-1로 역전승해 하루 만에 남자부 선두를 되찾았습니다.\n2️⃣ 도로공사는 IBK기업은행을 3-0으로 꺾고 4연승, 여자부 선두를 지켰습니다. 김천에는 올 시즌 최다인 4423명이 모였습니다.\n3️⃣ 남자부는 1위부터 3위까지 승점 3점 차입니다.\n\n올 시즌 우승 후보는 어느 팀인가요?\n\n출처: 뉴스1, 스페셜타임스, 제민일보\n사진: Pexels(참고 이미지)\n12월 26일 경기 종료 기준\n\n#스포츠뉴스 #프로배구 #V리그 #한국전력 #도로공사",
+ "sources": [
+  "https://www.news1.kr/sports/volleyball/6399161",
+  "https://www.news1.kr/sports/volleyball/6399095",
+  "https://www.specialtimes.co.kr/news/articleView.html?idxno=502677",
+  "https://www.jemin.com/news/articleView.html?idxno=855354"
+ ]
+}

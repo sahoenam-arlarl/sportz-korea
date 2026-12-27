@@ -1,0 +1,71 @@
+{
+ "category": "스포츠 이슈",
+ "topic": "V리그 남녀부 선두 경쟁",
+ "youtube_title": "자고 나면 바뀌는 프로배구 1위! 한국전력 선두 탈환",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "자고 나면 바뀌는\n프로배구 1위",
+   "line": "26일에도 또 바뀌었다",
+   "start": 1.5,
+   "clip": "assets/clips/volleyball-spike.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6217330/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "한국전력, 1위 탈환",
+   "line": "현대캐피탈에 3:1 역전승",
+   "stat": {
+    "value": "3연승",
+    "label": "승점 29"
+   },
+   "source": "스페셜타임스",
+   "start": 2,
+   "clip": "assets/clips/volleyball-serve.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6217332/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "1위부터 3위까지",
+   "line": "대한항공 27, 현대캐피탈 26",
+   "stat": {
+    "value": "3점 차",
+    "label": "남자부 승점"
+   },
+   "source": "스페셜타임스",
+   "image": "posts/2026-12-27-1500/photos/jump.jpg",
+   "focus": "55% 50%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/35252090/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "여자부는 도로공사",
+   "line": "4연승, 2위와 4점 차 선두",
+   "stat": {
+    "value": "4423명",
+    "label": "시즌 최다 관중"
+   },
+   "source": "제민일보",
+   "clip": "assets/clips/volleyball-toss.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6217330/"
+  },
+  {
+   "seconds": 3,
+   "title": "올 시즌 우승팀은\n어디일까요?",
+   "line": "댓글로 남겨 주세요",
+   "image": "posts/2026-12-27-1500/photos/spike.jpg",
+   "focus": "50% 50%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/38479451/"
+  }
+ ],
+ "caption": "🏐 프로배구 1위가 또 바뀌었습니다\n\n한국전력이 현대캐피탈에 3-1로 역전승해 하루 만에 남자부 선두를 되찾았습니다. 3위까지 승점 3점 차입니다.\n여자부는 도로공사가 4연승으로 선두를 달립니다.\n\n올 시즌 우승팀은 어디일까요?\n\n출처: 스페셜타임스, 제민일보\n영상·사진: Pexels(참고용, 실제 경기 장면 아님)\n\n#스포츠뉴스 #프로배구 #V리그 #한국전력 #도로공사",
+ "sources": [
+  "https://www.specialtimes.co.kr/news/articleView.html?idxno=502677",
+  "https://www.jemin.com/news/articleView.html?idxno=855354"
+ ]
+}
