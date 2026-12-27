@@ -1,0 +1,67 @@
+{
+ "category": "스포츠 이슈",
+ "topic": "안드레예바 더 식스 인천 우승",
+ "youtube_title": "19세 안드레예바, 인천에서 사발렌카 꺾고 우승",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "인천에서 열린\n세계 2위 대 3위",
+   "line": "27일 테니스 ‘더 식스’ 결승",
+   "clip": "assets/clips/tennis-rally.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5740604/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "안드레예바 우승",
+   "line": "사발렌카에 6:3 6:2 완승",
+   "stat": {
+    "value": "19세",
+    "label": "세계 2위"
+   },
+   "source": "스타뉴스",
+   "image": "assets/players/andreeva.jpg",
+   "focus": "56% 50%",
+   "credit": "Jeromeldu66, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Mirra_Andreeva.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "우승 상금",
+   "line": "약 6억 6000만 원",
+   "stat": {
+    "value": "50만 달러",
+    "label": "71분 경기"
+   },
+   "source": "뉴스1, EFE",
+   "clip": "assets/clips/tennis-ball.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5730326/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "한국 팬에게\n“사랑해요”",
+   "line": "준결승에서는 시비옹테크를 꺾었다",
+   "source": "스타뉴스",
+   "image": "assets/players/andreeva.jpg",
+   "focus": "60% 50%",
+   "credit": "Jeromeldu66, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Mirra_Andreeva.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "호주오픈 우승도\n가능할까요?",
+   "line": "댓글로 남겨 주세요",
+   "start": 2,
+   "clip": "assets/clips/tennis-rally.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5740604/"
+  }
+ ],
+ "caption": "🎾 19세 안드레예바, 인천에서 우승\n\n세계 2위 안드레예바가 ‘더 식스’ 결승에서 3위 사발렌카를 6-3, 6-2로 꺾고 상금 50만 달러를 받았습니다. 우승 뒤 한국 팬에게 “사랑해요”라고 인사했습니다.\n\n내년 호주오픈 우승도 가능할까요?\n\n출처: 스타뉴스, 뉴스1, EFE\n사진: Jeromeldu66(CC BY 4.0, 이번 대회 사진 아님)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #테니스 #안드레예바 #사발렌카 #더식스",
+ "sources": [
+  "https://www.starnewskorea.com/sports/2026/12/27/2026122716045424239",
+  "https://www.news1.kr/sports/general-sport/6399474",
+  "https://unitel.bo/noticias/agencias/andreeva-prolonga-su-gran-momento-vuelve-a-ganar-a-sabalenka-y-conquista-the-six-EE25747223"
+ ]
+}

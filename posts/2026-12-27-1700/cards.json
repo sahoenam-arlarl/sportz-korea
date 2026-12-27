@@ -1,0 +1,76 @@
+{
+ "category": "스포츠 이슈",
+ "date": "12월 27일 일요일",
+ "topic": "테니스 더 식스 인천: 안드레예바, 사발렌카 꺾고 우승",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "19세 안드레예바\n인천에서 우승",
+   "items": [
+    "결승에서 사발렌카에 2:0 완승",
+    "우승 상금 50만 달러",
+    "한국 팬에게 “사랑해요”"
+   ],
+   "image": "photos/andreeva.jpg",
+   "focus": "72% 10%",
+   "credit": "Jeromeldu66, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Mirra_Andreeva.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "세계 2위가\n3위를 71분 만에 꺾었다",
+   "stat": {
+    "value": "6:3 6:2",
+    "label": "안드레예바 : 사발렌카"
+   },
+   "points": [
+    "우승 상금 50만 달러, 약 6억 6000만 원",
+    "올해 프랑스오픈과 WTA 파이널스도 우승",
+    "순위 점수가 걸리지 않은 이벤트 대회"
+   ],
+   "source": "스타뉴스, 뉴스1, EFE",
+   "image": "photos/racket.jpg",
+   "focus": "50% 45%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/5739119/"
+  },
+  {
+   "type": "issue",
+   "title": "세계 정상급 6명이\n인천에 모였다",
+   "table": [
+    [
+     "경기",
+     "결과"
+    ],
+    [
+     "결승",
+     "안드레예바 2:0 사발렌카"
+    ],
+    [
+     "준결승",
+     "안드레예바 2:0 시비옹테크"
+    ],
+    [
+     "준결승",
+     "사발렌카 2:1 리바키나"
+    ]
+   ],
+   "points": [
+    "오사카와 파올리니도 출전"
+   ],
+   "source": "스타뉴스, 서울신문",
+   "image": "photos/court.jpg",
+   "focus": "50% 70%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/22944846/"
+  }
+ ],
+ "caption": "🎾 19세 안드레예바가 인천에서 우승했습니다\n\n세계 2위 미라 안드레예바가 27일 인천 영종도에서 열린 ‘더 식스’ 결승에서 3위 사발렌카를 2-0(6-3, 6-2)으로 꺾었습니다. 우승 상금은 50만 달러입니다.\n\n준결승에서는 시비옹테크를 이겼습니다. 우승 뒤에는 한국 팬에게 “사랑해요”라고 인사했습니다.\n순위 점수가 걸리지 않은 이벤트 대회입니다.\n\n내년 호주오픈 우승도 안드레예바일까요?\n\n출처: 스타뉴스, 뉴스1, 서울신문, EFE\n사진: Jeromeldu66(CC BY 4.0, 이번 대회 사진 아님), Pexels(참고 이미지)\n\n#스포츠뉴스 #테니스 #안드레예바 #사발렌카 #더식스",
+ "sources": [
+  "https://www.starnewskorea.com/sports/2026/12/27/2026122716045424239",
+  "https://www.news1.kr/sports/general-sport/6399474",
+  "https://www.starnewskorea.com/en/sports/2026/12/27/2026122709050781648",
+  "https://www.seoul.co.kr/news/sport/tennis/2026/12/25/20261225034004",
+  "https://unitel.bo/noticias/agencias/andreeva-prolonga-su-gran-momento-vuelve-a-ganar-a-sabalenka-y-conquista-the-six-EE25747223"
+ ]
+}
