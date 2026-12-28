@@ -1,0 +1,133 @@
+{
+ "category": "국내 야구",
+ "date": "12월 28일 월요일",
+ "topic": "KBO 외국인 선수 재계약률 55%, 레이예스 211안타 재계약, 라일리 메츠행, 남은 자리 3개, 2027년 활동기간 변경",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "외국인 선수 40명 중\n22명이 돌아온다",
+   "items": [
+    "KIA와 롯데는 전원 재계약",
+    "211안타 레이예스, 내년에도 롯데",
+    "NC 에이스 라일리는 메츠로",
+    "내년부터 1월 25일에 시즌 준비"
+   ],
+   "image": "photos/sajik.jpg",
+   "focus": "50% 40%",
+   "credit": "Rienzi, CC0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:%E9%87%9C%E5%B1%B1%E7%A4%BE%E7%A8%B7%E9%87%8E%E7%90%83%E5%A0%B4.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "2027시즌 외국인 선수\n절반 넘게 구관",
+   "stat": {
+    "value": "55%",
+    "label": "40명 중 22명 재계약"
+   },
+   "points": [
+    "27일까지 37명 계약 완료, 새 얼굴은 15명",
+    "KIA와 롯데는 아시아쿼터까지 4명 모두 재계약",
+    "남은 세 자리는 두산 2명, NC 1명"
+   ],
+   "source": "세계일보",
+   "image": "photos/jamsil.jpg",
+   "focus": "40% 40%",
+   "credit": "Christophe95, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Doosan_Bears_vs_LG_Twins_(3).jpg"
+  },
+  {
+   "type": "issue",
+   "title": "한 시즌 최다 211안타\n레이예스는 부산에 남는다",
+   "stat": {
+    "value": "180만 달러",
+    "label": "올해보다 40만 달러 인상"
+   },
+   "points": [
+    "올해 타율 0.363, 18홈런",
+    "자신의 종전 기록 202안타를 넘었다",
+    "3년 연속 전 경기 출전, 롯데에서 4년째"
+   ],
+   "source": "이데일리",
+   "image": "photos/sajik-night.jpg",
+   "focus": "70% 60%",
+   "credit": "@Squeeze_bunt 2017, CC BY 2.0 KR",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:20170902_Lotte_Giants_in_Sajik.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "재계약한 선수들\n얼마에 남았나",
+   "table": [
+    [
+     "선수",
+     "총액"
+    ],
+    [
+     "레이예스 (롯데)",
+     "180만 달러"
+    ],
+    [
+     "네일 (KIA)",
+     "180만 달러, 20만 삭감"
+    ],
+    [
+     "후라도 (삼성)",
+     "170만 달러"
+    ],
+    [
+     "올러 (KIA)",
+     "150만 달러"
+    ]
+   ],
+   "source": "세계일보, 이데일리",
+   "image": "photos/glove.jpg",
+   "focus": "30% 50%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/1661950/"
+  },
+  {
+   "type": "issue",
+   "title": "삼진 378개 라일리\nNC 떠나 메츠로",
+   "stat": {
+    "value": "700만 달러",
+    "label": "뉴욕 메츠와 2년 계약"
+   },
+   "points": [
+    "최근 2시즌 KBO 최다 탈삼진",
+    "52경기 평균자책점 3.12",
+    "NC는 아직 선발투수 한 자리가 비어 있다"
+   ],
+   "source": "스포츠경향, 세계일보",
+   "image": "photos/changwon.jpg",
+   "focus": "50% 80%",
+   "credit": "Rienzi 2019, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Chanwon_NC_Park.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "내년 시즌 준비\n일주일 빨라진다",
+   "stat": {
+    "value": "1월 25일",
+    "label": "선수 활동기간 시작일"
+   },
+   "points": [
+    "지금은 2월 1일부터 11월 30일까지",
+    "내년부터 1월 25일부터 11월 23일까지",
+    "광고와 방송 출연은 구단에 서면 제출해야 한다"
+   ],
+   "source": "톱스타뉴스",
+   "image": "photos/field.jpg",
+   "focus": "50% 50%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/209804/"
+  }
+ ],
+ "caption": "⚾ 내년 프로야구 외국인 선수, 40명 중 22명이 다시 옵니다\n\n1️⃣ 27일까지 37명이 계약을 마쳤고 재계약률은 55%입니다. KIA와 롯데는 4명 모두 남습니다.\n2️⃣ 한 시즌 최다 211안타를 친 레이예스는 180만 달러에 롯데와 재계약했습니다.\n3️⃣ KIA 네일은 20만 달러를 깎고 180만 달러에 남았습니다.\n4️⃣ NC 에이스 라일리는 뉴욕 메츠와 2년 700만 달러에 계약했습니다.\n5️⃣ 내년부터 선수 활동기간이 1월 25일에 시작합니다. 지금보다 일주일 빠릅니다.\n\n우리 팀 외국인 선수, 만족하시나요?\n\n출처: 세계일보, 이데일리, 스포츠경향, 톱스타뉴스\n사진: Rienzi(CC0, CC BY-SA 4.0), @Squeeze_bunt(CC BY 2.0 KR), Christophe95, CC BY-SA 4.0, Pexels(참고 이미지)\n\n#스포츠뉴스 #프로야구 #KBO #레이예스 #롯데자이언츠",
+ "sources": [
+  "https://www.segye.com/newsView/20261227507516",
+  "https://www.segye.com/newsView/20261215515897",
+  "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02919206645649656",
+  "https://www.wikitree.co.kr/articles/1182504",
+  "https://sports.khan.co.kr/article/202612010919003/",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16241890"
+ ]
+}
