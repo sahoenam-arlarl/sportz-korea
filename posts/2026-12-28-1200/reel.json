@@ -1,0 +1,69 @@
+{
+ "category": "국내 농구",
+ "topic": "베즐리 26.5m KBL 최장거리 버저비터",
+ "youtube_title": "26.5m 버저비터! 베즐리, KBL 역대 최장거리 골",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "코트 끝에서\n던졌다",
+   "line": "그런데 들어갔다",
+   "clip": "assets/clips/basketball-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12787247/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "다리우스 베즐리",
+   "line": "현대모비스, 3쿼터 종료 버저비터",
+   "stat": {
+    "value": "26.5m",
+    "label": "KBL 역대 최장거리"
+   },
+   "source": "스포츠경향",
+   "image": "assets/players/bazley.jpg",
+   "focus": "40% 50%",
+   "credit": "All-Pro Reels 2022, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Darius_Bazley_(51816114214)_(cropped).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "25년 묵은 기록",
+   "line": "2001년 조동현이 세웠다",
+   "stat": {
+    "value": "25m",
+    "label": "종전 최장거리"
+   },
+   "source": "스포츠경향",
+   "clip": "assets/clips/basketball-gym.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6254854/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "현대모비스 2연패 탈출",
+   "line": "베즐리 18점 17리바운드",
+   "stat": {
+    "value": "86-79",
+    "label": "현대모비스 : SK"
+   },
+   "source": "데일리스포츠한국",
+   "image": "posts/2026-12-28-1200/photos/rim.jpg",
+   "focus": "50% 30%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/358042/"
+  },
+  {
+   "seconds": 3,
+   "title": "이 기록, 언제\n깨질까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/basketball-dribble.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6070829/"
+  }
+ ],
+ "caption": "🏀 26.5m, KBL 역대 가장 먼 거리에서 넣은 골\n\n현대모비스 베즐리가 27일 SK전 3쿼터 종료 직전 자기 골대 아래에서 던진 공이 림에 들어갔습니다. 2001년 조동현의 25m를 넘었고, 현대모비스는 86-79로 이겼습니다.\n\n이 기록, 언제 깨질까요?\n\n출처: 스포츠경향, 데일리스포츠한국\n사진: All-Pro Reels(CC BY-SA 2.0, 오클라호마시티 시절), Pexels\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #프로농구 #KBL #베즐리 #버저비터",
+ "sources": [
+  "https://sports.khan.co.kr/article/202612271652003/",
+  "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437196"
+ ]
+}
