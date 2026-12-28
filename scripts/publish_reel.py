@@ -1,4 +1,4 @@
-"""posts/<YYYY-MM-DD-HHMM>/reel.json을 영상으로 만들어 같은 회차 카드 바로 뒤에 릴스로 발행한다.
+"""posts/<YYYY-MM-DD-HHMM>/reel.json을 영상으로 만들어 폴더 이름의 시각(한국시간)에 릴스로 발행한다.
 
 python3 scripts/publish_reel.py                발행할 회차를 찾아 발행한다
 python3 scripts/publish_reel.py test <폴더>     영상을 만들어 인스타그램에 등록만 해 본다. 게시하지 않는다
