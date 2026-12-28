@@ -1,0 +1,99 @@
+{
+ "category": "스포츠 이슈",
+ "date": "12월 28일 월요일",
+ "topic": "골프: 셰플러 한 타에 768만 원, PGA 투어 시즌 상금 순위, 김시우 한국인 첫 1000만 달러",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "공 한 번 칠 때마다\n768만 원",
+   "items": [
+    "셰플러, 올해 상금 427억 원",
+    "PGA 투어 사상 첫 3000만 달러",
+    "김시우, 우승 없이도 137억 원"
+   ],
+   "image": "photos/scheffler.jpg",
+   "focus": "50% 6%",
+   "credit": "MDGovpics 2025, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:PGA,_BMW_Championship_-_54727864522.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "셰플러가 올해\n친 공은 5559타",
+   "stat": {
+    "value": "427억 원",
+    "label": "21개 대회 상금 합계"
+   },
+   "points": [
+    "한 대회에 평균 20억 원, 한 타에 768만 원",
+    "3000만 달러를 넘긴 첫 선수, 시즌 3승",
+    "통산 상금도 우즈를 제치고 역대 1위"
+   ],
+   "source": "스포츠경향, 서울신문",
+   "image": "photos/scheffler-trophy.jpg",
+   "focus": "50% 25%",
+   "credit": "MDGovpics 2025, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:PGA,_BMW_Championship_-_54727858252.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "올해 PGA 투어\n상금 순위",
+   "table": [
+    [
+     "순위",
+     "선수",
+     "상금"
+    ],
+    [
+     "1",
+     "셰플러 (미국)",
+     "3093만 달러"
+    ],
+    [
+     "2",
+     "캐머런 영 (미국)",
+     "1506만 달러"
+    ],
+    [
+     "6",
+     "매킬로이 (북아일랜드)",
+     "1157만 달러"
+    ],
+    [
+     "10",
+     "김시우 (한국)",
+     "1027만 달러"
+    ]
+   ],
+   "source": "글로벌이코노믹",
+   "image": "photos/hole.jpg",
+   "focus": "50% 60%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/54123/"
+  },
+  {
+   "type": "issue",
+   "title": "김시우, 한국인 최초\n시즌 1000만 달러",
+   "stat": {
+    "value": "137억 원",
+    "label": "우승 없이 번 올해 상금"
+   },
+   "points": [
+    "24개 대회에서 톱10 11번, 준우승 3번",
+    "컷 통과 23번, 상금 순위 10위",
+    "김주형 28위, 임성재 46위"
+   ],
+   "source": "글로벌이코노믹, 서울신문",
+   "image": "photos/tee.jpg",
+   "focus": "50% 68%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/6572961/"
+  }
+ ],
+ "caption": "⛳ 공을 한 번 칠 때마다 768만 원을 번 선수가 있습니다\n\n1️⃣ 스코티 셰플러는 올해 21개 대회에서 5559타를 치고 약 427억 원을 벌었습니다.\n2️⃣ 정규 대회 상금만 3093만 달러로, 한 시즌 3000만 달러를 넘긴 첫 선수입니다.\n3️⃣ 김시우는 1027만 달러를 벌어 한국 선수 최초로 시즌 1000만 달러를 넘었습니다.\n\n가장 놀라운 숫자는 무엇인가요?\n\n출처: 스포츠경향, 서울신문, 글로벌이코노믹\n사진: MDGovpics(CC BY 4.0, 2025년 BMW 챔피언십, 일부를 잘라 사용), Pexels(참고 이미지)\n\n#스포츠뉴스 #골프 #PGA투어 #셰플러 #김시우",
+ "sources": [
+  "https://sports.khan.co.kr/article/202612281407003/",
+  "https://www.seoul.co.kr/news/sport/golf/2026/12/27/20261227500017",
+  "https://www.g-enews.com/article/Sports/2026/12/202612141029223488daecd3dad5_1",
+  "https://sports.khan.co.kr/article/202608311111003/"
+ ]
+}

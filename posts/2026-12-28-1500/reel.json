@@ -1,0 +1,71 @@
+{
+ "category": "스포츠 이슈",
+ "topic": "셰플러 한 타에 768만 원",
+ "youtube_title": "공 한 번 치면 768만 원! 셰플러 2026년 상금 427억",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "한 번 치면\n768만 원",
+   "line": "올해 이 선수의 샷 가격",
+   "clip": "assets/clips/golf-iron.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6573644/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "스코티 셰플러",
+   "line": "21개 대회에서 5559타",
+   "stat": {
+    "value": "427억",
+    "label": "2026년 상금 합계"
+   },
+   "source": "스포츠경향",
+   "image": "assets/players/scheffler.jpg",
+   "focus": "50% 0%",
+   "credit": "MDGovpics 2025, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:PGA,_BMW_Championship_-_54727864522.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "PGA 투어 신기록",
+   "line": "한 시즌 3000만 달러를 처음 넘었다",
+   "stat": {
+    "value": "3093만 달러",
+    "label": "정규 대회 상금"
+   },
+   "source": "서울신문",
+   "image": "assets/players/scheffler-trophy.jpg",
+   "focus": "25% 50%",
+   "credit": "MDGovpics 2025, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:PGA,_BMW_Championship_-_54727858252.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "김시우도 137억 원",
+   "line": "우승 없이 한국인 최초 1000만 달러",
+   "stat": {
+    "value": "1027만 달러",
+    "label": "상금 순위 10위"
+   },
+   "source": "글로벌이코노믹",
+   "image": "posts/2026-12-28-1500/photos/hole.jpg",
+   "focus": "55% 50%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/54123/"
+  },
+  {
+   "seconds": 3,
+   "title": "가장 놀라운\n숫자는 무엇인가요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/golf-drive.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6541467/"
+  }
+ ],
+ "caption": "⛳ 한 번 칠 때마다 768만 원, 스코티 셰플러\n\n올해 21개 대회에서 5559타를 치고 약 427억 원을 벌었습니다. 김시우는 1027만 달러로 한국 선수 최초로 시즌 1000만 달러를 넘었습니다.\n\n가장 놀라운 숫자는 무엇인가요?\n\n출처: 스포츠경향, 서울신문, 글로벌이코노믹\n사진: MDGovpics(CC BY 4.0, 2025년 대회), Pexels\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #골프 #PGA투어 #셰플러 #김시우",
+ "sources": [
+  "https://sports.khan.co.kr/article/202612281407003/",
+  "https://www.seoul.co.kr/news/sport/golf/2026/12/27/20261227500017",
+  "https://www.g-enews.com/article/Sports/2026/12/202612141029223488daecd3dad5_1"
+ ]
+}
