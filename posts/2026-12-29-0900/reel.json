@@ -1,0 +1,81 @@
+{
+ "category": "해외 농구",
+ "topic": "오스틴 리브스 아픈 몸으로 40점, 레이커스 연패 탈출",
+ "youtube_title": "오스틴 리브스, 아픈데 40점! 레이커스 연패 탈출",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "못 뛸 뻔했는데\n40점을 넣었다",
+   "line": "레이커스를 구한 아픈 에이스",
+   "clip": "assets/clips/basketball-swish.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/26971440/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "오스틴 리브스",
+   "line": "경기 직전까지 결장을 고민했다",
+   "stat": {
+    "value": "40점 9도움",
+    "label": "멤피스전, 3점슛 4개"
+   },
+   "source": "AP",
+   "image": "assets/players/reaves-drive.jpg",
+   "focus": "40% 0%",
+   "credit": "Erik Drost 2023, CC BY 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Austin_Reaves_drives.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "매직 존슨과 나란히",
+   "line": "레이커스 역대 공동 11위",
+   "stat": {
+    "value": "6번째",
+    "label": "리브스의 40점 이상 경기"
+   },
+   "source": "AP",
+   "image": "assets/players/reaves-layup.jpg",
+   "focus": "37% 0%",
+   "credit": "Erik Drost 2022, CC BY 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Austin_Reaves.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "10점 차를 뒤집었다",
+   "line": "레이커스 110-98 멤피스",
+   "stat": {
+    "value": "27-5",
+    "label": "3쿼터 초반 득점 흐름"
+   },
+   "source": "AP",
+   "clip": "assets/clips/basketball-dribble.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6070829/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "돈치치 없이 이겼다",
+   "line": "허벅지 타박상과 질병으로 결장",
+   "stat": {
+    "value": "8연승",
+    "label": "레이커스의 멤피스 상대 전적"
+   },
+   "source": "AP",
+   "clip": "assets/clips/basketball-outdoor.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/10397692/"
+  },
+  {
+   "seconds": 3,
+   "title": "레이커스의 에이스\n이제 누구일까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/basketball-gym.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6254854/"
+  }
+ ],
+ "caption": "🏀 아픈 몸으로 40점, 오스틴 리브스\n\n경기 전 몸이 아파 결장까지 고민했던 리브스가 40점 9도움으로 레이커스의 110-98 승리를 이끌었습니다. 통산 6번째 40점 이상 경기로 매직 존슨과 함께 구단 역대 공동 11위입니다. 돈치치는 허벅지 타박상과 질병으로 두 경기 연속 쉬었습니다.\n\n레이커스의 에이스, 이제 누구일까요?\n\n출처: AP(현지시간 12월 27일 경기)\n사진: Erik Drost(CC BY 2.0, 2022년과 2023년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #NBA #농구 #레이커스 #오스틴리브스",
+ "sources": [
+  "https://abcnews.com/Sports/wireStory/austin-reaves-scores-40-points-playing-illness-leading-139203963"
+ ]
+}
