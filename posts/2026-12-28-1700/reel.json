@@ -1,0 +1,69 @@
+{
+ "category": "스포츠 이슈",
+ "topic": "황연주 은퇴식과 통산 기록",
+ "youtube_title": "서브 461점, 5868득점! 기록의 여왕 황연주 은퇴식",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "서브로만\n461점",
+   "line": "V리그 남녀 통틀어 1위",
+   "clip": "assets/clips/volleyball-serve.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6217332/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "기록의 여왕, 황연주",
+   "line": "22년 동안 V리그를 뛰었다",
+   "stat": {
+    "value": "5868점",
+    "label": "통산 득점 3위"
+   },
+   "source": "톱스타뉴스",
+   "image": "assets/players/hwang-yeonju.jpg",
+   "focus": "50% 0%",
+   "credit": "Wasabcon 2014, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Hwang_Yeon-Joo.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "MVP를 둘 다 받았다",
+   "line": "정규리그와 챔피언결정전",
+   "stat": {
+    "value": "통합 우승",
+    "label": "2010~2011시즌 현대건설"
+   },
+   "source": "톱스타뉴스",
+   "clip": "assets/clips/volleyball-spike.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6217330/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "올해 마지막 날 은퇴식",
+   "line": "수원체육관, 오후 6시 팬 사인회부터",
+   "stat": {
+    "value": "12월 31일",
+    "label": "현대건설 홈경기"
+   },
+   "source": "스포츠경향",
+   "image": "assets/places/suwon-volleyball.jpg",
+   "focus": "50% 50%",
+   "credit": "T00b87 2019, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Hyundai_E%26C_vs._Heungkuk_Life.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "기억에 남는\n장면이 있나요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/volleyball-toss.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6217330/"
+  }
+ ],
+ "caption": "🏐 서브 461점, 통산 5868점\n\n‘기록의 여왕’ 황연주의 은퇴식이 31일 수원체육관에서 열립니다. 2010~2011시즌에는 정규리그와 챔피언결정전 MVP를 모두 받았습니다.\n\n기억에 남는 장면이 있나요?\n\n출처: 스포츠경향, 톱스타뉴스\n사진: Wasabcon(CC BY 4.0, 2014년), T00b87(CC BY-SA 4.0, 2019년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #프로배구 #V리그 #황연주 #현대건설",
+ "sources": [
+  "https://sports.khan.co.kr/article/202612281516003/",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16063994"
+ ]
+}

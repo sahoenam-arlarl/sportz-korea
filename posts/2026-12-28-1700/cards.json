@@ -1,0 +1,81 @@
+{
+ "category": "스포츠 이슈",
+ "date": "12월 28일 월요일",
+ "topic": "배구: 황연주 31일 은퇴식, SOOP 역전승으로 4연패 탈출, 삼성화재 3위",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "‘기록의 여왕’ 황연주\n31일 은퇴식",
+   "items": [
+    "31일 수원체육관에서 은퇴식",
+    "서브 461점, 남녀 통틀어 1위",
+    "SOOP, 두 세트 내주고 역전승"
+   ],
+   "image": "photos/hwang-yeonju.jpg",
+   "focus": "50% 0%",
+   "credit": "Wasabcon 2014, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Hwang_Yeon-Joo.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "22년 동안 쌓은\n황연주의 기록",
+   "stat": {
+    "value": "5868점",
+    "label": "통산 득점 3위"
+   },
+   "points": [
+    "서브 461점은 V리그 남녀부 통산 1위",
+    "2010~2011시즌 정규리그와 챔프전 모두 MVP",
+    "현대건설에서만 15시즌을 뛰었다"
+   ],
+   "source": "스포츠경향, 톱스타뉴스",
+   "image": "photos/hwang-yeonju.jpg",
+   "focus": "50% 6%",
+   "credit": "Wasabcon 2014, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Hwang_Yeon-Joo.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "31일 수원에서\n팬들과 마지막 인사",
+   "stat": {
+    "value": "오후 6시",
+    "label": "경기 전 팬 사인회 시작"
+   },
+   "points": [
+    "현대건설이 28일 은퇴식을 발표했다",
+    "경기가 끝난 뒤 헌정 영상과 기념상 전달",
+    "황연주는 지금 SBS스포츠 해설위원"
+   ],
+   "source": "스포츠경향",
+   "image": "photos/suwon-volleyball.jpg",
+   "focus": "50% 45%",
+   "credit": "T00b87 2019, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Hyundai_E%26C_vs._Heungkuk_Life.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "1, 2세트 내주고 뒤집은\nSOOP, 4연패 끝",
+   "stat": {
+    "value": "3-2",
+    "label": "SOOP : 현대건설, 27일"
+   },
+   "points": [
+    "오드리아나 21점, 고예림 18점",
+    "3승 12패로 최하위, 승점은 처음 두 자릿수",
+    "남자부 삼성화재는 우리카드 꺾고 3위로"
+   ],
+   "source": "STN뉴스, SBS",
+   "image": "photos/block.jpg",
+   "focus": "50% 45%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/6203583/"
+  }
+ ],
+ "caption": "🏐 ‘기록의 여왕’ 황연주가 올해 마지막 날 은퇴식을 합니다\n\n1️⃣ 31일 수원체육관에서 열립니다. 경기 전 오후 6시부터 팬 사인회, 경기 뒤에 은퇴식이 이어집니다.\n2️⃣ 서브 461점은 V리그 남녀부 통산 1위, 5868점은 통산 득점 3위입니다.\n3️⃣ 27일 경기에서는 SOOP이 현대건설에 두 세트를 내준 뒤 3-2로 뒤집어 4연패를 끊었습니다.\n\n황연주의 어떤 장면이 가장 기억에 남나요?\n\n출처: 스포츠경향, 톱스타뉴스, STN뉴스, SBS\n사진: Wasabcon(CC BY 4.0, 2014년), T00b87(CC BY-SA 4.0, 2019년), Pexels(참고 이미지)\n\n#스포츠뉴스 #프로배구 #V리그 #황연주 #현대건설",
+ "sources": [
+  "https://sports.khan.co.kr/article/202612281516003/",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16063994",
+  "https://www.stnsports.co.kr/news/articleView.html?idxno=326995",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911458"
+ ]
+}
