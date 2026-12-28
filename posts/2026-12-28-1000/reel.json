@@ -1,0 +1,71 @@
+{
+ "category": "해외 축구",
+ "topic": "래시포드 756일 만의 맨유 복귀골",
+ "youtube_title": "756일 만에 터진 골! 래시포드가 꼴찌 맨유를 구했다",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "756일을 기다린\n한 골",
+   "line": "꼴찌 팀을 구했다",
+   "clip": "assets/clips/football-crowd.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31343045/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "마커스 래시포드",
+   "line": "맨유 2-0 노팅엄, 후반 6분 중거리 골",
+   "stat": {
+    "value": "756일",
+    "label": "맨유 소속 직전 골 이후"
+   },
+   "source": "일간스포츠",
+   "image": "assets/players/rashford.jpg",
+   "focus": "50% 20%",
+   "credit": "Bryan Berlin 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-047.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "먼저 넣은 틸레만스",
+   "line": "맨유의 올 시즌 리그 첫 무실점 경기",
+   "stat": {
+    "value": "후반 2분",
+    "label": "선제골"
+   },
+   "source": "일간스포츠, ESPN",
+   "image": "assets/players/tielemans.jpg",
+   "focus": "50% 30%",
+   "credit": "Bryan Berlin 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Youri_Tielemans_USMNT_v_Belgium_Mar_28_2026-20_(cropped).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "강등권에서 벗어났다",
+   "line": "1936년 이후 첫 크리스마스 꼴찌였다",
+   "stat": {
+    "value": "20위→17위",
+    "label": "승점 14"
+   },
+   "source": "베스트일레븐, ESPN",
+   "image": "assets/players/pochettino.jpg",
+   "focus": "42% 50%",
+   "credit": "Bryan Berlin 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Australia_v_USA_19_June_2026-265.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "맨유는 잔류할 수\n있을까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/football-kick.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/9431553/"
+  }
+ ],
+ "caption": "⚽ 래시포드, 756일 만의 맨유 복귀골\n\n맨유가 노팅엄을 2-0으로 꺾고 20위에서 17위로 올라섰습니다. 틸레만스가 후반 2분, 래시포드가 후반 6분에 골을 넣었습니다.\n\n맨유는 잔류할 수 있을까요?\n\n출처: 일간스포츠, 베스트일레븐, ESPN\n사진: Bryan Berlin(CC BY-SA 4.0), 대표팀 경기 때의 자료 사진\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #프리미어리그 #맨유 #래시포드 #해외축구",
+ "sources": [
+  "https://isplus.com/article/view/isp202612280006",
+  "https://www.besteleven.com/news/articleView.html?idxno=315250",
+  "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest"
+ ]
+}
