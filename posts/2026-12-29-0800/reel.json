@@ -1,0 +1,81 @@
+{
+ "category": "해외 야구",
+ "topic": "김혜성 다저스 40인 명단 제외 위험 3위 전망",
+ "youtube_title": "김혜성, 다저스에서 자리 잃나? 현지 매체 전망",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "다저스에\n남을 수 있을까?",
+   "line": "한국인 내야수의 불안한 겨울",
+   "clip": "assets/clips/baseball-stadium.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/14369143/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "김혜성, 자리 위험",
+   "line": "다저스 웨이가 꼽은 3명 중 한 명",
+   "stat": {
+    "value": "3위",
+    "label": "명단에서 빠질 위험이 큰 선수",
+    "still": true
+   },
+   "source": "스포티비뉴스",
+   "image": "photos/kim.jpg",
+   "credit": "Craigfnp 2025, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:MLB_Baseball_Kim_Hyeseong.jpg",
+   "focus": "50% 50%"
+  },
+  {
+   "seconds": 3.5,
+   "title": "2026년 성적은",
+   "line": "43경기 1홈런 11타점 5도루",
+   "stat": {
+    "value": "타율 0.259",
+    "label": "116타수 30안타"
+   },
+   "source": "스포티비뉴스",
+   "clip": "assets/clips/baseball-night.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/33853229/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "경쟁자는 프리랜드",
+   "line": "김혜성은 43경기, 역할도 겹친다",
+   "stat": {
+    "value": "89경기",
+    "label": "프리랜드의 2026년 출전"
+   },
+   "source": "스포티비뉴스",
+   "clip": "assets/clips/baseball-glove.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182768/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "트레이드 가능성도",
+   "line": "확정이 아니라 현지 매체의 전망",
+   "stat": {
+    "value": "5월 30일",
+    "label": "트리플A로 내려간 날"
+   },
+   "source": "스포티비뉴스",
+   "clip": "assets/clips/baseball-mound.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182924/"
+  },
+  {
+   "seconds": 3,
+   "title": "남는 게 좋을까요\n떠나는 게 좋을까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/baseball-celebrate.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182920/"
+  }
+ ],
+ "caption": "⚾ 김혜성, 다저스에 남을 수 있을까?\n\n미국 매체 다저스 웨이가 직장폐쇄가 끝난 뒤 40인 명단에서 빠질 위험이 큰 선수 3위로 김혜성을 꼽았습니다. 새 내야수가 오면 프리랜드와 자리를 다퉈야 한다는 이유입니다. 트레이드나 지명할당 가능성도 언급했지만, 구단이 정한 것은 아닙니다.\n\n남는 게 좋을까요, 떠나는 게 좋을까요?\n\n출처: 스포티비뉴스(12월 28일)\n사진: Craigfnp(CC BY-SA 4.0, 2025년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #메이저리그 #MLB #김혜성 #다저스",
+ "sources": [
+  "https://spotvnews.co.kr/news/articleView.html?idxno=1027274"
+ ]
+}
