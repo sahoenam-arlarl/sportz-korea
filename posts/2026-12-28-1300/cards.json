@@ -1,0 +1,120 @@
+{
+ "category": "국내 축구",
+ "date": "12월 28일 월요일",
+ "topic": "대구 에드가 재계약, 포항 황인재 재계약, 강원 연제운 영입, 서울 이랜드 김주성 영입, 모레노 대표팀 감독과 손흥민 주장",
+ "cards": [
+  {
+   "type": "cover",
+   "title": "K리그 베테랑들\n남고, 옮기고",
+   "items": [
+    "39세 에드가, 대구와 1년 더",
+    "골키퍼 황인재, 포항 잔류",
+    "연제운은 강원, 김주성은 이랜드로",
+    "손흥민, 대표팀 주장 계속 맡는다"
+   ],
+   "image": "photos/hwang-injae.jpg",
+   "focus": "50% 0%",
+   "credit": "Explicit 2025, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:250629_FC_%EC%84%9C%EC%9A%B8_vs_%ED%8F%AC%ED%95%AD_(%ED%99%A9%EC%9D%B8%EC%9E%AC).jpg"
+  },
+  {
+   "type": "issue",
+   "title": "39세 에드가\n대구에서 1년 더",
+   "stat": {
+    "value": "66골",
+    "label": "K리그 통산 211경기"
+   },
+   "points": [
+    "올해 K리그2 18경기 모두 교체로 나와 10골",
+    "2018년 6월 대구에 합류한 191cm 공격수",
+    "대구는 내년 K리그1로 돌아온다"
+   ],
+   "source": "스포츠경향",
+   "image": "photos/daegu-football.jpg",
+   "focus": "50% 45%",
+   "credit": "Trainholic 2019, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Daegu_DGB_Bank_Park_2019.jpg"
+  },
+  {
+   "type": "issue",
+   "title": "포항 골문은\n내년에도 황인재",
+   "stat": {
+    "value": "38경기",
+    "label": "2023년 K리그1 전 경기 출전"
+   },
+   "points": [
+    "28일 재계약 발표, 계약 조건은 비공개",
+    "2020년 포항 입단, 2024년 첫 국가대표 발탁",
+    "멜빈 불 감독의 새 시즌 수비를 지킨다"
+   ],
+   "source": "뉴스핌",
+   "image": "photos/hwang-injae.jpg",
+   "focus": "50% 4%",
+   "credit": "Explicit 2025, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:250629_FC_%EC%84%9C%EC%9A%B8_vs_%ED%8F%AC%ED%95%AD_(%ED%99%A9%EC%9D%B8%EC%9E%AC).jpg"
+  },
+  {
+   "type": "issue",
+   "title": "연제운, 강원에서\n정경호 감독과 재회",
+   "stat": {
+    "value": "224경기",
+    "label": "K리그 통산 출전, 6골 2도움"
+   },
+   "points": [
+    "32세 중앙 수비수, 28일 영입 발표",
+    "성남 시절 정 감독에게 지도를 받았다",
+    "강원은 1월 3일 튀르키예로 전지훈련 출발"
+   ],
+   "source": "포포투",
+   "image": "photos/ball.jpg",
+   "focus": "20% 60%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/114296/"
+  },
+  {
+   "type": "issue",
+   "title": "승격 노리는 이랜드\n풀백 김주성 영입",
+   "stat": {
+    "value": "2골 5도움",
+    "label": "올해 충남아산에서 29경기"
+   },
+   "points": [
+    "출전 경기와 공격포인트 모두 개인 최다",
+    "2002년생, 양쪽 측면을 모두 맡는다",
+    "올해 K리그2 베스트11 왼쪽 수비수 후보"
+   ],
+   "source": "스타뉴스",
+   "image": "photos/aerial.jpg",
+   "focus": "50% 50%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/3448250/"
+  },
+  {
+   "type": "issue",
+   "title": "모레노 감독\n“주장은 손흥민”",
+   "stat": {
+    "value": "3승 1무 2패",
+    "label": "모레노 체제 A매치 6경기"
+   },
+   "points": [
+    "12월 2일 정식 감독이 됐다",
+    "계약은 내년 12월로 미뤄진 아시안컵까지",
+    "나이 제한 없이 경기력으로 뽑겠다고 밝혔다"
+   ],
+   "source": "풋볼리스트, 한강타임즈",
+   "image": "photos/son-heungmin.jpg",
+   "focus": "50% 10%",
+   "credit": "Bryan Berlin 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Son_Heung-min_NYCFC_v_LAFC_17_October_2026-105.jpg"
+  }
+ ],
+ "caption": "⚽ 오늘 K리그에서 베테랑들의 거취가 줄줄이 정해졌습니다\n\n1️⃣ 39세 에드가가 대구와 1년 재계약했습니다. K리그 통산 66골 공격수입니다.\n2️⃣ 포항은 주전 골키퍼 황인재를 붙잡았습니다.\n3️⃣ 강원은 K리그 224경기를 뛴 수비수 연제운을 영입했습니다.\n4️⃣ 서울 이랜드는 풀백 김주성을 데려와 승격에 다시 도전합니다.\n5️⃣ 이달 정식 선임된 모레노 대표팀 감독은 손흥민에게 계속 주장을 맡기겠다고 했습니다.\n\n우리 팀에 꼭 남았으면 하는 선수는 누구인가요?\n\n출처: 스포츠경향, 스타뉴스, 뉴스핌, 포포투, 풋볼리스트, 한강타임즈\n사진: Explicit, Trainholic, Bryan Berlin(이상 CC BY-SA 4.0), Pexels(참고 이미지)\n\n#스포츠뉴스 #K리그 #에드가 #황인재 #손흥민",
+ "sources": [
+  "https://sports.khan.co.kr/article/202612281014003/",
+  "https://newspim.com/news/view/20261228000227",
+  "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+  "https://www.starnewskorea.com/sports/2026/12/28/2026122810480485748",
+  "http://www.footballist.co.kr/news/articleView.html?idxno=218058",
+  "https://www.hg-times.com/news/articleView.html?idxno=307537"
+ ]
+}
