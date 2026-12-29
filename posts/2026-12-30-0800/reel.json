@@ -1,0 +1,85 @@
+{
+ "category": "해외 야구",
+ "topic": "이정후 트레이드 후보 전망, 샌프란시스코 외야 경쟁",
+ "youtube_title": "이정후 또 트레이드설! 현지 매체가 꼽은 후보 3명",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "또 나온\n트레이드설",
+   "line": "한국인 외야수 이름이 올랐다",
+   "clip": "assets/clips/baseball-field.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182776/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "이정후, 이적 후보로",
+   "line": "직장폐쇄 뒤 떠날 가능성을 전망",
+   "stat": {
+    "value": "3명 중 1명",
+    "label": "SI가 꼽은 트레이드 후보",
+    "still": true
+   },
+   "source": "스타뉴스",
+   "image": "assets/players/lee-junghoo.jpg",
+   "credit": "Trainholic 2019, CC BY-SA 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Kiwoom_Heroes_Lee_Jeong-Hoo_(2019).jpg",
+   "focus": "50% 0%"
+  },
+  {
+   "seconds": 3.5,
+   "title": "걸림돌은 몸값",
+   "line": "6년 계약 중 약 3년이 남았다",
+   "stat": {
+    "value": "1억 1300만 달러",
+    "label": "샌프란시스코와 맺은 총액"
+   },
+   "source": "스타뉴스",
+   "image": "assets/places/oracle-park.jpg",
+   "focus": "50% 50%",
+   "credit": "Amy K Posner 2015, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:AT%26T_Park_9-28-2015.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "홈런과 타점은 최다",
+   "line": "10홈런 57타점, 빅리그 진출 뒤 최고",
+   "stat": {
+    "value": "타율 0.276",
+    "label": "팀에서 규정 타석 최고 타율"
+   },
+   "source": "마이데일리",
+   "clip": "assets/clips/baseball-bat.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182772/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "선발 투수를 받으려면",
+   "line": "연봉 보조에 유망주까지 얹어야",
+   "stat": {
+    "value": "두 가지 조건",
+    "label": "SI의 분석, 확정된 거래는 아님",
+    "still": true
+   },
+   "source": "스타뉴스",
+   "clip": "assets/clips/baseball-mound.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182924/"
+  },
+  {
+   "seconds": 3,
+   "title": "이정후, 남을까요\n떠날까요?",
+   "line": "댓글로 남겨 주세요",
+   "image": "assets/players/lee-junghoo.jpg",
+   "credit": "Trainholic 2019, CC BY-SA 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Kiwoom_Heroes_Lee_Jeong-Hoo_(2019).jpg",
+   "focus": "50% 0%"
+  }
+ ],
+ "caption": "⚾ 이정후, 또 트레이드설\n\n미국 스포츠일러스트레이티드가 직장폐쇄가 끝나면 샌프란시스코를 떠날 가능성이 큰 3명으로 베이더, 채프먼, 이정후를 꼽았습니다. 선발 투수를 받으려면 연봉 일부를 보조하고 유망주까지 더해야 한다는 분석입니다. 이정후는 올해 143경기에서 타율 0.276 10홈런 57타점을 기록했습니다. 구단이 정한 것은 아니며 매체의 전망입니다.\n\n이정후, 남을까요 떠날까요?\n\n출처: 스타뉴스(12월 30일), 마이데일리\n사진: Trainholic(CC BY-SA 3.0, 2019년 키움 시절), Amy K Posner(CC BY-SA 4.0, 2015년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #메이저리그 #MLB #이정후 #샌프란시스코",
+ "sources": [
+  "https://starnewskorea.com/sports/2026/12/30/2026123004244142092",
+  "https://www.mydaily.co.kr/page/view/2026092809351135042"
+ ]
+}
