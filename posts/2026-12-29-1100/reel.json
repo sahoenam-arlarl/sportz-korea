@@ -1,0 +1,83 @@
+{
+ "category": "국내 야구",
+ "topic": "CJ ENM KBO리그 유무선 중계권 5년 독점 계약",
+ "youtube_title": "프로야구 중계, 2031년까지 CJ ENM 독점! 티빙은?",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "내년 프로야구\n어디서 보게 될까?",
+   "line": "새 중계권 계약이 나왔다",
+   "clip": "assets/clips/baseball-glove.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182768/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "CJ ENM이 독점",
+   "line": "내년에도 티빙이 중계할 전망",
+   "stat": {
+    "value": "2031년까지",
+    "label": "KBO리그 유무선 중계권 5년"
+   },
+   "source": "뉴스핌",
+   "image": "assets/places/jamsil.jpg",
+   "focus": "25% 50%",
+   "credit": "Christophe95, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Doosan_Bears_vs_LG_Twins_(3).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "계약 금액은 비공개",
+   "line": "지금 계약은 3년 1350억 원",
+   "stat": {
+    "value": "4500억 원",
+    "label": "업계가 추산한 5년 총액"
+   },
+   "source": "위키트리",
+   "image": "assets/places/daegu-lions-park.jpg",
+   "focus": "35% 50%",
+   "credit": "Choi2451, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Daegu_Samsung_Lions_Park_on_June_10th,_2018.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "관중은 또 신기록",
+   "line": "매진만 345경기",
+   "stat": {
+    "value": "1277만 명",
+    "label": "2026년 정규시즌 관중"
+   },
+   "source": "위키트리",
+   "image": "assets/places/munhak.jpg",
+   "focus": "50% 50%",
+   "credit": "redjef25, CC BY 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Munhak_Baseball_Stadium_20150711_SK_vs_Kia.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "온라인 시청도 늘었다",
+   "line": "티빙이 밝힌 2024년 대비 증가율",
+   "stat": {
+    "value": "42%",
+    "label": "경기당 평균 이용자 증가"
+   },
+   "source": "위키트리",
+   "clip": "assets/clips/baseball-night.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/33853229/"
+  },
+  {
+   "seconds": 3,
+   "title": "야구 중계\n지금 만족하시나요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/baseball-celebrate.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182920/"
+  }
+ ],
+ "caption": "⚾ 프로야구 온라인 중계, 2031년까지 CJ ENM이 독점\n\nCJ ENM이 28일 KBO리그 유무선 중계권 5년 계약을 공시했습니다. 시범경기부터 포스트시즌, 올스타전까지 포함되고 IPTV 중계는 빠집니다. 금액은 비공개이며 업계는 약 4500억 원으로 추산합니다. 내년에도 티빙이 중계할 것으로 보이지만 공시에 적힌 내용은 아닙니다.\n\n지금 야구 중계, 만족하시나요?\n\n출처: 뉴스핌, 위키트리(12월 29일)\n사진: Christophe95(CC BY-SA 4.0), Choi2451(CC BY-SA 4.0, 2018년), redjef25(CC BY 2.0, 2015년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #프로야구 #KBO #티빙 #야구중계",
+ "sources": [
+  "https://www.newspim.com/news/view/20261229000178",
+  "https://www.wikitree.co.kr/articles/1187238"
+ ]
+}
