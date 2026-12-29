@@ -1,0 +1,82 @@
+{
+ "category": "국내 농구",
+ "topic": "KT 전반 69점, DB에 29점 차 대승",
+ "youtube_title": "KT 전반에만 69점! 역대 공동 5위로 DB 대파",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "전반에만\n69점을 넣었다",
+   "line": "프로농구에서 나온 진기록",
+   "clip": "assets/clips/basketball-hoop.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6077078/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "KBL 역대 공동 5위",
+   "line": "최고는 71점, SBS와 SK가 기록",
+   "stat": {
+    "value": "69점",
+    "label": "KT의 전반 팀 득점"
+   },
+   "source": "톱스타뉴스",
+   "credit": "Fetx2002 2014, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:20141108_Busan_KT_Sonicboom_vs_Ulsan_Mobis_Phoebus_(12).jpg",
+   "image": "assets/places/busan-sajik-gym.jpg",
+   "focus": "20% 50%"
+  },
+  {
+   "seconds": 3.5,
+   "title": "KT, 29점 차 대승",
+   "line": "전반을 69-32로 끝냈다",
+   "stat": {
+    "value": "104-75",
+    "label": "12월 28일 원주 DB 원정"
+   },
+   "source": "톱스타뉴스",
+   "credit": "Fetx2002 2014, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:20141108_Busan_KT_Sonicboom_vs_Ulsan_Mobis_Phoebus_(20).jpg",
+   "image": "assets/places/busan-sajik-gym-2.jpg",
+   "focus": "50% 50%"
+  },
+  {
+   "seconds": 3.5,
+   "title": "배스가 폭발했다",
+   "line": "3점슛 5개 6도움까지",
+   "stat": {
+    "value": "31점 12리바운드",
+    "label": "패리스 배스의 기록"
+   },
+   "source": "톱스타뉴스",
+   "clip": "assets/clips/basketball-outdoor.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/10397692/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "DB만 만나면 졌는데",
+   "line": "두 팀 모두 11승 14패 공동 7위",
+   "stat": {
+    "value": "6연패 끝",
+    "label": "KT의 DB 상대 전적"
+   },
+   "source": "톱스타뉴스",
+   "clip": "assets/clips/basketball-aerial.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/33277901/"
+  },
+  {
+   "seconds": 3,
+   "title": "KT, 6강까지\n갈 수 있을까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/basketball-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12787247/"
+  }
+ ],
+ "caption": "🏀 전반에만 69점, KT의 폭발\n\n수원 KT가 28일 원주에서 DB를 104-75로 꺾었습니다. 전반 69점은 KBL 정규리그 전반 팀 득점 역대 공동 5위입니다. 패리스 배스가 31점 12리바운드를 올렸고, KT는 DB전 6연패를 끊었습니다.\n\nKT, 6강까지 갈 수 있을까요?\n\n출처: 톱스타뉴스, 마이데일리\n사진: Fetx2002(CC BY-SA 4.0), 2014년 부산 시절 KT 경기\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #프로농구 #KBL #KT소닉붐 #원주DB",
+ "sources": [
+  "https://www.topstarnews.net/news/articleView.html?idxno=16312175",
+  "https://www.mydaily.co.kr/page/view/2026122821303884499"
+ ]
+}
