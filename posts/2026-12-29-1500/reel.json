@@ -1,0 +1,84 @@
+{
+ "category": "스포츠 이슈",
+ "topic": "새해부터 배드민턴 15점제, 안세영 말레이시아오픈 4연패 도전",
+ "youtube_title": "안세영도 바뀐다! 새해부터 배드민턴 15점제와 AI 판정",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "배드민턴 규칙이\n확 바뀐다",
+   "line": "새해 첫 달부터 달라진다",
+   "clip": "assets/clips/badminton-serve.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/8053314/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "한 게임 6점이 줄어든다",
+   "line": "중간 휴식도 11점에서 8점으로",
+   "stat": {
+    "value": "21→15점",
+    "label": "2027년 1월부터 국제대회 적용"
+   },
+   "source": "스포티비뉴스",
+   "clip": "assets/clips/badminton-shuttle.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/8053309/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "선심 대신 AI가 본다",
+   "line": "비디오 판독 챌린지는 폐지",
+   "stat": {
+    "value": "1월 21일",
+    "label": "첫 적용, 말레이시아오픈 개막"
+   },
+   "source": "스포티비뉴스",
+   "image": "assets/places/badminton-taipei.jpg",
+   "focus": "60% 50%",
+   "credit": "De-Shao Liu 2019, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:2019_Chinese_Taipei_Open_01.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "안세영의 2026년",
+   "line": "우승 11번, 한 시즌 최다 타이",
+   "stat": {
+    "value": "73승 2패",
+    "label": "승률 97.3%"
+   },
+   "source": "스포티비뉴스",
+   "image": "assets/players/an-seyoung.jpg",
+   "credit": "KOCIS 2023, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Hangzhou_AsianGames_Team_Korea_05_(An_Se-young).jpg",
+   "focus": "50% 0%"
+  },
+  {
+   "seconds": 3.5,
+   "title": "안세영은 기록에 도전",
+   "line": "올해 2패를 안긴 왕즈이도 나온다",
+   "stat": {
+    "value": "4년 연속",
+    "label": "말레이시아오픈 여자단식 우승"
+   },
+   "source": "스포티비뉴스",
+   "clip": "assets/clips/badminton-serve.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/8053314/",
+   "start": 2.5
+  },
+  {
+   "seconds": 3,
+   "title": "15점제, 안세영에게\n유리할까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/badminton-shuttle.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/8053309/",
+   "start": 1.5
+  }
+ ],
+ "caption": "🏸 새해부터 배드민턴이 달라진다\n\n내년 1월부터 BWF 국제대회가 21점제에서 15점제로 바뀝니다. 슈퍼 500 이상 대회에서는 선심 대신 AI가 라인을 판정합니다. 1월 21일 개막하는 말레이시아오픈이 첫 무대이고, 안세영은 이 대회 여자단식 4년 연속 우승에 도전합니다.\n\n15점제, 안세영에게 유리할까요?\n\n출처: 스포티비뉴스(12월 23일, 29일)\n사진: KOCIS(CC BY-SA 2.0, 2023년), De-Shao Liu(CC BY-SA 4.0, 2019년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #배드민턴 #안세영 #15점제 #말레이시아오픈",
+ "sources": [
+  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027252",
+  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026444"
+ ]
+}
