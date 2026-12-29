@@ -1,0 +1,84 @@
+{
+ "category": "해외 축구",
+ "topic": "홀란 프리미어리그 128골, 손흥민 기록 추월",
+ "youtube_title": "홀란, 손흥민 127골 넘었다! 149경기 만에 128골",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "손흥민의 127골을\n넘어선 선수",
+   "line": "프리미어리그 통산 득점 이야기",
+   "clip": "assets/clips/football-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31430984/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "홀란, 역대 16위로",
+   "line": "149경기 만에 넣은 골",
+   "stat": {
+    "value": "128골",
+    "label": "프리미어리그 통산 득점"
+   },
+   "source": "스포츠경향",
+   "image": "assets/players/haaland.jpg",
+   "focus": "50% 0%",
+   "credit": "pantkiewicz 2023, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Erling-Haaland-2023.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "손흥민은 127골",
+   "line": "토트넘에서 333경기를 뛰었다",
+   "stat": {
+    "value": "아시아 1위",
+    "label": "프리미어리그 통산 득점"
+   },
+   "source": "뉴스1",
+   "image": "assets/players/son-heungmin.jpg",
+   "focus": "50% 0%",
+   "credit": "Bryan Berlin 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Son_Heung-min_NYCFC_v_LAFC_17_October_2026-105.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "뉴캐슬 원정에서 나왔다",
+   "line": "홀란 1골 1도움, 맨시티 승리",
+   "stat": {
+    "value": "2-1",
+    "label": "맨체스터 시티 리그 2위",
+    "still": true
+   },
+   "source": "스포츠경향",
+   "image": "assets/places/st-james-park.jpg",
+   "focus": "50% 50%",
+   "credit": "Arne Müseler, CC BY-SA 3.0 DE",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "득점왕도 앞서간다",
+   "line": "2위와 6골 차이",
+   "stat": {
+    "value": "16골",
+    "label": "홀란의 이번 시즌 리그 17경기"
+   },
+   "source": "스포츠경향",
+   "clip": "assets/clips/football-kick.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/9431553/"
+  },
+  {
+   "seconds": 3,
+   "title": "역대 1위 260골도\n넘을 수 있을까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/football-shot.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6077715/"
+  }
+ ],
+ "caption": "⚽ 홀란, 손흥민의 127골을 넘었다\n\n맨체스터 시티의 홀란이 뉴캐슬전 골로 프리미어리그 통산 128골을 채웠습니다. 149경기 만이며 역대 16위입니다. 손흥민은 333경기에서 127골을 넣었고, 지금도 아시아 선수 최다 득점자입니다. 역대 1위는 앨런 시어러의 260골입니다.\n\n홀란은 260골도 넘을 수 있을까요?\n\n출처: 스포츠경향, 뉴스1(한국시간 12월 27일 경기)\n사진: pantkiewicz(CC BY-SA 2.0, 2023년), Bryan Berlin(CC BY-SA 4.0, 2026년), Arne Müseler(CC BY-SA 3.0 DE)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #프리미어리그 #손흥민 #홀란 #맨시티",
+ "sources": [
+  "https://sports.khan.co.kr/article/202612272021003",
+  "https://www.news1.kr/sports/overseas-soccer/6399366"
+ ]
+}
