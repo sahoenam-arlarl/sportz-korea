@@ -1,0 +1,84 @@
+{
+ "category": "국내 축구",
+ "topic": "호주 대표팀 떠난 포포비치 감독, 울산 부임설",
+ "youtube_title": "울산 새 감독 포포비치? 호주 대표팀 떠나 K리그행 보도",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "월드컵 감독이\nK리그로 온다?",
+   "line": "울산의 빈자리에 시선이 쏠린다",
+   "clip": "assets/clips/football-shot.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6077715/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "호주 떠난 포포비치",
+   "line": "외신은 K리그1행을 보도했다",
+   "stat": {
+    "value": "32강",
+    "label": "2026 월드컵 호주 성적"
+   },
+   "source": "스포츠경향, 스포티비뉴스",
+   "image": "photos/popovic.jpg",
+   "focus": "50% 50%",
+   "credit": "Western Sydney Wanderers FC 2016, CC BY 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Tony_Popovic_2016.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "감독이 없는 팀, 울산",
+   "line": "구단은 “아직 결정된 것 없다”",
+   "stat": {
+    "value": "한 팀뿐",
+    "label": "K리그1에서 감독이 공석인 팀"
+   },
+   "source": "스포츠경향",
+   "image": "assets/places/ulsan-munsu.jpg",
+   "focus": "30% 50%",
+   "credit": "Darksy07 2012, CC BY-SA 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Munsu_20121110_204310_5.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "아시아 정상에도 섰다",
+   "line": "웨스턴 시드니를 이끌고 우승",
+   "stat": {
+    "value": "2014년",
+    "label": "AFC 챔피언스리그",
+    "still": true
+   },
+   "source": "스포티비뉴스",
+   "clip": "assets/clips/football-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31430984/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "성사되면 벤투와 대결",
+   "line": "울산과 전북의 현대가 더비",
+   "stat": {
+    "value": "3번째",
+    "label": "내년 K리그1 외국인 감독"
+   },
+   "source": "스포츠경향",
+   "image": "assets/places/jeonju.jpg",
+   "focus": "50% 50%",
+   "credit": "Paladisious 2016, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Jeonju_World_Cup_Stadium_2016.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "울산 감독\n누가 좋을까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/football-crowd.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31343045/"
+  }
+ ],
+ "caption": "⚽ 호주를 이끌던 포포비치 감독, 울산으로?\n\n포포비치 감독이 28일 호주 대표팀을 떠났습니다. 외신은 그가 K리그1에서 새 일을 맡는다고 보도했고, 감독이 비어 있는 팀은 울산뿐입니다. 다만 울산은 여러 후보와 협상 중이며 결정된 것은 없다고 밝혔습니다. 부임한다면 전북 벤투 감독과 맞붙게 됩니다.\n\n울산 감독, 누가 좋을까요?\n\n출처: 스포츠경향, 스포티비뉴스(12월 29일)\n사진: Western Sydney Wanderers FC(CC BY 3.0, 2016년), Darksy07(CC BY-SA 3.0, 2012년), Paladisious 2016(CC BY-SA 4.0)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #K리그 #울산HD #포포비치 #벤투",
+ "sources": [
+  "https://sports.khan.co.kr/article/202612290220006/",
+  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027209"
+ ]
+}
