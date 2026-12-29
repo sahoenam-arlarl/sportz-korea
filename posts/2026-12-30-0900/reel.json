@@ -1,0 +1,84 @@
+{
+ "category": "해외 농구",
+ "topic": "보스턴 12연승, 올 시즌 NBA 최다",
+ "youtube_title": "보스턴 12연승! 3점슛 21개로 클리블랜드도 꺾었다",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "한 달째\n지지 않는 팀",
+   "line": "3점슛 21개를 꽂아 넣었다",
+   "clip": "assets/clips/basketball-dribble.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6070829/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "보스턴, 멈추지 않는다",
+   "line": "클리블랜드를 134-120으로 꺾었다",
+   "stat": {
+    "value": "12연승",
+    "label": "올 시즌 NBA 최다 연승"
+   },
+   "source": "스포츠경향",
+   "image": "photos/tatum.jpg",
+   "focus": "50% 0%",
+   "credit": "All-Pro Reels 2022, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Jayson_Tatum_(51839569977).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "프리처드의 3점 쇼",
+   "line": "팀 3점슛의 3분의 1을 책임졌다",
+   "stat": {
+    "value": "3점슛 7개",
+    "label": "28점, 올 시즌 두 번째 3점 7개"
+   },
+   "source": "스포츠경향",
+   "image": "photos/pritchard.jpg",
+   "focus": "50% 0%",
+   "credit": "Hameltion 2024, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Celtics_at_Wizards_2024-12-027.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "폴 조지도 힘을 보탰다",
+   "line": "테이텀은 22점 7어시스트",
+   "stat": {
+    "value": "20점",
+    "label": "8리바운드 6어시스트"
+   },
+   "source": "스포츠경향",
+   "image": "photos/george.jpg",
+   "focus": "50% 0%",
+   "credit": "All-Pro Reels 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Paul_George_Washington_Wizards_vs._Boston_Celtics_-_55683383626_(cropped).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "구단에서 가장 긴 연승",
+   "line": "2017-18시즌 16연승 이후 최장",
+   "stat": {
+    "value": "9년 만",
+    "label": "11월 29일 패배 뒤 전승",
+    "still": true
+   },
+   "source": "스포츠경향",
+   "clip": "assets/clips/basketball-hoop.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6077078/"
+  },
+  {
+   "seconds": 3,
+   "title": "보스턴의 연승\n어디까지 갈까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/basketball-aerial.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/33277901/"
+  }
+ ],
+ "caption": "🏀 보스턴 12연승, 올 시즌 NBA 최다\n\n보스턴이 한국시간 29일 홈에서 클리블랜드를 134-120으로 꺾었습니다. 3점슛 21개를 넣었고, 페이턴 프리처드가 그중 7개를 포함해 28점을 올렸습니다. 제이슨 테이텀은 22점 7어시스트, 폴 조지는 20점 8리바운드 6어시스트를 기록했습니다.\n\n2017-18시즌 16연승 이후 구단에서 가장 긴 연승입니다. 어디까지 갈까요?\n\n출처: 스포츠경향, SBS(12월 29일)\n사진: All-Pro Reels(CC BY-SA 2.0, 2022년 / CC BY-SA 4.0, 2026년), Hameltion(CC BY-SA 4.0, 2024년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#NBA #보스턴셀틱스 #테이텀 #프리처드 #폴조지",
+ "sources": [
+  "https://sports.khan.co.kr/article/202612292304003/",
+  "https://news.sbs.co.kr/english/article.do?news_id=N1008914778"
+ ]
+}
