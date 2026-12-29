@@ -1,0 +1,87 @@
+{
+ "category": "스포츠 이슈",
+ "topic": "신유빈 매치포인트 뒤집고 대한항공 종합선수권 우승",
+ "youtube_title": "신유빈, 매치포인트에서 역전! 대한항공 2년 연속 우승",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "8-10, 한 점이면\n지는 순간",
+   "line": "여기서 승부가 뒤집혔다",
+   "image": "photos/serve.jpg",
+   "focus": "22% 50%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/32843102/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "신유빈의 대역전",
+   "line": "두 게임을 먼저 내주고 이겼다",
+   "stat": {
+    "value": "14-12",
+    "label": "주천희와의 마지막 5게임",
+    "still": true
+   },
+   "source": "뉴스핌",
+   "image": "photos/shin-play.jpg",
+   "focus": "50% 50%",
+   "credit": "한국프로탁구리그 2023, CC BY 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:신유빈_선수.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "대한항공, 2년 연속 우승",
+   "line": "삼성생명과 3시간 45분 접전",
+   "stat": {
+    "value": "14번째",
+    "label": "종합선수권 여자 단체전 우승"
+   },
+   "source": "뉴스핌",
+   "image": "photos/rackets.jpg",
+   "focus": "60% 0%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/16686174/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "올해 점수를 묻자",
+   "line": "혼합복식 세계 1위로 시즌 마감",
+   "stat": {
+    "value": "10점에 8점",
+    "label": "신유빈이 매긴 자신의 2026년",
+    "still": true
+   },
+   "source": "톱스타뉴스",
+   "image": "photos/shin.jpg",
+   "focus": "50% 0%",
+   "credit": "Trainholic 2023, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Jeon_Ji-hee_and_Shin_Yu-bin_in_2023.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "월드컵 단식 동메달",
+   "line": "새해 목표는 세계선수권 결승",
+   "stat": {
+    "value": "최초",
+    "label": "한국 여자 선수 월드컵 단식 메달"
+   },
+   "source": "톱스타뉴스",
+   "image": "photos/dark.jpg",
+   "focus": "55% 50%",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/photo/40213154/"
+  },
+  {
+   "seconds": 3,
+   "title": "새해 한국 탁구\n어디까지 갈까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/tabletennis-park.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/992596/"
+  }
+ ],
+ "caption": "🏓 8-10 매치포인트에서 뒤집은 신유빈\n\n신유빈이 28일 제천에서 열린 종합탁구선수권 여자 단체전 결승에서 홀로 2승을 올렸습니다. 주천희와의 경기는 마지막 게임을 14-12로 이겼고, 대한항공은 삼성생명을 3-2로 꺾어 2년 연속이자 통산 14번째 우승을 차지했습니다.\n\n새해 한국 탁구, 어디까지 갈까요?\n\n출처: 뉴스핌, 톱스타뉴스(12월 28일)\n사진: 한국프로탁구리그(CC BY 3.0, 2023년), Trainholic(CC BY-SA 4.0, 2023년), Pexels(참고 이미지)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠뉴스 #탁구 #신유빈 #대한항공 #종합탁구선수권",
+ "sources": [
+  "https://www.newspim.com/news/view/20261228001159",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16311880"
+ ]
+}
