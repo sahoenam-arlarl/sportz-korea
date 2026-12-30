@@ -1,0 +1,87 @@
+{
+ "category": "해외 축구",
+ "topic": "맨유 김민재 영입 문의, 뮌헨은 1월 매각 난색",
+ "youtube_title": "맨유가 김민재를 문의했다? 뮌헨의 대답은",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "맨유가 김민재\n영입을 문의했다?",
+   "line": "영국 매체 팀토크 보도",
+   "clip": "assets/clips/football-crowd.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31343045/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "뮌헨의 대답은 거절",
+   "line": "맨유가 최근 직접 문의했다는 보도",
+   "stat": {
+    "value": "1월 불가",
+    "label": "팀토크가 전한 뮌헨의 입장",
+    "still": true
+   },
+   "source": "스포츠경향",
+   "image": "assets/players/kim-minjae.jpg",
+   "focus": "50% 0%",
+   "credit": "Werner100359 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_39.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "계약은 1년 반 남았다",
+   "line": "새해에 재계약을 논의할 계획으로 알려졌다",
+   "stat": {
+    "value": "2028년 6월",
+    "label": "김민재와 뮌헨의 계약 만료",
+    "still": true
+   },
+   "source": "스포츠경향",
+   "image": "assets/players/kim-minjae-red.jpg",
+   "focus": "50% 0%",
+   "credit": "Werner100359 2025, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_67.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "콤파니 감독의 뜻",
+   "line": "새 계약도 환영한다는 입장으로 전해졌다",
+   "stat": {
+    "value": "잔류 희망",
+    "label": "팀토크 보도",
+    "still": true
+   },
+   "source": "스포츠경향",
+   "image": "photos/kompany.jpg",
+   "focus": "50% 0%",
+   "credit": "ManuluxWiki 2024, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Vincent_Kompany_Bayern_Munich.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "전반기 활약도 좋았다",
+   "line": "경쟁자 타는 3.11점, 낮을수록 좋은 점수",
+   "stat": {
+    "value": "2.69점",
+    "label": "키커 평점, 분데스리가 센터백 2위"
+   },
+   "source": "스포츠경향",
+   "image": "assets/players/kim-minjae-back.jpg",
+   "focus": "50% 0%",
+   "credit": "Werner100359 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_38.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "김민재, 뮌헨 잔류?\n프리미어리그 도전?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/football-kick.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/9431553/"
+  }
+ ],
+ "caption": "⚽ 맨유가 김민재 영입을 문의했다는 보도\n\n영국 팀토크는 맨체스터 유나이티드가 최근 김민재 영입 가능성을 바이에른 뮌헨에 문의했지만, 뮌헨은 1월에 보내기 어렵다고 답했다고 전했습니다. 김민재의 계약은 2028년 6월까지이고, 뮌헨은 새해에 재계약을 논의할 계획으로 알려졌습니다.\n\n김민재는 키커 전반기 평점 2.69점으로 분데스리가 센터백 2위에 올랐습니다. 이적설은 현지 보도이며 구단의 공식 발표는 아닙니다.\n\n여러분이라면 잔류와 도전 중 무엇을 고르시겠어요?\n\n출처: 스포츠경향(12월 30일), 팀토크 보도 인용\n사진: Werner100359(CC BY-SA 4.0, 2025년과 2026년 1월), ManuluxWiki(CC BY-SA 4.0, 2024년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#해외축구 #김민재 #바이에른뮌헨 #맨유 #이적설",
+ "sources": [
+  "https://sports.khan.co.kr/article/202612300707003/",
+  "https://thepeoplesperson.com/2026/12/29/kim-min-jae-bayern-rule-out-man-united-january-move-326385/"
+ ]
+}
