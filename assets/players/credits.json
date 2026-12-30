@@ -318,5 +318,21 @@
   "credit": "KOCIS 2023, CC BY-SA 2.0",
   "photo_page": "https://commons.wikimedia.org/wiki/File:Hangzhou_AsianGames_Team_Korea_05_(An_Se-young).jpg",
   "taken": "2023-09-12"
+ },
+ "manfred.jpg": {
+  "name": "롭 맨프레드 MLB 커미셔너",
+  "credit": "Governor Tom Wolf 2019, CC BY 2.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Rob_Manfred_in_Philadelphia.jpg"
+ },
+ "skubal-tall.jpg": {
+  "name": "타릭 스쿠벌 (디트로이트 시절)",
+  "credit": "Sewageboy 2025, CC BY-SA 4.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:DET_at_LAA_2025_-_Skubal_(11)_(cropped).jpg"
+ },
+ "ohtani-tall.jpg": {
+  "name": "오타니 쇼헤이 (LA 다저스)",
+  "credit": "All-Pro Reels 2024, CC BY-SA 2.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Dodgers_at_Nationals_(53677192000)_(cropped).jpg",
+  "taken": "2024-04-23"
  }
 }

@@ -1,0 +1,86 @@
+{
+ "category": "해외 야구",
+ "topic": "MLB 직장폐쇄, 2월 1일까지 합의하면 1인당 28만 5천 달러",
+ "youtube_title": "멈춘 메이저리그, 오타니는 하루 37만 달러 손해?",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "직장폐쇄로 멈춘\n메이저리그",
+   "line": "2월 1일이 첫 고비다",
+   "clip": "assets/clips/baseball-pitch.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182923/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "커미셔너가 내건 보너스",
+   "line": "2월 1일까지 새 협약에 합의하는 조건",
+   "stat": {
+    "value": "28만 5천 달러",
+    "label": "올해 1년을 채운 선수 1인당",
+    "still": true
+   },
+   "source": "프런트오피스스포츠",
+   "image": "assets/players/manfred.jpg",
+   "focus": "50% 0%",
+   "credit": "Governor Tom Wolf 2019, CC BY 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Rob_Manfred_in_Philadelphia.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "소송에 이름 오른 스쿠벌",
+   "line": "리그가 노조와 선수 대표들에게 낸 소송",
+   "stat": {
+    "value": "4억 5천만 달러",
+    "label": "직장폐쇄 전 메츠와 맺은 9년 계약",
+    "still": true
+   },
+   "source": "프런트오피스스포츠",
+   "image": "assets/players/skubal-tall.jpg",
+   "focus": "50% 0%",
+   "credit": "Sewageboy 2025, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:DET_at_LAA_2025_-_Skubal_(11)_(cropped).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "가장 큰 손해는 오타니",
+   "line": "터커 24만, 소토 23만 달러가 뒤를 이었다",
+   "stat": {
+    "value": "37만 달러",
+    "label": "경기가 취소되면 하루 손실 추정"
+   },
+   "source": "IBTimes, AP 계산 인용",
+   "image": "assets/players/ohtani-tall.jpg",
+   "focus": "50% 0%",
+   "credit": "All-Pro Reels 2024, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Dodgers_at_Nationals_(53677192000)_(cropped).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "쟁점은 연봉 상한",
+   "line": "구단은 도입을 원하고 선수노조는 반대한다",
+   "stat": {
+    "value": "3월 24일",
+    "label": "예정된 2027시즌 개막일",
+    "still": true
+   },
+   "source": "프런트오피스스포츠, IBTimes",
+   "clip": "assets/clips/baseball-stadium.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/14369143/"
+  },
+  {
+   "seconds": 3,
+   "title": "메이저리그 개막\n제때 열릴까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/baseball-glove.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182768/"
+  }
+ ],
+ "caption": "⚾ 직장폐쇄로 멈춘 메이저리그\n\nMLB는 2월 1일까지 새 노사협약에 합의하면 올해 서비스타임 1년을 채운 선수에게 1인당 28만 5천 달러를 주겠다고 제안했습니다. 모두 합치면 3억 달러가 넘을 수 있습니다.\n\n리그는 직장폐쇄가 합법이라는 판단을 받으려고 선수노조와 집행위원 선수들을 상대로 소송도 냈고, 스쿠벌이 피고에 포함됐습니다. 경기가 취소되면 오타니는 하루 약 37만 달러를 잃는다는 계산도 나왔습니다.\n\n개막은 3월 24일로 예정돼 있습니다. 제때 열릴까요?\n\n출처: Front Office Sports(12월 30일), IBTimes(12월 19일)\n사진: Governor Tom Wolf(CC BY 2.0, 2019년), Sewageboy(CC BY-SA 4.0, 2025년), All-Pro Reels(CC BY-SA 2.0, 2024년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#MLB #메이저리그 #오타니 #스쿠벌 #직장폐쇄",
+ "sources": [
+  "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/",
+  "https://www.ibtimes.com.au/mlb-lockout-stars-daily-salary-losses-1881060"
+ ]
+}
