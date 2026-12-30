@@ -1,0 +1,86 @@
+{
+ "category": "해외 농구",
+ "topic": "돈치치 복귀전 40점, 플래그 39점 트리플더블",
+ "youtube_title": "돈치치 복귀전 40점! 플래그는 39점 트리플더블",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "같은 날 밤\n두 선수가 터졌다",
+   "line": "돈치치와 플래그, NBA를 흔들었다",
+   "clip": "assets/clips/basketball-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12787247/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "돈치치, 돌아오자마자 폭발",
+   "line": "레이커스가 휴스턴을 131-113으로 이겼다",
+   "stat": {
+    "value": "40점",
+    "label": "두 경기 쉬고 복귀, 10어시스트"
+   },
+   "source": "CBS",
+   "image": "assets/players/doncic.jpg",
+   "focus": "50% 0%",
+   "credit": "Erik Drost 2026, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Luka_Doncic_(55095317361)_(cropped).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "26경기에서 벌써 11번",
+   "line": "올 시즌 40점 경기, 리그에서 가장 많다",
+   "stat": {
+    "value": "11번째",
+    "label": "돈치치의 올 시즌 40점 경기"
+   },
+   "source": "CBS",
+   "image": "assets/players/doncic-shot.jpg",
+   "focus": "50% 0%",
+   "credit": "Erik Drost 2026, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Luka_Doncic_(55095338261).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "플래그는 트리플더블",
+   "line": "댈러스는 마이애미를 꺾고 5연승",
+   "stat": {
+    "value": "39점",
+    "label": "11리바운드 10어시스트, 실책 0"
+   },
+   "source": "댈러스스포츠저널",
+   "image": "photos/dunk.jpg",
+   "focus": "50% 0%",
+   "credit": "Joe Loong 2025, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Duke_and_Wake_Forest_basketball_game,_2025-03-03_Wake_Forest_Cooper_Flagg_dunking_C_(cropped).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "더 어렸던 건 돈치치뿐",
+   "line": "30점 이상 트리플더블 최연소 역대 2위",
+   "stat": {
+    "value": "20세 8일",
+    "label": "통산 100번째 경기에서 쓴 기록",
+    "still": true
+   },
+   "source": "댈러스스포츠저널",
+   "image": "photos/flagg.jpg",
+   "focus": "50% 0%",
+   "credit": "Hameltion 2025, CC0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Duke_at_UNC,_Mar_2025,_Flagg.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "돈치치 vs 플래그\n당신의 선택은?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/basketball-outdoor.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/10397692/"
+  }
+ ],
+ "caption": "🏀 돈치치 40점, 플래그 39점 트리플더블\n\n한국시간 30일, 두 경기를 쉬고 돌아온 돈치치가 40점 10어시스트로 레이커스의 131-113 승리를 이끌었습니다. 올 시즌 40점 경기는 26경기에서 11번째로 리그 최다입니다.\n\n댈러스의 플래그는 39점 11리바운드 10어시스트로 30점 이상 트리플더블 최연소 2위에 올랐습니다. 1위는 돈치치입니다. 플래그는 막판 오른팔을 다쳐 빠졌지만 X선 검사에서 이상은 없었습니다.\n\n돈치치와 플래그, 누구를 고르시겠어요?\n\n출처: CBS, 댈러스스포츠저널, 바스켓뉴스(12월 29~30일)\n사진: Erik Drost(CC BY 4.0, 2026년), 플래그 듀크대 시절 Joe Loong(CC BY-SA 2.0), Hameltion(CC0)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#NBA #돈치치 #레이커스 #쿠퍼플래그 #댈러스",
+ "sources": [
+  "https://www.cbsnews.com/losangeles/news/luka-doncic-drops-40-in-his-return-from-injury-leading-lakers-past-rockets-131-113/",
+  "https://dallassportsjournal.com/dallas-mavericks-miami-heat-recap-december-29-2026/",
+  "https://basketnews.com/news-262164-cooper-flagg-arm-injury-update-doctor-mavericks-heat.html"
+ ]
+}
