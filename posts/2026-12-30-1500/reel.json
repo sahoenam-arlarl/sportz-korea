@@ -1,0 +1,86 @@
+{
+ "category": "스포츠 이슈",
+ "topic": "오현규 브라이턴 이적설, 3000만 유로",
+ "youtube_title": "오현규, 프리미어리그 가나? 브라이턴 3000만 유로 보도",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "오현규, 이번엔\n프리미어리그?",
+   "line": "현지에서 나온 뜨거운 이적설",
+   "clip": "assets/clips/football-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31430984/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "브라이턴의 러브콜",
+   "line": "프리미어리그 3위 팀, 공식 제안은 아직 없다",
+   "stat": {
+    "value": "3000만 유로",
+    "label": "이적료로 낼 의향이 있다는 보도",
+    "still": true
+   },
+   "source": "스포츠경향, 인터풋볼",
+   "image": "assets/places/brighton-amex.jpg",
+   "focus": "68% 50%",
+   "credit": "Hassocks5489 2023, CC0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:American_Express_Community_Stadium,_Falmer_(February_2023)_(1).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "오현규의 뜨거운 12월",
+   "line": "15일 가지안테프전에선 21분 뛰고 두 골",
+   "stat": {
+    "value": "5골 1도움",
+    "label": "12월 공식전 5경기"
+   },
+   "source": "스포츠경향",
+   "image": "assets/players/oh-hyeongyu-frame.jpg",
+   "focus": "50% 0%",
+   "credit": "OSEN SPORTS 2022, CC BY 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:오현규_2022년_카타르_월드컵.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "블라호비치와 주전 경쟁",
+   "line": "적게 뛰고도 리그 5골 2도움",
+   "stat": {
+    "value": "356분",
+    "label": "올 시즌 리그 출전 시간"
+   },
+   "source": "스포츠경향",
+   "image": "assets/players/vlahovic.jpg",
+   "focus": "50% 0%",
+   "credit": "Zafer 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Vlahovi%C4%87_20261002_(1).JPG"
+  },
+  {
+   "seconds": 3.5,
+   "title": "베식타시는 지키고 싶다",
+   "line": "시즌 끝까지 함께하길 원한다는 보도",
+   "stat": {
+    "value": "2배 이상",
+    "label": "올해 초 영입가는 1400만 유로",
+    "still": true
+   },
+   "source": "스포츠경향, 인터풋볼",
+   "image": "assets/places/besiktas-park.jpg",
+   "focus": "50% 50%",
+   "credit": "Sakhalinio 2016, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Be%C5%9Fikta%C5%9F_J.K._vs_Bursaspor_11_April_2016_(3).jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "오현규, 지금 갈까요\n시즌 뒤에 갈까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/football-shot.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6077715/"
+  }
+ ],
+ "caption": "⚽ 오현규를 원하는 브라이턴\n\n튀르키예 기자 카르탈 이이트는 브라이턴이 오현규 영입에 3000만 유로를 쓸 의향이 있다고 전했습니다. 에이전트를 통해 뜻을 전한 단계이고, 공식 제안은 아직 없습니다. 베식타시는 시즌이 끝날 때까지 함께하길 원하는 것으로 알려졌습니다.\n\n오현규는 12월 공식전 5경기에서 5골 1도움을 올렸습니다. 이적설은 현지 보도이며 구단 발표가 아닙니다.\n\n지금 가는 게 좋을까요, 시즌을 마치고 가는 게 좋을까요?\n\n출처: 스포츠경향(12월 28일), 인터풋볼(12월 29일)\n사진: OSEN SPORTS(CC BY 3.0, 2022년), Zafer(CC BY-SA 4.0, 2026년), Hassocks5489(CC0, 2023년), Sakhalinio(CC BY-SA 4.0, 2016년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#오현규 #브라이턴 #베식타시 #프리미어리그 #이적설",
+ "sources": [
+  "https://sports.khan.co.kr/article/202612282300006/",
+  "https://www.interfootball.co.kr/news/articleView.html?idxno=701676"
+ ]
+}
