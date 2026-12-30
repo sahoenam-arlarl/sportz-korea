@@ -1,0 +1,85 @@
+{
+ "category": "국내 야구",
+ "topic": "로렌젠, 마타, 우드포드 등 빅리그 출신 투수들의 KBO행",
+ "youtube_title": "빅리그 57승 투수가 KBO에 온다! 2027 새 외국인 투수들",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "빅리그 투수들이\n한국으로 온다",
+   "line": "새해 KBO 마운드가 달라진다",
+   "clip": "assets/clips/baseball-night.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/33853229/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "kt가 데려온 거물",
+   "line": "2023년 올스타, 같은 해 노히트 노런",
+   "stat": {
+    "value": "57승",
+    "label": "마이클 로렌젠의 빅리그 통산"
+   },
+   "source": "서울신문, 스포츠경향",
+   "image": "assets/players/lorenzen.jpg",
+   "focus": "50% 0%",
+   "credit": "David 2018, CC BY 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Michael_Lorenzen_(28958805127)_(cropped).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "시즌 중 떠날 수도 있다",
+   "line": "MLB 구단이 이적료를 내면 이적 가능",
+   "stat": {
+    "value": "100만 달러",
+    "label": "로렌젠의 kt 계약 총액"
+   },
+   "source": "스포츠월드, 스포츠경향",
+   "image": "assets/players/lorenzen-2023.jpg",
+   "focus": "50% 0%",
+   "credit": "Minda Haas Kuhlmann 2023, CC BY 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Michael_Lorenzen_on_a_rehab_start_(52803412558).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "삼성은 강속구를 골랐다",
+   "line": "올해는 일본 요미우리에서 뛰었다",
+   "stat": {
+    "value": "시속 164km",
+    "label": "브라이언 마타의 최고 구속"
+   },
+   "source": "서울신문",
+   "image": "assets/players/mata.jpg",
+   "focus": "50% 0%",
+   "credit": "David 2018, CC BY 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Bryan_Mata_(43579139431).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "NC의 선택은 우드포드",
+   "line": "2015년 세인트루이스 1라운드 지명 출신",
+   "stat": {
+    "value": "90만 달러",
+    "label": "제이크 우드포드의 계약 금액"
+   },
+   "source": "서울신문",
+   "image": "assets/players/woodford.jpg",
+   "focus": "50% 0%",
+   "credit": "Minda Haas Kuhlmann 2023, CC BY 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Jake_Woodford_(52939695895).jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "가장 기대되는\n새 외국인 투수는?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/baseball-mound.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182924/"
+  }
+ ],
+ "caption": "⚾ 빅리그 출신 투수들이 KBO로 옵니다\n\nkt는 빅리그 통산 57승의 마이클 로렌젠을, 삼성은 최고 시속 164km를 던지는 브라이언 마타를, NC는 1라운드 지명 출신 제이크 우드포드를 영입했습니다. 로렌젠은 시즌 중 MLB 구단이 이적료를 내면 옮길 수 있는 조항을 넣었습니다.\n\n서울신문은 MLB 직장폐쇄로 안정적인 한국행을 택하는 선수가 늘었다고 분석했습니다. 2027 KBO 정규시즌은 3월 20일 개막합니다.\n\n가장 기대되는 새 외국인 투수는 누구인가요?\n\n출처: 서울신문(12월 30일), 스포츠월드(12월 28일), 스포츠경향(12월 22일)\n사진: David(CC BY 2.0, 2018년), Minda Haas Kuhlmann(CC BY 2.0, 2023년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#KBO #프로야구 #KT위즈 #삼성라이온즈 #NC다이노스",
+ "sources": [
+  "https://seoul.co.kr/news/sport/baseball/2026/12/30/20261230035002",
+  "https://www.sportsworldi.com/newsView/20261228512202",
+  "https://sports.khan.co.kr/article/202612221011003"
+ ]
+}
