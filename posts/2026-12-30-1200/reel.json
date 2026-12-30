@@ -1,0 +1,85 @@
+{
+ "category": "국내 농구",
+ "topic": "정관장, 종료 3초 전 3점 열세 뒤집고 LG전 역전승",
+ "youtube_title": "3초 남기고 3점 차를 뒤집었다! 정관장 76-74 LG",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "남은 시간 3초\n점수는 3점 차",
+   "line": "정관장이 이걸 뒤집었다",
+   "clip": "assets/clips/basketball-gym.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6254854/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "변준형, 극적인 동점 3점",
+   "line": "반칙까지 얻었지만 추가 자유투는 빗나갔다",
+   "stat": {
+    "value": "74-74",
+    "label": "종료 직전, 승부는 원점",
+    "still": true
+   },
+   "source": "SBS",
+   "image": "assets/players/byeon-junhyeong.jpg",
+   "focus": "50% 0%",
+   "credit": "QUANTUM BASKETBALL_KR 2022, CC BY 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:변준형_농구_선수.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "빗나간 공이 결승점으로",
+   "line": "토마스가 리바운드를 잡아 그대로 넣었다",
+   "stat": {
+    "value": "76-74",
+    "label": "토마스 14점 16리바운드",
+    "still": true
+   },
+   "source": "SBS",
+   "clip": "assets/clips/basketball-dunk.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5275089/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "LG는 마레이가 돌아왔지만",
+   "line": "3연패로 공동 5위, 13승 13패",
+   "stat": {
+    "value": "18점",
+    "label": "부상 복귀전, 15리바운드"
+   },
+   "source": "SBS",
+   "image": "assets/players/marei.jpg",
+   "focus": "50% 0%",
+   "credit": "Sakhalinio 2018, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Assem_Marei_50_P%C4%B1nar_Kar%C5%9F%C4%B1yaka_TSL_20181204_(3).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "정관장, 단독 선두 질주",
+   "line": "2위 삼성과 1.5경기 차",
+   "stat": {
+    "value": "3연승",
+    "label": "18승 8패"
+   },
+   "source": "SBS, 서플",
+   "clip": "assets/clips/basketball-swish.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/26971440/"
+  },
+  {
+   "seconds": 3,
+   "title": "정관장의 선두\n끝까지 갈까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/basketball-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12787247/"
+  }
+ ],
+ "caption": "🏀 3초 남기고 뒤집은 정관장\n\n정관장이 29일 안양에서 LG를 76-74로 꺾었습니다. 종료 3초 전 71-74로 뒤졌지만 변준형이 동점 3점슛과 함께 반칙을 얻었고, 빗나간 추가 자유투를 토마스가 잡아 결승 득점으로 연결했습니다.\n\n박지훈이 17점, 아반도가 16점을 보탠 정관장은 3연승으로 단독 선두를 지켰습니다. LG는 돌아온 마레이가 18점 15리바운드를 올렸지만 3연패에 빠졌습니다.\n\n정관장의 선두, 끝까지 갈까요?\n\n출처: SBS, 데일리스포츠한국, 서플(12월 29일)\n사진: QUANTUM BASKETBALL_KR(CC BY 3.0, 2022년), Sakhalinio(CC BY-SA 4.0, 2018년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#KBL #프로농구 #정관장 #변준형 #창원LG",
+ "sources": [
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915297",
+  "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437278",
+  "https://supple.kr/news/cmy9dc65j3p1zma5w2rkz58zm"
+ ]
+}
