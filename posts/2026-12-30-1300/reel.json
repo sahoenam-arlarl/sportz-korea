@@ -1,0 +1,85 @@
+{
+ "category": "국내 축구",
+ "topic": "고재현 FC서울 이적 보도, 대구는 함선우와 현금",
+ "youtube_title": "FC서울이 고재현을 품는다? 대구는 함선우+현금 (보도)",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "챔피언 FC서울\n다음 카드는 고재현?",
+   "line": "대구의 핵심 공격수, 이적 단독 보도",
+   "clip": "assets/clips/football-penalty.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12689679/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "고재현, 서울행 보도",
+   "line": "올해 김천에서 뛰다 대구로 복귀했다",
+   "stat": {
+    "value": "8골 3도움",
+    "label": "올 시즌 K리그1 29경기"
+   },
+   "source": "스포티비뉴스 보도",
+   "image": "assets/players/go-jaehyeon.jpg",
+   "focus": "50% 0%",
+   "credit": "Explicit 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:260502_FC_서울_vs_김천_(고재현).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "대구 승격을 이끌었다",
+   "line": "2018년 대구에서 프로에 데뷔한 선수",
+   "stat": {
+    "value": "1골 1도움",
+    "label": "승격 플레이오프 서울 이랜드전"
+   },
+   "source": "스포티비뉴스 보도",
+   "image": "assets/players/go-jaehyeon-daegu.jpg",
+   "focus": "50% 0%",
+   "credit": "Explicit 2024, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:240519_FC_서울_vs_대구_(고재현).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "김기동 감독이 원했다",
+   "line": "올해 K리그1 우승팀의 공격 보강",
+   "stat": {
+    "value": "강력 요청",
+    "label": "감독이 직접 영입을 원했다는 보도",
+    "still": true
+   },
+   "source": "스포티비뉴스 보도",
+   "image": "photos/kim.jpg",
+   "focus": "50% 0%",
+   "credit": "Explicit, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:260815_FC_서울_vs_대전_(김기동).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "대구가 받는 대가는",
+   "line": "함선우는 2005년생 중앙 수비수",
+   "stat": {
+    "value": "함선우+현금",
+    "label": "이적료 액수는 알려지지 않았다",
+    "still": true
+   },
+   "source": "스포티비뉴스 보도",
+   "image": "assets/places/daegu-football.jpg",
+   "focus": "60% 50%",
+   "credit": "Trainholic 2019, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Daegu_DGB_Bank_Park_2019.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "이 트레이드\n누가 더 이득일까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/football-kick.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/9431553/"
+  }
+ ],
+ "caption": "⚽ 고재현, FC서울로 간다는 단독 보도\n\n스포티비뉴스는 대구FC의 고재현이 FC서울로 옮기고, 대구는 수비수 함선우와 이적료를 받는다고 보도했습니다. 고재현은 올 시즌 K리그1 29경기에서 8골 3도움을 올렸고, 승격 플레이오프에서 1골 1도움으로 대구의 승격을 이끌었습니다.\n\n아직 두 구단의 공식 발표는 확인되지 않았습니다.\n\n이 트레이드, 누가 더 이득일까요?\n\n출처: 스포티비뉴스(12월 29일)\n사진: Explicit(CC BY-SA 4.0, 2024년과 2026년), 김기동 감독 Explicit, CC BY-SA 4.0, 대구FC 홈구장 Trainholic 2019, CC BY-SA 4.0\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#K리그 #고재현 #FC서울 #대구FC #이적설",
+ "sources": [
+  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027290"
+ ]
+}
