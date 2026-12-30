@@ -1,0 +1,98 @@
+{
+ "category": "스포츠 이슈",
+ "topic": "2026년 한국 스포츠를 빛낸 다섯 선수",
+ "youtube_title": "2026년 한국 스포츠를 빛낸 5명, 최고는 누구?",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "2026년을 빛낸\n한국 선수 5명",
+   "line": "세계일보가 꼽은 다섯 개의 별",
+   "clip": "assets/clips/snowboard-ride.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/30754925/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "최가온, 3차 시기 역전 금",
+   "line": "한국 설상 종목 첫 올림픽 금메달",
+   "stat": {
+    "value": "90.25점",
+    "label": "올림픽 스노보드 여자 하프파이프"
+   },
+   "source": "세계일보",
+   "clip": "assets/clips/snowboard-jump.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31934986/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "김윤지, 패럴림픽 메달 5개",
+   "line": "한국 선수 단일 대회 최다 메달",
+   "stat": {
+    "value": "금 2 은 3",
+    "label": "바이애슬론과 크로스컨트리",
+    "still": true
+   },
+   "source": "세계일보",
+   "clip": "assets/clips/ski-crosscountry.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/10798543/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "안세영, 두 번만 졌다",
+   "line": "국제대회 개인전 11회 우승",
+   "stat": {
+    "value": "73승 2패",
+    "label": "승률 97.3%, 단일 시즌 최고",
+    "still": true
+   },
+   "source": "세계일보, 일간스포츠",
+   "image": "assets/players/an-seyoung-tall.jpg",
+   "focus": "50% 0%",
+   "credit": "KOCIS 2023, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Hangzhou_AsianGames_Team_Korea_05_(An_Se-young).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "김도영, 두 번째 MVP",
+   "line": "타율 0.308 118타점, 최연소 2회 수상",
+   "stat": {
+    "value": "45홈런",
+    "label": "생애 첫 홈런왕"
+   },
+   "source": "세계일보",
+   "clip": "assets/clips/baseball-stadium.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/14369143/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "이강인, 올해의 선수",
+   "line": "기성용, 손흥민에 이어 세 번째 기록",
+   "stat": {
+    "value": "2년 연속",
+    "label": "KFA 어워즈 남자 올해의 선수",
+    "still": true
+   },
+   "source": "세계일보",
+   "image": "assets/players/lee-kangin.jpg",
+   "focus": "50% 0%",
+   "credit": "Werner100359 2024, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Paris_Saint-Germain_UEFA_Champions_League_78_(Lee_Kang-in).jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "당신이 뽑는\n올해의 선수는?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/football-crowd.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31343045/"
+  }
+ ],
+ "caption": "🏅 2026년 한국 스포츠를 빛낸 다섯 선수\n\n최가온: 올림픽 스노보드 하프파이프 90.25점, 한국 설상 첫 금메달\n김윤지: 동계패럴림픽 금 2개, 은 3개\n안세영: 73승 2패, 승률 97.3%\n김도영: 45홈런으로 첫 홈런왕, 통산 두 번째 MVP\n이강인: KFA 올해의 선수 2년 연속\n\n여러분이 뽑는 올해의 선수는 누구인가요?\n\n출처: 세계일보(12월 29일), 일간스포츠(12월 30일)\n사진: 안세영 KOCIS 2023, CC BY-SA 2.0, 이강인 Werner100359(CC BY-SA 4.0, 2024년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#스포츠결산 #안세영 #김도영 #이강인 #최가온",
+ "sources": [
+  "https://www.segye.com/newsView/20261229517601",
+  "https://isplus.com/article/view/isp202612300012"
+ ]
+}

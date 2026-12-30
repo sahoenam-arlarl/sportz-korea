@@ -126,5 +126,20 @@
  "tabletennis-park.mp4": {
   "credit": "Pexels",
   "photo_page": "https://www.pexels.com/video/992596/"
+ },
+ "snowboard-jump.mp4": {
+  "name": "snowboard-jump",
+  "credit": "Pexels",
+  "photo_page": "https://www.pexels.com/video/31934986/"
+ },
+ "snowboard-ride.mp4": {
+  "name": "snowboard-ride",
+  "credit": "Pexels",
+  "photo_page": "https://www.pexels.com/video/30754925/"
+ },
+ "ski-crosscountry.mp4": {
+  "name": "ski-crosscountry",
+  "credit": "Pexels",
+  "photo_page": "https://www.pexels.com/video/10798543/"
  }
 }
