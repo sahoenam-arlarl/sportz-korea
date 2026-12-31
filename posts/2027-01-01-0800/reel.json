@@ -1,0 +1,87 @@
+{
+ "category": "해외 야구",
+ "topic": "코리안 빅리거 네 명의 2027년 과제",
+ "youtube_title": "2027년, 김하성 이정후 김혜성 송성문은 어떻게 될까",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "2027년 코리안\n빅리거 네 명의 과제",
+   "line": "새해, 모두 갈림길에 섰다",
+   "clip": "assets/clips/baseball-bat.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182772/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "김하성, 부활이 먼저",
+   "line": "디트로이트에서 유격수 경쟁",
+   "stat": {
+    "value": "500만 달러",
+    "label": "1년 계약, 다시 증명할 시간",
+    "still": true
+   },
+   "source": "마이데일리",
+   "image": "assets/players/kim-haseong.jpg",
+   "focus": "50% 0%",
+   "credit": "Minda Haas Kuhlmann 2025, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Ha-seong_Kim-25.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "이정후, 기복을 줄여라",
+   "line": "여름 타율 0.338까지 갔다가 내려왔다",
+   "stat": {
+    "value": "0.276",
+    "label": "2026년 143경기 타율",
+    "still": true
+   },
+   "source": "스포티비뉴스, 마이데일리",
+   "image": "assets/players/lee-junghoo.jpg",
+   "focus": "50% 0%",
+   "credit": "Trainholic 2019, CC BY-SA 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Kiwoom_Heroes_Lee_Jeong-Hoo_(2019).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "김혜성, 자리를 찾아라",
+   "line": "트레이드가 필요하다는 전망도 나온다",
+   "stat": {
+    "value": "5월 하순",
+    "label": "2026년 마이너리그로 내려간 때",
+    "still": true
+   },
+   "source": "스포티비뉴스, 마이데일리",
+   "image": "assets/players/kim-hyeseong-tall.jpg",
+   "focus": "50% 0%",
+   "credit": "Craigfnp 2025, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:MLB_Baseball_Kim_Hyeseong.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "송성문, 방망이로 승부",
+   "line": "내야 경쟁이 더 빡빡해진 샌디에이고",
+   "stat": {
+    "value": "6일 부족",
+    "label": "빅리그 등록 166일, 풀 시즌은 172일",
+    "still": true
+   },
+   "source": "스포티비뉴스, 마이데일리",
+   "clip": "assets/clips/baseball-glove.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182768/"
+  },
+  {
+   "seconds": 3,
+   "title": "올해 가장 기대되는\n선수는 누구인가요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/baseball-stadium.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/14369143/"
+  }
+ ],
+ "caption": "⚾ 2027년 코리안 빅리거 네 명의 과제\n\n김하성은 디트로이트와 1년 500만 달러에 계약하고 부활을 노립니다. 이정후는 지난해 143경기에서 타율 0.276을 기록했고, 성적에 따라 올 시즌 뒤 FA를 선언할 수도 있습니다.\n\n김혜성은 다저스에서 자리를 잡지 못해 트레이드 전망이 나오고, 송성문은 샌디에이고 내야에서 더 치열한 경쟁을 앞두고 있습니다.\n\n지금은 직장폐쇄로 리그가 멈춰 있어 개막이 늦어질 가능성도 있습니다.\n\n올해 가장 기대되는 선수는 누구인가요?\n\n출처: 마이데일리, 스포티비뉴스(12월 31일)\n사진: 김하성 Minda Haas Kuhlmann(CC BY 4.0, 2025년), 이정후 Trainholic 2019, CC BY-SA 3.0(키움 시절), 김혜성 Craigfnp 2025, CC BY-SA 4.0\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#MLB #김하성 #이정후 #김혜성 #송성문",
+ "sources": [
+  "https://www.mydaily.co.kr/page/view/2026123122531601605",
+  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027928"
+ ]
+}
