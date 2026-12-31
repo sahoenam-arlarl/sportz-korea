@@ -1,0 +1,85 @@
+{
+ "category": "해외 농구",
+ "topic": "웸반야마 19경기 연속 25득점, 샌안토니오 7연승",
+ "youtube_title": "웸반야마 19경기 연속 25점! 샌안토니오 구단 신기록",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "새해 아침에 나온\n구단 신기록",
+   "line": "샌안토니오가 7연승을 달렸다",
+   "clip": "assets/clips/basketball-dunk.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5275089/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "웸반야마, 전설을 넘다",
+   "line": "조지 거빈의 샌안토니오 기록을 깼다",
+   "stat": {
+    "value": "19경기",
+    "label": "연속 25득점 이상, 구단 최다",
+    "still": true
+   },
+   "source": "AP",
+   "image": "assets/players/wembanyama-face.jpg",
+   "focus": "50% 0%",
+   "credit": "Frenchieinportland 2024, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "샬럿 원정에서 폭발",
+   "line": "리바운드 13개, 블록 4개까지",
+   "stat": {
+    "value": "31점",
+    "label": "웸반야마, 115-93 승리"
+   },
+   "source": "AP",
+   "image": "assets/players/wembanyama-ball.jpg",
+   "focus": "50% 0%",
+   "credit": "Daiei Onoguchi, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "캐슬도 펄펄 날았다",
+   "line": "도움 14개는 개인 최다 타이",
+   "stat": {
+    "value": "28점 14도움",
+    "label": "스테픈 캐슬",
+    "still": true
+   },
+   "source": "AP",
+   "image": "assets/players/castle.jpg",
+   "focus": "50% 0%",
+   "credit": "Petsbikes 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Stephon_Castle_in_2026_Western_Conference_Finals.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "전반 55-58을 뒤집었다",
+   "line": "샬럿의 5연승도 멈춰 세웠다",
+   "stat": {
+    "value": "30승 6패",
+    "label": "샌안토니오 시즌 성적",
+    "still": true
+   },
+   "source": "AP",
+   "clip": "assets/clips/basketball-swish.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/26971440/"
+  },
+  {
+   "seconds": 3,
+   "title": "웸반야마의 기록\n어디까지 갈까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/basketball-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12787247/"
+  }
+ ],
+ "caption": "🏀 웸반야마, 19경기 연속 25득점\n\n샌안토니오가 한국시간 1일 샬럿 원정에서 115-93으로 이겨 7연승을 달렸습니다. 웸반야마는 31점 13리바운드 4블록으로 19경기 연속 25득점 이상을 기록해, 조지 거빈의 구단 기록을 넘어섰습니다.\n\n스테픈 캐슬도 28점과 개인 최다 타이인 14도움으로 힘을 보탰습니다. 샌안토니오는 30승 6패입니다.\n\n웸반야마의 기록, 어디까지 갈까요?\n\n출처: AP(WSLS, 12월 31일 현지시간)\n사진: 웸반야마 Frenchieinportland(CC BY 4.0, 2024년), Daiei Onoguchi, CC BY 4.0, 캐슬 Petsbikes(CC BY-SA 4.0, 2026년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#NBA #웸반야마 #샌안토니오 #스테픈캐슬 #농구",
+ "sources": [
+  "https://www.wsls.com/sports/2026/12/31/victor-wembanyama-scores-31-as-spurs-beat-hornets-115-93-for-7th-straight-win/"
+ ]
+}

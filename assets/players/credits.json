@@ -395,5 +395,21 @@
   "credit": "Craigfnp 2025, CC BY-SA 4.0",
   "photo_page": "https://commons.wikimedia.org/wiki/File:MLB_Baseball_Kim_Hyeseong.jpg",
   "taken": "2025-03-10"
+ },
+ "castle.jpg": {
+  "name": "스테픈 캐슬 (2026)",
+  "credit": "Petsbikes 2026, CC BY-SA 4.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Stephon_Castle_in_2026_Western_Conference_Finals.jpg"
+ },
+ "wembanyama-face.jpg": {
+  "name": "웸반야마 (2024)",
+  "credit": "Frenchieinportland 2024, CC BY 4.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg"
+ },
+ "wembanyama-ball.jpg": {
+  "name": "빅토르 웸반야마 (샌안토니오)",
+  "credit": "Daiei Onoguchi, CC BY 4.0",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg",
+  "taken": "2025-12-14"
  }
 }
