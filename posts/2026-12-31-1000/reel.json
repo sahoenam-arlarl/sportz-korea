@@ -1,0 +1,89 @@
+{
+ "category": "해외 축구",
+ "topic": "프리미어리그 18라운드, 맨유 첫 2연승과 리버풀 5-2 역전승",
+ "youtube_title": "맨유 시즌 첫 2연승! 리버풀은 0-2에서 5-2 역전승",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "프리미어리그\n올해 마지막 밤",
+   "line": "꼴찌였던 맨유가 다시 일어섰다",
+   "clip": "assets/clips/football-kick.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/9431553/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "맨유, 최하위에서 15위로",
+   "line": "래시포드 1골 1도움, 선덜랜드에 2-0 승리",
+   "stat": {
+    "value": "첫 2연승",
+    "label": "올 시즌 리그에서 처음",
+    "still": true
+   },
+   "source": "뉴스핌",
+   "image": "photos/rashford.jpg",
+   "focus": "50% 0%",
+   "credit": "Bryan Berlin 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-047.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "리버풀, 두 골 차 뒤집기",
+   "line": "비르츠도 골, 빌라는 전반에 한 명 퇴장",
+   "stat": {
+    "value": "5-2",
+    "label": "0-2로 끌려가다 다섯 골",
+    "still": true
+   },
+   "source": "코리아헤럴드",
+   "image": "assets/players/wirtz.jpg",
+   "focus": "50% 0%",
+   "credit": "Bryan Berlin 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Pedro_Vite_Florian_Wirtz_Ecuador_v_Germany_25_June_2026-198.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "첼시는 네 골 폭발",
+   "line": "카이세도가 두 골, 입스위치는 최하위로",
+   "stat": {
+    "value": "4-0",
+    "label": "첼시, 리그 7위",
+    "still": true
+   },
+   "source": "코리아헤럴드",
+   "image": "assets/players/caicedo.jpg",
+   "focus": "50% 0%",
+   "credit": "Bryan Berlin 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Ecuador_v_Germany_25_June_2026-051.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "아스널, 선두 굳히기",
+   "line": "인카피에 골 등으로 풀럼에 2-1 승리",
+   "stat": {
+    "value": "승점 6점 차",
+    "label": "0-0으로 비긴 2위 맨시티와",
+    "still": true
+   },
+   "source": "코리아헤럴드, bnt뉴스",
+   "image": "assets/players/hincapie.jpg",
+   "focus": "50% 0%",
+   "credit": "Bryan Berlin 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Piero_Hincapie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-247.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "올 시즌 우승은\n아스널일까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/football-crowd.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31343045/"
+  }
+ ],
+ "caption": "⚽ 맨유, 시즌 첫 리그 2연승\n\n크리스마스 때 최하위였던 맨유가 31일 선덜랜드를 2-0으로 꺾고 15위로 올라섰습니다. 래시포드가 1골 1도움을 올렸고 브루노 페르난데스가 쐐기를 박았습니다.\n\n리버풀은 애스턴 빌라에 0-2로 뒤지다 5-2로 역전했고, 첼시는 입스위치를 4-0으로 눌렀습니다. 풀럼을 2-1로 이긴 아스널은 승점 41로 2위 맨시티와 6점 차 선두입니다.\n\n올 시즌 우승 팀은 어디일까요?\n\n출처: 코리아헤럴드, 뉴스핌, bnt뉴스(12월 31일)\n사진: Bryan Berlin(CC BY-SA 4.0, 2026년 대표팀 경기)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#프리미어리그 #맨유 #래시포드 #리버풀 #아스널",
+ "sources": [
+  "https://www.koreaherald.com/article/10984890",
+  "https://newspim.com/news/view/20261231000088",
+  "https://bntnews.co.kr/article/view/bnt202612310014"
+ ]
+}
