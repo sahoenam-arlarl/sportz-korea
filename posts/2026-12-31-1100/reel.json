@@ -1,0 +1,100 @@
+{
+ "category": "국내 야구",
+ "topic": "2026년 프로야구 다섯 장면",
+ "youtube_title": "2026년 프로야구 다섯 장면, 삼성 우승부터 310억까지",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "2026년 프로야구\n다섯 장면",
+   "line": "당신의 최고 순간은?",
+   "clip": "assets/clips/baseball-celebrate.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182920/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "야구장이 꽉 찼다",
+   "line": "역대 최다, 8개 구단이 100만 명을 넘겼다",
+   "stat": {
+    "value": "1277만 명",
+    "label": "정규시즌 720경기 총관중"
+   },
+   "source": "세계일보",
+   "image": "assets/places/jamsil.jpg",
+   "focus": "50% 50%",
+   "credit": "Christophe95, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Doosan_Bears_vs_LG_Twins_(3).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "삼성, 다시 정상에",
+   "line": "한국시리즈에서 kt를 4승 1패로 꺾었다",
+   "stat": {
+    "value": "12년 만",
+    "label": "구단 통산 아홉 번째 우승",
+    "still": true
+   },
+   "source": "뉴스1",
+   "image": "assets/places/daegu-lions-park.jpg",
+   "focus": "50% 50%",
+   "credit": "Choi2451, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Daegu_Samsung_Lions_Park_on_June_10th,_2018.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "MVP 구자욱은 인천으로",
+   "line": "한국시리즈 타율 5할을 치고 SSG로 이적",
+   "stat": {
+    "value": "308억 원",
+    "label": "8년 최대, FA 계약"
+   },
+   "source": "세계일보, 뉴스1",
+   "image": "assets/places/munhak.jpg",
+   "focus": "50% 50%",
+   "credit": "redjef25, CC BY 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Munhak_Baseball_Stadium_20150711_SK_vs_Kia.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "그 금액을 넘은 김주원",
+   "line": "메이저리그 도전 기회도 계약에 넣었다",
+   "stat": {
+    "value": "310억 원",
+    "label": "NC와 10년 최대, KBO 최고액"
+   },
+   "source": "세계일보, 마이데일리",
+   "image": "assets/places/changwon.jpg",
+   "focus": "30% 60%",
+   "credit": "Rienzi 2019, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Chanwon_NC_Park.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "김도영의 해",
+   "line": "생애 첫 홈런왕, 통산 두 번째 MVP",
+   "stat": {
+    "value": "45홈런",
+    "label": "타율 0.308 118타점"
+   },
+   "source": "세계일보",
+   "clip": "assets/clips/baseball-stadium.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/14369143/"
+  },
+  {
+   "seconds": 3,
+   "title": "내년 우승 팀은\n어디일까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/baseball-field.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182776/"
+  }
+ ],
+ "caption": "⚾ 2026년 프로야구 다섯 장면\n\n1. 정규시즌 총관중 1277만 명, 역대 최다\n2. 삼성, 12년 만의 한국시리즈 우승\n3. 한국시리즈 MVP 구자욱, SSG와 8년 최대 308억 원\n4. 김주원, NC와 10년 최대 310억 원\n5. 김도영, 45홈런으로 첫 홈런왕과 두 번째 MVP\n\n2027 정규시즌은 3월 20일 개막합니다. 내년 우승 팀은 어디일까요?\n\n출처: 세계일보(12월 28일, 29일), 뉴스1(11월 8일), 마이데일리(12월 24일)\n사진: 잠실 Christophe95, CC BY-SA 4.0, 대구 Choi2451, CC BY-SA 4.0, 문학 redjef25, CC BY 2.0, 창원 Rienzi 2019, CC BY-SA 4.0\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#KBO #프로야구 #삼성라이온즈 #구자욱 #김도영",
+ "sources": [
+  "https://www.segye.com/newsView/20261228513754",
+  "https://www.segye.com/newsView/20261229517601",
+  "https://www.news1.kr/life-culture/general-cultural/6346896",
+  "https://www.mydaily.co.kr/page/view/2026122418523793150"
+ ]
+}
