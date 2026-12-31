@@ -1,0 +1,87 @@
+{
+ "category": "국내 축구",
+ "topic": "서울 이랜드 도다 미쓰히로 감독, K리그 첫 일본인 사령탑",
+ "youtube_title": "K리그 첫 일본인 감독, 서울 이랜드 도다 미쓰히로",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "K리그에 처음 오는\n일본인 감독",
+   "line": "서울 이랜드의 새 선택",
+   "clip": "assets/clips/football-shot.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6077715/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "도다 미쓰히로, 49세",
+   "line": "서울 이랜드 9대 감독으로 선임",
+   "stat": {
+    "value": "최초",
+    "label": "K리그 역사상 첫 일본인 사령탑",
+    "still": true
+   },
+   "source": "MK스포츠",
+   "clip": "assets/clips/football-crowd.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31343045/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "가와사키에서 쌓은 이력",
+   "line": "2020~2024년 코치와 수석코치로 함께했다",
+   "stat": {
+    "value": "우승 6번",
+    "label": "J1리그 2회, 일왕배 2회, 슈퍼컵 2회",
+    "still": true
+   },
+   "source": "MK스포츠",
+   "image": "assets/places/kawasaki-cup-2023.jpg",
+   "focus": "50% 0%",
+   "credit": "RuinDig/Yuki Uchida 2023, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:JFA-Japan-Football-Emperorscup-Final--2023-12-09_6683.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "공격수를 키운 지도자",
+   "line": "가와사키 야마다 신의 J1 득점 변화",
+   "stat": {
+    "value": "4골 → 19골",
+    "label": "2023년에서 2024년으로",
+    "still": true
+   },
+   "source": "뉴스핌",
+   "clip": "assets/clips/football-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31430984/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "그래도 못 넘은 승격",
+   "line": "광주와 승강 PO, 연장 끝에 졌다",
+   "stat": {
+    "value": "18승",
+    "label": "올해 이랜드, 구단 한 시즌 최다승"
+   },
+   "source": "서플 · 사진 백지웅",
+   "image": "assets/players/baek-jiung.jpg",
+   "focus": "50% 0%",
+   "credit": "Explicit 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:261107_서울_이랜드_vs_전남_드래곤즈_(백지웅).jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "이랜드의 네 번째 도전\n이번엔 승격할까요?",
+   "line": "댓글로 남겨 주세요 (사진 에울레르)",
+   "image": "assets/players/euller.jpg",
+   "focus": "50% 0%",
+   "credit": "Explicit 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:261107_서울_이랜드_vs_전남_드래곤즈_(Euller).jpg"
+  }
+ ],
+ "caption": "⚽ K리그에 첫 일본인 감독이 옵니다\n\n서울 이랜드가 30일 도다 미쓰히로(49) 감독을 9대 사령탑으로 선임했습니다. K리그 역사상 일본인 감독은 처음입니다.\n\n도다 감독은 2020년부터 2024년까지 가와사키 프론탈레의 코치와 수석코치로 우승 6번을 함께했습니다. 이랜드는 올해 구단 한 시즌 최다인 18승을 거두고도 승강 플레이오프에서 광주에 연장 끝에 져 3년 연속 승격에 실패했습니다.\n\n이번엔 승격할 수 있을까요?\n\n출처: MK스포츠, 뉴스핌, 서플(12월 15일, 30일)\n사진: 백지웅·에울레르 Explicit(CC BY-SA 4.0), 가와사키 2023년 일왕배 우승 RuinDig/Yuki Uchida(CC BY 4.0)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#K리그 #K리그2 #서울이랜드 #도다미쓰히로 #축구",
+ "sources": [
+  "https://www.mksports.co.kr/news/sports/12245910",
+  "https://www.newspim.com/news/view/20261230000490",
+  "https://supple.kr/news/cmxo2dohebodnvrxhmnzxzfk2"
+ ]
+}
