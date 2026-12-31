@@ -1,0 +1,89 @@
+{
+ "category": "스포츠 이슈",
+ "topic": "OK저축은행 구단 해체 발언 논란과 KOVO 갈등",
+ "youtube_title": "프로배구 '구단 해체' 발언 논란, OK저축은행과 연맹 충돌",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "프로배구에서 나온\n'구단 해체' 발언",
+   "line": "OK저축은행과 연맹이 맞섰다",
+   "clip": "assets/clips/volleyball-spike.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6217330/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "시작은 주말 경기",
+   "line": "OK의 주말 경기 확대안, 이사회서 부결",
+   "stat": {
+    "value": "2 대 14",
+    "label": "12월 14일 찬성과 반대",
+    "still": true
+   },
+   "source": "SBS",
+   "image": "assets/places/suwon-volleyball-tall.jpg",
+   "focus": "50% 0%",
+   "credit": "T00b87 2019, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Hyundai_E%26C_vs._Heungkuk_Life.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "연맹 \"공식 입장 내라\"",
+   "line": "\"차라리 구단을 없애자는 생각도\" 발언 확인 요구",
+   "stat": {
+    "value": "공문 2번",
+    "label": "KOVO가 OK 구단에 보냈다",
+    "still": true
+   },
+   "source": "스타뉴스",
+   "clip": "assets/clips/volleyball-toss.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6217330/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "OK \"해체는 낭설\"",
+   "line": "발언 앞뒤가 잘렸다며 연맹 총재를 제소",
+   "stat": {
+    "value": "전면 부인",
+    "label": "30일 구단 입장문",
+    "still": true
+   },
+   "source": "마이데일리",
+   "clip": "assets/clips/volleyball-serve.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6217332/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "코트에서는 3연패",
+   "line": "30일 선두 한국전력에 0-3 패배",
+   "stat": {
+    "value": "4승 11패",
+    "label": "OK저축은행 6위, 승점 15",
+    "still": true
+   },
+   "source": "파이낸셜뉴스",
+   "clip": "assets/clips/volleyball-spike.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6217330/",
+   "start": 2
+  },
+  {
+   "seconds": 3,
+   "title": "주말 배구\n더 늘려야 할까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/volleyball-serve.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6217332/",
+   "start": 2
+  }
+ ],
+ "caption": "🏐 프로배구 '구단 해체' 발언 논란\n\n12월 14일 한국배구연맹(KOVO) 이사회에서 OK저축은행이 낸 주말 경기 확대안이 찬성 2, 반대 14로 부결됐습니다. 이 자리에서 구단 단장이 \"차라리 구단을 없애자는 생각도 있다\"는 취지로 말한 것이 알려졌습니다.\n\nKOVO는 공문을 두 차례 보내 구단의 공식 입장을 요구했습니다. OK저축은행은 30일 \"구단 해체는 말도 안 되는 낭설\"이라고 부인하고, 발언의 앞뒤 맥락이 잘렸다며 연맹 총재를 상벌위원회에 제소했다고 밝혔습니다.\n\n주말 배구, 더 늘려야 할까요?\n\n출처: SBS, 스타뉴스, 마이데일리, 파이낸셜뉴스(12월 29~30일)\n사진: 수원실내체육관 2019년, T00b87 2019, CC BY-SA 4.0\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#프로배구 #V리그 #OK저축은행 #KOVO #배구",
+ "sources": [
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915180",
+  "https://www.starnewskorea.com/sports/2026/12/29/2026122909320054697",
+  "https://www.mydaily.co.kr/page/view/2026123014032658640",
+  "https://www.fnnews.com/news/202612302252550961"
+ ]
+}
