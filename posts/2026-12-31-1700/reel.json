@@ -1,0 +1,102 @@
+{
+ "category": "스포츠 이슈",
+ "topic": "2027년 한국 스포츠 주요 일정",
+ "youtube_title": "2027년 스포츠 달력, 놓치면 안 될 다섯 대회",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "2027년에 꼭 볼\n스포츠 다섯 장면",
+   "line": "올림픽이 없어도 달력은 꽉 찼다",
+   "clip": "assets/clips/football-crowd.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31343045/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "안세영과 수디르만컵",
+   "line": "10년 만의 우승 도전, 베이징",
+   "stat": {
+    "value": "4월 21일",
+    "label": "배드민턴 혼합단체 세계선수권 개막",
+    "still": true
+   },
+   "source": "전국매일신문",
+   "image": "assets/players/an-seyoung-tall.jpg",
+   "focus": "50% 0%",
+   "credit": "KOCIS 2023, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Hangzhou_AsianGames_Team_Korea_05_(An_Se-young).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "여자 월드컵, 브라질",
+   "line": "한국은 노르웨이, 독일과 같은 E조",
+   "stat": {
+    "value": "6월 24일",
+    "label": "12년 만의 16강 도전",
+    "still": true
+   },
+   "source": "전국매일신문 · 지소연",
+   "image": "assets/players/ji-soyun.jpg",
+   "focus": "50% 0%",
+   "credit": "Hameltion 2024, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:NC_Courage_vs_Seattle_Reign_(Apr_2024)_072.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "충청에서 여름 U대회",
+   "line": "약 150개국 1만5000명이 찾는다",
+   "stat": {
+    "value": "8월 1일",
+    "label": "대전, 세종, 충북, 충남",
+    "still": true
+   },
+   "source": "전국매일신문",
+   "clip": "assets/clips/tennis-rally.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5740604/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "우상혁의 첫 금메달 도전",
+   "line": "세계육상선수권, 이번엔 베이징",
+   "stat": {
+    "value": "9월 10일",
+    "label": "지금까지 이 대회 은메달 두 번",
+    "still": true
+   },
+   "source": "톱스타뉴스",
+   "image": "assets/players/woo-sanghyeok.jpg",
+   "focus": "50% 0%",
+   "credit": "Athletics Federation of India 2017, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:WOO_SANGHYEOK_Of_Korea_Won_Gold.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "야구는 프리미어12",
+   "line": "아시아 최고 성적이면 올림픽 직행",
+   "stat": {
+    "value": "11월 8일",
+    "label": "일본과 대만, 16개 팀 출전",
+    "still": true
+   },
+   "source": "전국매일신문",
+   "clip": "assets/clips/baseball-night.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/33853229/"
+  },
+  {
+   "seconds": 3,
+   "title": "가장 기다리는\n대회는 무엇인가요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/fireworks.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/34767729/"
+  }
+ ],
+ "caption": "📅 2027년 스포츠 달력\n\n3월 12~14일 쇼트트랙 세계선수권 (서울 목동)\n4월 21일 수디르만컵 (베이징)\n6월 24일 여자 월드컵 (브라질)\n8월 1일 여름 세계대학경기대회 (충청)\n9월 10일 세계육상선수권 (베이징)\n10월 28일 세계사격선수권 (대구)\n11월 8일 프리미어12 (일본, 대만)\n12월 23일 남자 아시안컵\n\n2026년 함께해 주셔서 고맙습니다. 새해 복 많이 받으세요!\n가장 기다리는 대회는 무엇인가요?\n\n출처: 전국매일신문, 톱스타뉴스, 매일일보\n사진: 안세영 KOCIS 2023, CC BY-SA 2.0, 지소연 Hameltion(CC BY-SA 4.0, 2024년), 우상혁 Athletics Federation of India(CC BY-SA 4.0, 2017년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#2027년 #스포츠일정 #안세영 #우상혁 #여자월드컵",
+ "sources": [
+  "https://www.jeonmae.co.kr/news/articleView.html?idxno=1327429",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16313256",
+  "https://www.m-i.kr/news/articleView.html?idxno=2036844"
+ ]
+}
