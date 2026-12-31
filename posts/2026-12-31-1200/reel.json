@@ -1,0 +1,86 @@
+{
+ "category": "국내 농구",
+ "topic": "농구영신, 정관장과 삼성의 첫 1·2위 맞대결",
+ "youtube_title": "오늘 밤 농구영신! 정관장 vs 삼성, 사상 첫 1·2위 대결",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "2026년 마지막 밤\n농구로 새해맞이",
+   "line": "오늘 밤 9시 30분, 안양 농구영신",
+   "clip": "assets/clips/fireworks.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/34767729/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "농구영신 첫 빅매치",
+   "line": "정관장과 삼성, 단 1.5경기 차",
+   "stat": {
+    "value": "1위 vs 2위",
+    "label": "2016년 시작 뒤 처음 있는 대진",
+    "still": true
+   },
+   "source": "스포츠경향",
+   "image": "assets/players/byeon-junhyeong.jpg",
+   "focus": "50% 0%",
+   "credit": "QUANTUM BASKETBALL_KR 2022, CC BY 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:변준형_농구_선수.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "표는 벌써 동났다",
+   "line": "현장에서 입석 500장을 더 판다",
+   "stat": {
+    "value": "30분 만에",
+    "label": "5000석 전 좌석 매진",
+    "still": true
+   },
+   "source": "점프볼",
+   "clip": "assets/clips/basketball-swish.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/26971440/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "삼성의 무기는 칸터",
+   "line": "정관장은 리그 최소 실점, 평균 78.2점",
+   "stat": {
+    "value": "23.4점",
+    "label": "칸터 평균 득점, 11.1리바운드"
+   },
+   "source": "점프볼",
+   "image": "assets/players/kanter.jpg",
+   "focus": "50% 0%",
+   "credit": "Vyacheslav Bukharov 2024, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Kerem_Kanter_@_BC_Avtodor_(2024-12-17)-0_5.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "올 시즌은 장군멍군",
+   "line": "삼성 66-58 승, 이어 정관장 87-80 승",
+   "stat": {
+    "value": "1승 1패",
+    "label": "오늘이 세 번째 맞대결",
+    "still": true
+   },
+   "source": "스포츠경향",
+   "clip": "assets/clips/basketball-dunk.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5275089/"
+  },
+  {
+   "seconds": 3,
+   "title": "올해의 마지막 승자\n누가 될까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/basketball-hoop.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6077078/"
+  }
+ ],
+ "caption": "🏀 오늘 밤 9시 30분, 농구영신\n\n정관장과 삼성이 31일 밤 안양 정관장 아레나에서 새해를 맞이합니다. 2016년 시작한 농구영신에서 1위와 2위가 맞붙는 것은 처음입니다. 정관장은 18승 8패, 삼성은 16승 9패입니다.\n\n5000석은 예매 30분 만에 매진됐고, 입석 500장을 현장에서 판매합니다.\n\n올해의 마지막 승자는 누가 될까요?\n\n출처: 스포츠경향(12월 31일), 점프볼\n사진: 변준형 QUANTUM BASKETBALL_KR 2022, CC BY 3.0, 칸터 Vyacheslav Bukharov(CC BY-SA 4.0, 2024년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#KBL #농구영신 #정관장 #서울삼성 #프로농구",
+ "sources": [
+  "https://sports.khan.co.kr/article/202612310000006/",
+  "https://jumpball.co.kr/news/newsview.php?ncode=1065586230996502",
+  "https://jumpball.co.kr/news/newsview.php?ncode=1065576182394840"
+ ]
+}
