@@ -1,0 +1,88 @@
+{
+ "category": "해외 축구",
+ "topic": "2027년 유럽 겨울 이적시장 개장",
+ "youtube_title": "유럽 겨울 이적시장 열렸다! 김민재, 오현규, 누사의 1월",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "오늘 열렸다\n유럽 겨울 이적시장",
+   "line": "EPL, 분데스리가, 리그1 동시에 시작",
+   "clip": "assets/clips/football-morocco-fans.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/34699780/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "EPL 마감은 한 달 뒤",
+   "line": "라리가와 세리에A는 하루 늦게 연다",
+   "stat": {
+    "value": "2월 2일",
+    "label": "한국시간 오전 8시까지",
+    "still": true
+   },
+   "source": "ESPN",
+   "clip": "assets/clips/football-kick.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/9431553/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "아스널의 1순위, 누사",
+   "line": "라이프치히는 여름까지 지키고 싶어 한다",
+   "stat": {
+    "value": "1억 파운드+",
+    "label": "스카이스포츠가 전한 몸값",
+    "still": true
+   },
+   "source": "스카이스포츠",
+   "image": "assets/players/nusa.jpg",
+   "focus": "50% 0%",
+   "credit": "Bryan Berlin 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Antonio_Nusa_Morocco_v_Norway_7_June_2026-110.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "김민재를 보는 눈",
+   "line": "공식 제안은 아직, 뮌헨은 팔 뜻이 없다",
+   "stat": {
+    "value": "9개 구단",
+    "label": "관심을 보인다는 보도",
+    "still": true
+   },
+   "source": "뉴스클레임",
+   "image": "assets/players/kim-minjae-red.jpg",
+   "focus": "50% 0%",
+   "credit": "Werner100359 2025, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_67.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "오현규는 잉글랜드로?",
+   "line": "베식타스 회장은 안 판다는 입장",
+   "stat": {
+    "value": "3000만 유로",
+    "label": "브라이턴이 낼 수 있다는 보도",
+    "still": true
+   },
+   "source": "뉴스클레임",
+   "image": "assets/players/oh-hyeongyu-frame.jpg",
+   "focus": "50% 0%",
+   "credit": "OSEN SPORTS 2022, CC BY 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:오현규_2022년_카타르_월드컵.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "이번 겨울\n누가 팀을 옮길까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/football-shot.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6077715/"
+  }
+ ],
+ "caption": "⚽ 유럽 겨울 이적시장이 열렸습니다\n\n프리미어리그, 분데스리가, 리그1이 1월 1일에 문을 열었고 라리가와 세리에A는 2일에 시작합니다. 프리미어리그 마감은 한국시간 2월 2일 오전 8시입니다.\n\n아스널은 라이프치히 윙어 누사를 1순위로 노립니다. 김민재는 여러 구단이 관심을 보인다는 보도가 있지만 공식 제안은 아직 없고, 뮌헨도 팔 뜻이 없다고 합니다. 오현규는 브라이턴 이적설이 나오지만 베식타스 회장은 팔지 않겠다는 입장입니다.\n\n이번 겨울, 누가 팀을 옮길까요?\n\n출처: ESPN, 스카이스포츠, 뉴스클레임\n사진: 누사 Bryan Berlin(CC BY-SA 4.0), 김민재 Werner100359 2025, CC BY-SA 4.0, 오현규 OSEN SPORTS 2022, CC BY 3.0\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#해외축구 #이적시장 #김민재 #오현규 #아스널",
+ "sources": [
+  "https://www.espn.co.uk/football/story/_/id/50683044/january-transfer-window-close-premier-league-serie-laliga-bundesliga-ligue-1",
+  "https://www.skysports.com/football/news/13626605/premier-league-transfers-what-your-club-plans-to-do-in-january-window-2027",
+  "https://newsclaim.co.kr/news/articleView.html?idxno=3089371"
+ ]
+}
