@@ -1,0 +1,88 @@
+{
+ "category": "스포츠 이슈",
+ "topic": "최민정의 마지막 대표팀 시즌과 서울 쇼트트랙 세계선수권",
+ "youtube_title": "최민정의 마지막 대표팀 시즌, 서울에서 열리는 쇼트트랙 세계선수권",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "최민정의 마지막\n대표팀 시즌",
+   "line": "무대는 서울에서 열린다",
+   "clip": "assets/clips/skate-ice.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/4035207/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "목동 세계선수권",
+   "line": "국내 개최는 2023년 이후 처음",
+   "stat": {
+    "value": "3월 12일",
+    "label": "14일까지 사흘간",
+    "still": true
+   },
+   "source": "톱스타뉴스",
+   "clip": "assets/clips/skate-blade.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6015954/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "최민정, 태극마크 반납",
+   "line": "\"그 사랑을 돌려드리는 한 해로\"",
+   "stat": {
+    "value": "마지막",
+    "label": "올 시즌 뒤 국가대표 은퇴 예고",
+    "still": true
+   },
+   "source": "톱스타뉴스",
+   "image": "assets/players/choi-minjeong.jpg",
+   "focus": "50% 0%",
+   "credit": "Republic of Korea 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Choi_Min-jeong_in_2026.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "뒤를 잇는 김길리",
+   "line": "지난 동계올림픽 2관왕",
+   "stat": {
+    "value": "0.063초",
+    "label": "11월 서울 1500m 금메달과의 차이",
+    "still": true
+   },
+   "source": "톱스타뉴스",
+   "image": "assets/players/kim-gilli.jpg",
+   "focus": "50% 0%",
+   "credit": "Republic of Korea 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Kim_Gil-li_in_2026.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "새벽을 깨우는 선수촌",
+   "line": "진천에서 몸을 만드는 태극전사들",
+   "stat": {
+    "value": "120여 명",
+    "label": "국가대표와 미래국가대표",
+    "still": true
+   },
+   "source": "톱스타뉴스",
+   "clip": "assets/clips/skate-blade.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6015954/",
+   "start": 1
+  },
+  {
+   "seconds": 3,
+   "title": "최민정에게\n한마디 남긴다면?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/skate-ice.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/4035207/",
+   "start": 1
+  }
+ ],
+ "caption": "⛸️ 최민정의 마지막 대표팀 시즌\n\n쇼트트랙 세계선수권이 3월 12일부터 14일까지 서울 목동에서 열립니다. 국내 개최는 2023년 이후 처음입니다.\n\n최민정은 이번 시즌을 끝으로 태극마크를 내려놓겠다고 밝혔고, 2027년은 받은 사랑을 돌려드리는 한 해로 만들고 싶다고 했습니다. 지난 동계올림픽 2관왕 김길리는 11월 서울 월드투어 1500m에서 0.063초 차로 은메달을 땄습니다.\n\n최민정에게 한마디 남긴다면?\n\n출처: 톱스타뉴스(2026년 11월 22일, 2027년 1월 1일)\n사진: 최민정·김길리 Republic of Korea(CC BY-SA 4.0, 2026년)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#쇼트트랙 #최민정 #김길리 #세계선수권 #국가대표",
+ "sources": [
+  "https://www.topstarnews.net/news/articleView.html?idxno=16315646",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16282987"
+ ]
+}
