@@ -75,6 +75,8 @@ def load(folder):
     if not any(s.get("clip") for s in spec["scenes"]):
         bad.append("움직이는 영상(clip) 장면이 하나는 있어야 합니다")
     for i, s in enumerate(spec["scenes"], 1):
+        if s.get("category", spec["category"]) not in THEMES:
+            bad.append(f"{i}번 장면: category는 다음 중 하나여야 합니다: {', '.join(THEMES)}")
         if s["seconds"] < 1.5 or s["seconds"] % BEAT:
             bad.append(f"{i}번 장면: 길이는 1.5초 이상, 0.5초 단위여야 합니다")
         media = s.get("clip") or s.get("image")
@@ -101,7 +103,8 @@ class Scene:
     """장면 하나. draw(k)는 k번째 프레임을 돌려준다."""
 
     def __init__(self, spec, s, index, tmp):
-        self.bg, self.ac, self.fg = THEMES[spec["category"]]
+        self.category = s.get("category", spec["category"])  # 종합 릴스는 장면마다 종목 색을 쓴다
+        self.bg, self.ac, self.fg = THEMES[self.category]
         self.s, self.index, self.n = s, index, round(s["seconds"] * FPS)
         if s.get("clip"):
             raw = Path(tmp) / f"{index}.rgb"
@@ -153,7 +156,7 @@ class Scene:
                 im = self.chip(fitted(self.stat["label"], 42, 700, self.fg, 34), self.bg)
                 y -= im.height - 20
                 self.items.append((im, y, 4))
-        self.tag = self.chip(line_image(spec["category"], 40, 800, self.bg), self.ac)
+        self.tag = self.chip(line_image(self.category, 40, 800, self.bg), self.ac)
         self.name = self.chip(line_image("@sportz.korea", 40, 700, self.fg), self.bg)
         self.tag_y = y - self.tag.height - 14  # 얼굴을 가리지 않게 위쪽은 비워 둔다
         if self.tag_y < 560:
