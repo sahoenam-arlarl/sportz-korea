@@ -1,0 +1,85 @@
+{
+ "category": "스포츠 이슈",
+ "topic": "기록으로 본 안세영과 15점제",
+ "youtube_title": "15점제, 안세영에게 불리할까? 161게임 기록이 말해 준다",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "15점제로 바뀌면\n안세영은 불리할까?",
+   "line": "지난해 161게임 기록을 보면",
+   "clip": "assets/clips/badminton-shuttle.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/8053309/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "상대는 15점도 못 냈다",
+   "line": "전체 161게임의 64.6%",
+   "stat": {
+    "value": "104게임",
+    "label": "상대를 14점 이하로 묶은 횟수"
+   },
+   "source": "스타뉴스",
+   "image": "assets/players/an-seyoung-tall.jpg",
+   "focus": "50% 0%",
+   "credit": "KOCIS 2023, CC BY-SA 2.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Hangzhou_AsianGames_Team_Korea_05_(An_Se-young).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "2위와도 차이가 크다",
+   "line": "천위페이 39.4%, 왕즈이 36.3%",
+   "stat": {
+    "value": "25.2%p",
+    "label": "같은 기록 2위 천위페이와의 격차"
+   },
+   "source": "스타뉴스",
+   "image": "assets/places/badminton-paris.jpg",
+   "focus": "50% 0%",
+   "credit": "Chris93 2026, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Simple_dames_Arena_Grand_Paris_25_octobre_2026.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "이기면 압도했다",
+   "line": "상위 5명 가운데 혼자 11점대",
+   "stat": {
+    "value": "11.97점",
+    "label": "이긴 게임에서 내준 평균 점수"
+   },
+   "source": "스타뉴스",
+   "clip": "assets/clips/badminton-serve.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/8053314/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "그래도 준비는 새로",
+   "line": "\"일단 워밍업부터 바꿔야 한다\"",
+   "stat": {
+    "value": "73승 2패",
+    "label": "2026년 성적, 승률 97.3%",
+    "still": true
+   },
+   "source": "스타뉴스",
+   "clip": "assets/clips/badminton-shuttle.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/8053309/",
+   "start": 1
+  },
+  {
+   "seconds": 3,
+   "title": "2027년 안세영은\n몇 번 질까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/badminton-serve.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/8053314/",
+   "start": 1
+  }
+ ],
+ "caption": "🏸 15점제, 안세영에게 불리할까?\n\n배드민턴은 이달부터 한 게임이 21점에서 15점으로 줄어듭니다. 스타뉴스가 분석한 지난해 기록을 보면, 안세영은 161게임 가운데 104게임(64.6%)에서 상대를 14점 이하로 묶었습니다. 2위 천위페이(39.4%)와도 큰 차이입니다.\n\n다만 21점제로 치른 경기의 최종 점수를 본 것이라 실제 15점제 결과와는 다를 수 있습니다. 안세영도 \"일단 워밍업부터 바꿔야 한다\"고 말했습니다.\n\n2027년 안세영은 몇 번 질까요?\n\n출처: 스타뉴스(2026년 12월 30일, 2027년 1월 1일)\n사진: 안세영 KOCIS 2023, CC BY-SA 2.0, 2026 프랑스오픈 Chris93(CC BY 4.0)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#안세영 #배드민턴 #15점제 #말레이시아오픈 #BWF",
+ "sources": [
+  "https://www.starnewskorea.com/sports/2026/12/30/2026123008321593219",
+  "https://starnewskorea.com/sports/2027/01/01/2027010106522877111"
+ ]
+}
