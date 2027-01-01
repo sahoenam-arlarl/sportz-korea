@@ -1,0 +1,84 @@
+{
+ "category": "국내 야구",
+ "topic": "KT 김민혁 계약, 프로야구 FA 사상 첫 1000억 돌파",
+ "youtube_title": "프로야구 FA 사상 첫 1000억 돌파! 마지막을 채운 김민혁",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "프로야구 FA\n결국 1000억 넘었다",
+   "line": "2026년 마지막 날에 나온 계약",
+   "clip": "assets/clips/baseball-mound.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182924/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "KBO 역대 최고액",
+   "line": "종전 기록 989억보다 29억 많다",
+   "stat": {
+    "value": "1018억",
+    "label": "이번 겨울 FA 계약 총액"
+   },
+   "source": "미디어펜",
+   "image": "assets/places/suwon-ktwiz.jpg",
+   "focus": "50% 0%",
+   "credit": "Nt 2025, CC BY 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Suwon_kt_wiz_Park.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "KT 창단 멤버 김민혁",
+   "line": "5시즌 연속 세 자릿수 안타",
+   "stat": {
+    "value": "4년 20억",
+    "label": "최대 금액, KT에 남는다",
+    "still": true
+   },
+   "source": "미디어펜",
+   "clip": "assets/clips/baseball-field.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182776/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "홍창기는 KIA로",
+   "line": "구자욱 308억, 원태인 195억도 있었다",
+   "stat": {
+    "value": "100억",
+    "label": "4년, LG를 떠나 이적"
+   },
+   "source": "마이데일리",
+   "image": "assets/players/hong-changki.jpg",
+   "focus": "50% 0%",
+   "credit": "OSEN SPORTS, CC BY 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:홍창기_선수.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "아직 남은 B등급 FA",
+   "line": "박치국, 최재훈, 권희동, 김민수, 한승혁, 오윤석",
+   "stat": {
+    "value": "6명",
+    "label": "계약 없이 새해를 맞았다"
+   },
+   "source": "스포티비뉴스",
+   "clip": "assets/clips/baseball-glove.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/5182768/"
+  },
+  {
+   "seconds": 3,
+   "title": "다음 계약은\n누구일까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/baseball-night.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/33853229/"
+  }
+ ],
+ "caption": "⚾ 프로야구 FA, 사상 첫 1000억 돌파\n\nKT가 12월 31일 창단 멤버 김민혁과 4년 최대 20억 원에 계약했습니다. 이 계약으로 이번 겨울 FA 총액은 1018억 원이 되어, 종전 최고였던 989억 원을 넘었습니다.\n\n아직 박치국, 최재훈, 권희동, 김민수, 한승혁, 오윤석 6명이 팀을 정하지 못했습니다. 모두 B등급이라 다른 팀이 데려가려면 보상선수를 내줘야 합니다.\n\n다음 계약은 누구일까요?\n\n출처: 미디어펜, 마이데일리, 스포티비뉴스(12월 31일)\n사진: 수원 KT위즈파크 Nt(CC BY 4.0), 홍창기 OSEN SPORTS(CC BY 3.0, LG 시절)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#프로야구 #KBO #FA #김민혁 #KT위즈",
+ "sources": [
+  "https://www.mediapen.com/news/view/1148360",
+  "https://www.mydaily.co.kr/page/view/2026123115005368547",
+  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028022"
+ ]
+}
