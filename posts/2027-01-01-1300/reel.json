@@ -1,0 +1,84 @@
+{
+ "category": "국내 축구",
+ "topic": "2027 K리그1 14개 팀 체제와 정지용 포항 이적",
+ "youtube_title": "2027 K리그1 이렇게 바뀐다! 14개 팀, 39경기, 새 얼굴",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "2027년 K리그1\n판이 커진다",
+   "line": "새해에 달라지는 것 네 가지",
+   "clip": "assets/clips/football-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31430984/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "수원 삼성이 돌아온다",
+   "line": "수원FC와 대구FC도 함께 승격",
+   "stat": {
+    "value": "14개 팀",
+    "label": "12개 팀에서 두 팀 늘었다"
+   },
+   "source": "뉴스1",
+   "image": "assets/places/suwon-bigbird.jpg",
+   "focus": "50% 0%",
+   "credit": "Korece, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Suwon_Samsung_Bluewings_fans_in_Suwon_World_Cup_Stadium.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "파이널 라운드는 없다",
+   "line": "모든 팀이 세 번씩 맞붙는다",
+   "stat": {
+    "value": "39경기",
+    "label": "팀당 경기 수, 3라운드 리그"
+   },
+   "source": "뉴스1",
+   "clip": "assets/clips/football-crowd.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/31343045/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "포항의 새 얼굴 정지용",
+   "line": "전남에서 9골 8도움, 1부 세 번째 도전",
+   "stat": {
+    "value": "17개",
+    "label": "최근 두 시즌 공격포인트"
+   },
+   "source": "스타뉴스",
+   "image": "assets/players/jeong-jiyong.jpg",
+   "focus": "50% 0%",
+   "credit": "Explicit 2026, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:261107_서울_이랜드_vs_전남_드래곤즈_(정지용).jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "개막까지 두 달",
+   "line": "2월 마지막 주말에 시즌이 시작된다",
+   "stat": {
+    "value": "2월 27일",
+    "label": "K리그1 2027 개막",
+    "still": true
+   },
+   "source": "전국매일신문",
+   "clip": "assets/clips/football-kick.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/9431553/"
+  },
+  {
+   "seconds": 3,
+   "title": "올해 K리그1\n우승은 어디일까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/football-penalty.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12689679/"
+  }
+ ],
+ "caption": "⚽ 2027년 K리그1, 이렇게 달라집니다\n\n1. 12개 팀에서 14개 팀으로 늘어납니다. 수원 삼성, 수원FC, 대구FC가 승격했습니다.\n2. 파이널 라운드 없이 3라운드 리그로 팀당 39경기를 치릅니다.\n3. 포항은 전남에서 두 시즌 동안 9골 8도움을 올린 정지용을 영입했습니다.\n4. 시즌은 2월 27일 시작합니다.\n\n올해 K리그1 우승은 어디일까요?\n\n출처: 뉴스1, 스타뉴스, 전국매일신문\n사진: 정지용 Explicit(CC BY-SA 4.0, 전남 시절), 수원월드컵경기장 Korece(CC BY-SA 4.0)\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#K리그 #K리그1 #수원삼성 #포항스틸러스 #정지용",
+ "sources": [
+  "https://www.news1.kr/sports/soccer/6384860",
+  "https://www.starnewskorea.com/sports/2027/01/01/2027010109412710533",
+  "https://www.jeonmae.co.kr/news/articleView.html?idxno=1327429"
+ ]
+}
