@@ -1,0 +1,84 @@
+{
+ "category": "국내 농구",
+ "topic": "농구영신 정관장 100-64 승리, 토마스 첫 트리플더블",
+ "youtube_title": "농구영신 첫 트리플더블! 정관장, 삼성에 36점 차 대승",
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "title": "농구영신의 승자는\n1위 정관장",
+   "line": "새해를 앞두고 나온 36점 차 대승",
+   "clip": "assets/clips/basketball-aerial.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/33277901/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "승부는 일찍 갈렸다",
+   "line": "정관장 4연승, 삼성과 2.5경기 차",
+   "stat": {
+    "value": "100-64",
+    "label": "전반부터 57-34로 앞섰다",
+    "still": true
+   },
+   "source": "제민일보",
+   "image": "assets/players/byeon-junhyeong.jpg",
+   "focus": "50% 0%",
+   "credit": "QUANTUM BASKETBALL_KR 2022, CC BY 3.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:변준형_농구_선수.jpg"
+  },
+  {
+   "seconds": 3.5,
+   "title": "토마스, 첫 트리플더블",
+   "line": "23점 14리바운드 10어시스트",
+   "stat": {
+    "value": "최초",
+    "label": "농구영신에서 처음 나온 기록",
+    "still": true
+   },
+   "source": "MK스포츠",
+   "clip": "assets/clips/basketball-swish.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/26971440/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "스틸 2개가 아쉬웠다",
+   "line": "2개만 더 했으면 쿼드러플더블",
+   "stat": {
+    "value": "8스틸",
+    "label": "토마스의 가로채기"
+   },
+   "source": "제민일보",
+   "clip": "assets/clips/basketball-net.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/12787247/"
+  },
+  {
+   "seconds": 3.5,
+   "title": "칸터는 혼자 버텼다",
+   "line": "삼성에서 두 자릿수 득점은 한 명뿐",
+   "stat": {
+    "value": "23점",
+    "label": "케렘 칸터, 11리바운드"
+   },
+   "source": "제민일보",
+   "image": "assets/players/kanter.jpg",
+   "focus": "50% 0%",
+   "credit": "Vyacheslav Bukharov 2024, CC BY-SA 4.0",
+   "photo_page": "https://commons.wikimedia.org/wiki/File:Kerem_Kanter_@_BC_Avtodor_(2024-12-17)-0_5.jpg"
+  },
+  {
+   "seconds": 3,
+   "title": "정관장의 독주\n누가 막을까요?",
+   "line": "댓글로 남겨 주세요",
+   "clip": "assets/clips/basketball-hoop.mp4",
+   "credit": "Pexels",
+   "photo_page": "https://www.pexels.com/video/6077078/"
+  }
+ ],
+ "caption": "🏀 농구영신, 정관장의 완승\n\n정관장이 31일 밤 안양에서 열린 농구영신에서 삼성을 100-64로 이기고 4연승을 달렸습니다. 19승 8패로 1위를 지켰고, 2위 삼성과는 2.5경기 차입니다.\n\n라숀 토마스는 23점 14리바운드 10어시스트로 농구영신 첫 트리플더블을 기록했습니다. 스틸도 8개라 2개만 더 했으면 쿼드러플더블이었습니다. 이날 5,527명이 들어차 매진됐습니다.\n\n정관장의 독주, 누가 막을까요?\n\n출처: 제민일보, MK스포츠(1월 1일)\n사진: 변준형 QUANTUM BASKETBALL_KR 2022, CC BY 3.0, 칸터 Vyacheslav Bukharov 2024, CC BY-SA 4.0\n영상: Pexels(참고 영상, 실제 경기 장면 아님)\n\n#KBL #농구영신 #정관장 #서울삼성 #프로농구",
+ "sources": [
+  "https://www.jemin.com/news/articleView.html?idxno=856608",
+  "https://www.mksports.co.kr/news/sports/12247548"
+ ]
+}
